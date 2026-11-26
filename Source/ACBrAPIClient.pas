@@ -1323,7 +1323,7 @@ type
     /// processamento (concluido ou erro).
     /// 
     /// **Informações adicionais**:
-    /// - Consumo: 1 unidade por documento distribuído (retornado) ou requisição.
+    /// - Consumo: 1 unidade por NF-e completa (procNFe); 0,1 unidade por resumo ou evento distribuído, ou por requisição sem documentos.
     /// </remarks>
     function GerarDistribuicaoNfe(Body: TDistribuicaoNfePedido): TDistribuicaoNfe;
     /// <summary>
@@ -1450,7 +1450,7 @@ type
     /// * **Operação não Realizada (210240)**: Manifestação do destinatário reconhecendo sua participação na operação descrita na NF-e, mas declarando que a operação não ocorreu ou não se efetivou como informado nesta NF-e.
     /// 
     /// **Informações adicionais**:
-    /// - Consumo: 1 unidade por requisição.
+    /// - Consumo: 0,1 unidade por requisição.
     /// </remarks>
     function ManifestarNfe(Body: TDistribuicaoNfePedidoManifestacao): TDistribuicaoNfeEvento;
     /// <summary>
