@@ -366,6 +366,40 @@ type
     /// </remarks>
     function BaixarXmlCartaCorrecaoCte(Id: string): TBytes;
     /// <summary>
+    /// Registrar evento do CT-e
+    /// </summary>
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único do CT-e gerado pela API.
+    /// </param>
+    /// <remarks>
+    /// Registra na SEFAZ um evento do emitente vinculado ao CT-e, a partir do código do evento (`tipo_evento`) e do grupo de dados correspondente a ele.
+    /// 
+    /// Os campos de controle do evento (`nSeqEvento`, `dhEvento`, órgão, versão, descrição e protocolos) são preenchidos pela API.
+    /// 
+    /// **Eventos disponíveis**:
+    /// 
+    /// | Código | Evento | Grupo |
+    /// |--------|--------|-------|
+    /// | `110160` | Registro Multimodal | `registro_multimodal` |
+    /// | `110180` | Comprovante de Entrega do CT-e | `comprovante_entrega` |
+    /// | `110181` | Cancelamento do Comprovante de Entrega do CT-e | `cancelamento_evento` |
+    /// | `110190` | Insucesso na Entrega do CT-e | `insucesso_entrega` |
+    /// | `110191` | Cancelamento do Insucesso de Entrega do CT-e | `cancelamento_evento` |
+    /// 
+    /// Os eventos de cancelamento (`110181` e `110191`) referenciam o evento original pelo ID gerado pela API (`cancelamento_evento.evento_id`).
+    /// 
+    /// Para cancelar o CT-e ou emitir a carta de correção, continue usando as rotas `POST /cte/{id}/cancelamento` e `POST /cte/{id}/carta-correcao`.
+    /// 
+    /// Após o registro, o XML e o PDF do evento podem ser baixados em `GET /cte/eventos/{id}/xml` e `GET /cte/eventos/{id}/pdf`.
+    /// 
+    /// **Informações adicionais**:
+    /// - Consumo: 1 unidade por requisição.
+    /// </remarks>
+    function CriarEventoCte(Body: TCtePedidoEvento; Id: string): TDfeEvento;
+    /// <summary>
     /// Baixar PDF do DACTE
     /// </summary>
     /// <param name="Id">
@@ -529,6 +563,13 @@ type
     /// ID único do CT-e gerado pela API.
     /// </param>
     function BaixarXmlCartaCorrecaoCte(Id: string): TBytes;
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único do CT-e gerado pela API.
+    /// </param>
+    function CriarEventoCte(Body: TCtePedidoEvento; Id: string): TDfeEvento;
     /// <param name="Id">
     /// ID único do CT-e gerado pela API.
     /// </param>
@@ -732,6 +773,34 @@ type
     /// </remarks>
     function BaixarXmlCartaCorrecaoCteOs(Id: string): TBytes;
     /// <summary>
+    /// Registrar evento do CT-e OS
+    /// </summary>
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único do CT-e OS gerado pela API.
+    /// </param>
+    /// <remarks>
+    /// Registra na SEFAZ um evento do emitente vinculado ao CT-e OS, a partir do código do evento (`tipo_evento`) e do grupo de dados correspondente a ele.
+    /// 
+    /// Os campos de controle do evento (`nSeqEvento`, `dhEvento`, órgão, versão e descrição) são preenchidos pela API.
+    /// 
+    /// **Eventos disponíveis**:
+    /// 
+    /// | Código | Evento | Grupo |
+    /// |--------|--------|-------|
+    /// | `110170` | Informações da GTV | `gtv` |
+    /// 
+    /// Para cancelar o CT-e OS ou emitir a carta de correção, continue usando as rotas `POST /cteos/{id}/cancelamento` e `POST /cteos/{id}/carta-correcao`.
+    /// 
+    /// Após o registro, o evento pode ser consultado em `GET /cteos/eventos/{id}`, e seu XML e PDF baixados em `GET /cteos/eventos/{id}/xml` e `GET /cteos/eventos/{id}/pdf`.
+    /// 
+    /// **Informações adicionais**:
+    /// - Consumo: 1 unidade por requisição.
+    /// </remarks>
+    function CriarEventoCteOs(Body: TCteOsPedidoEvento; Id: string): TDfeEvento;
+    /// <summary>
     /// Baixar PDF do DACTE
     /// </summary>
     /// <param name="Id">
@@ -894,6 +963,13 @@ type
     /// ID único do CT-e OS gerado pela API.
     /// </param>
     function BaixarXmlCartaCorrecaoCteOs(Id: string): TBytes;
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único do CT-e OS gerado pela API.
+    /// </param>
+    function CriarEventoCteOs(Body: TCteOsPedidoEvento; Id: string): TDfeEvento;
     /// <param name="Id">
     /// ID único do CT-e OS gerado pela API.
     /// </param>
@@ -2494,6 +2570,41 @@ type
     /// </remarks>
     function BaixarXmlEncerramentoMdfe(Id: string): TBytes;
     /// <summary>
+    /// Registrar evento do MDF-e
+    /// </summary>
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único do MDF-e gerado pela API.
+    /// </param>
+    /// <remarks>
+    /// Registra na SEFAZ um evento vinculado ao MDF-e, a partir do código do evento (`tipo_evento`) e do grupo de dados correspondente a ele.
+    /// 
+    /// Os campos de controle do evento (`nSeqEvento`, `dhEvento`, descrição e protocolo de autorização) são preenchidos pela API.
+    /// 
+    /// **Eventos disponíveis**:
+    /// 
+    /// | Código | Evento | Grupo |
+    /// |--------|--------|-------|
+    /// | `110116` | Pagamento da Operação de Transporte | `pagamento_operacao` |
+    /// | `110118` | Alteração do Pagamento do Serviço | `alteracao_pagamento` |
+    /// 
+    /// Os dois eventos são do emitente e valem só para o MDF-e do modal rodoviário (rejeições 722 e 749 da SEFAZ).
+    /// 
+    /// O pagamento da operação (`110116`) é usado pelo emitente que contratou o TAC para informar o pagamento ao final do período, conforme as viagens realizadas. Exige que o proprietário do veículo de tração do MDF-e seja TAC Agregado (`tpProp` = 0, rejeição 723) e só pode ser registrado **uma vez** por MDF-e. A alteração do pagamento (`110118`) pode ser registrada até 99 vezes.
+    /// 
+    /// Os pagamentos seguem o formato do grupo `infPag` da emissão do MDF-e rodoviário, sem o campo `indAltoDesemp`.
+    /// 
+    /// Para cancelar, encerrar ou incluir condutor ou DF-e, continue usando as rotas próprias desses eventos.
+    /// 
+    /// Após o registro, o evento pode ser consultado em `GET /mdfe/eventos/{id}`, e seu XML baixado em `GET /mdfe/eventos/{id}/xml`.
+    /// 
+    /// **Informações adicionais**:
+    /// - Consumo: 1 unidade por requisição.
+    /// </remarks>
+    function CriarEventoMdfe(Body: TMdfePedidoEvento; Id: string): TDfeEvento;
+    /// <summary>
     /// Incluir um condutor em um MDF-e autorizado
     /// </summary>
     /// <param name="Id">
@@ -2710,6 +2821,13 @@ type
     /// ID único do MDF-e gerado pela API.
     /// </param>
     function BaixarXmlEncerramentoMdfe(Id: string): TBytes;
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único do MDF-e gerado pela API.
+    /// </param>
+    function CriarEventoMdfe(Body: TMdfePedidoEvento; Id: string): TDfeEvento;
     /// <param name="Id">
     /// ID único do MDF-e gerado pela API.
     /// </param>
@@ -2839,6 +2957,13 @@ type
     /// Inutilizar uma sequência de numeração de NFC-e
     /// </summary>
     /// <remarks>
+    /// **Atenção**: conforme a NT 2023.002 v1.02 (Ajustes SINIEF 38/2026 e 40/2026),
+    /// o serviço de inutilização de NF-e e NFC-e foi desativado pela SEFAZ nos estados
+    /// do **Acre (AC)**, **Bahia (BA)** e **São Paulo (SP)** a partir de 11/11/2026.
+    /// Para emitentes dessas UFs o pedido continua sendo enviado (a SEFAZ deve rejeitar com
+    /// 998 - Serviço Desativado) e a resposta traz um aviso no campo `mensagem`.
+    /// Nessas UFs, números não utilizados não precisam ser inutilizados.
+    /// 
     /// **Informações adicionais**:
     /// - Consumo: 1 unidade por requisição.
     /// </remarks>
@@ -3181,6 +3306,39 @@ type
     /// Com o formato ESC/POS, você poderá imprimir nativamente em uma vasta quantidade de modelos de impressora térmicas utilizadas no Brasil e no mundo. Com ela, você consegue fazer o envio de comandos em ESC/POS direto para a porta da impressora.
     /// </remarks>
     function BaixarEscPosNfce(Id: string; Modelo: Integer; Colunas: Integer; QrcodeLateral: Boolean): TBytes;
+    /// <summary>
+    /// Registrar evento da NFC-e
+    /// </summary>
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único da NFC-e gerado pela API.
+    /// </param>
+    /// <remarks>
+    /// Registra na SEFAZ um evento vinculado à NFC-e, a partir do código do evento (`tipo_evento`) e do grupo de dados correspondente a ele. O corpo é o mesmo da rota `POST /nfe/{id}/eventos`.
+    /// 
+    /// Os campos de controle do evento (`nSeqEvento`, `dhEvento`, órgão e autor, versão, descrição e protocolos) são preenchidos pela API.
+    /// 
+    /// **Eventos disponíveis para a NFC-e**:
+    /// 
+    /// | Código | Evento | Grupo |
+    /// |--------|--------|-------|
+    /// | `110001` | Cancelamento de Evento (da vinculação de pagamento) | `cancelamento_evento` |
+    /// | `110300` | Vinculação de Pagamento | `vinculacao_pagamento` |
+    /// | `110750` | Conciliação Financeira (ECONF) | `conciliacao_financeira` |
+    /// | `110751` | Cancelamento da Conciliação Financeira | `cancelamento_evento` |
+    /// 
+    /// Os eventos de cancelamento referenciam o evento original pelo ID gerado pela API (`cancelamento_evento.evento_id`).
+    /// 
+    /// Para cancelar a NFC-e, continue usando a rota `POST /nfce/{id}/cancelamento`.
+    /// 
+    /// Após o registro, o evento pode ser consultado em `GET /nfce/eventos/{id}`, e seu XML e PDF baixados em `GET /nfce/eventos/{id}/xml` e `GET /nfce/eventos/{id}/pdf`.
+    /// 
+    /// **Informações adicionais**:
+    /// - Consumo: 1 unidade por requisição.
+    /// </remarks>
+    function CriarEventoNfce(Body: TNfePedidoEvento; Id: string): TDfeEvento;
     /// <summary>
     /// Baixar PDF do DANFCE
     /// </summary>
@@ -3598,6 +3756,13 @@ type
     /// OBS: não suportado por alguns modelos de impressora.
     /// </param>
     function BaixarEscPosNfce(Id: string; Modelo: Integer; Colunas: Integer; QrcodeLateral: Boolean): TBytes;
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único da NFC-e gerado pela API.
+    /// </param>
+    function CriarEventoNfce(Body: TNfePedidoEvento; Id: string): TDfeEvento;
     /// <param name="Id">
     /// ID único da NFC-e gerado pela API.
     /// </param>
@@ -3731,6 +3896,43 @@ type
     /// </remarks>
     function EmitirNfcom(Body: TNfcomPedidoEmissao): TDfe;
     /// <summary>
+    /// Listar eventos
+    /// </summary>
+    /// <param name="Top">
+    /// Limite no número de objetos a serem retornados pela API, entre 1 e 100.
+    /// </param>
+    /// <param name="Skip">
+    /// Quantidade de objetos que serão ignorados antes da lista começar a ser retornada.
+    /// </param>
+    /// <param name="Inlinecount">
+    /// Inclui no JSON de resposta, na propriedade `@count`, o número total de registros que o filtro retornaria, independente dos filtros de paginação.
+    /// </param>
+    /// <param name="DfeId">
+    /// ID único gerado pela API para o documento fiscal.
+    /// </param>
+    /// <remarks>
+    /// Retorna a lista de eventos vinculados a uma NFCom de acordo com os critérios de busca utilizados. Os eventos são retornados ordenados pela data da criação, com as mais recentes aparecendo primeiro.
+    /// </remarks>
+    function ListarEventosNfcom(Top: Integer; Skip: Integer; Inlinecount: Boolean; DfeId: string): TDfeEventoListagem;
+    /// <summary>
+    /// Consultar evento
+    /// </summary>
+    /// <param name="Id">
+    /// ID único do evento gerado pela API.
+    /// </param>
+    function ConsultarEventoNfcom(Id: string): TDfeEvento;
+    /// <summary>
+    /// Baixar XML do evento
+    /// </summary>
+    /// <param name="Id">
+    /// ID único do evento gerado pela API.
+    /// </param>
+    /// <remarks>
+    /// **Informações adicionais**:
+    /// - Consumo: Primeira requisição isenta, posteriores 1 unidade por requisição.
+    /// </remarks>
+    function BaixarXmlEventoNfcom(Id: string): TBytes;
+    /// <summary>
     /// Consulta do Status do Serviço na SEFAZ Autorizadora
     /// </summary>
     /// <param name="CpfCnpj">
@@ -3789,6 +3991,37 @@ type
     /// - Consumo: Primeira requisição isenta, posteriores 1 unidade por requisição.
     /// </remarks>
     function BaixarXmlCancelamentoNfcom(Id: string): TBytes;
+    /// <summary>
+    /// Registrar evento da NFCom
+    /// </summary>
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único da NFCom gerado pela API.
+    /// </param>
+    /// <remarks>
+    /// Registra na SEFAZ um evento vinculado à NFCom, a partir do código do evento (`tipo_evento`) e do grupo de dados correspondente a ele.
+    /// 
+    /// Os campos de controle do evento (`nSeqEvento`, `dhEvento`, descrição e protocolos) são preenchidos pela API.
+    /// 
+    /// **Eventos disponíveis**:
+    /// 
+    /// | Código | Evento | Grupo |
+    /// |--------|--------|-------|
+    /// | `110300` | Vinculação do Pagamento | `vinculacao_pagamento` |
+    /// | `110301` | Cancelamento da Vinculação do Pagamento | `cancelamento_evento` |
+    /// 
+    /// O cancelamento da vinculação (`110301`) referencia a vinculação original pelo ID gerado pela API (`cancelamento_evento.evento_id`). O número sequencial do pagamento (`nPag`) é o número sequencial do evento (`nSeqEvento`).
+    /// 
+    /// Para cancelar a NFCom, continue usando a rota `POST /nfcom/{id}/cancelamento`.
+    /// 
+    /// Após o registro, o evento pode ser consultado em `GET /nfcom/eventos/{id}`, e seu XML baixado em `GET /nfcom/eventos/{id}/xml`.
+    /// 
+    /// **Informações adicionais**:
+    /// - Consumo: 1 unidade por requisição.
+    /// </remarks>
+    function CriarEventoNfcom(Body: TNfcomPedidoEvento; Id: string): TDfeEvento;
     /// <summary>
     /// Baixar PDF do DANFE-COM
     /// </summary>
@@ -3874,6 +4107,27 @@ type
     /// </param>
     function ListarNfcom(Top: Integer; Skip: Integer; Inlinecount: Boolean; CpfCnpj: string; Referencia: string; Ambiente: string; Chave: string; Serie: string): TDfeListagem;
     function EmitirNfcom(Body: TNfcomPedidoEmissao): TDfe;
+    /// <param name="Top">
+    /// Limite no número de objetos a serem retornados pela API, entre 1 e 100.
+    /// </param>
+    /// <param name="Skip">
+    /// Quantidade de objetos que serão ignorados antes da lista começar a ser retornada.
+    /// </param>
+    /// <param name="Inlinecount">
+    /// Inclui no JSON de resposta, na propriedade `@count`, o número total de registros que o filtro retornaria, independente dos filtros de paginação.
+    /// </param>
+    /// <param name="DfeId">
+    /// ID único gerado pela API para o documento fiscal.
+    /// </param>
+    function ListarEventosNfcom(Top: Integer; Skip: Integer; Inlinecount: Boolean; DfeId: string): TDfeEventoListagem;
+    /// <param name="Id">
+    /// ID único do evento gerado pela API.
+    /// </param>
+    function ConsultarEventoNfcom(Id: string): TDfeEvento;
+    /// <param name="Id">
+    /// ID único do evento gerado pela API.
+    /// </param>
+    function BaixarXmlEventoNfcom(Id: string): TBytes;
     /// <param name="CpfCnpj">
     /// CPF/CNPJ do emitente.
     /// Utilize o valor sem máscara.
@@ -3902,6 +4156,13 @@ type
     /// ID único da NFCom gerada pela API.
     /// </param>
     function BaixarXmlCancelamentoNfcom(Id: string): TBytes;
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único da NFCom gerado pela API.
+    /// </param>
+    function CriarEventoNfcom(Body: TNfcomPedidoEvento; Id: string): TDfeEvento;
     /// <param name="Id">
     /// ID único da NFCom gerado pela API.
     /// </param>
@@ -4073,6 +4334,13 @@ type
     /// Inutilizar uma sequência de numeração de NF-e
     /// </summary>
     /// <remarks>
+    /// **Atenção**: conforme a NT 2023.002 v1.02 (Ajustes SINIEF 38/2026 e 40/2026),
+    /// o serviço de inutilização de NF-e e NFC-e foi desativado pela SEFAZ nos estados
+    /// do **Acre (AC)**, **Bahia (BA)** e **São Paulo (SP)** a partir de 11/11/2026.
+    /// Para emitentes dessas UFs o pedido continua sendo enviado (a SEFAZ deve rejeitar com
+    /// 998 - Serviço Desativado) e a resposta traz um aviso no campo `mensagem`.
+    /// Nessas UFs, números não utilizados não precisam ser inutilizados.
+    /// 
     /// **Informações adicionais**:
     /// - Consumo: 1 unidade por requisição.
     /// </remarks>
@@ -4389,6 +4657,53 @@ type
     /// - Consumo: 1 unidade por requisição.
     /// </remarks>
     function EnviarEmailNfe(Body: TDfePedidoEnvioEmail; Id: string; Logotipo: Boolean; NomeFantasia: Boolean; Formato: string; MensagemRodape: string; Canhoto: Boolean; QrcodeLateral: Boolean; Largura: Integer; Margem: string): TEmailStatusResponse;
+    /// <summary>
+    /// Registrar evento da NF-e
+    /// </summary>
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único da NF-e gerado pela API.
+    /// </param>
+    /// <remarks>
+    /// Registra na SEFAZ um evento vinculado à NF-e, a partir do código do evento (`tipo_evento`) e do grupo de dados correspondente a ele.
+    /// 
+    /// Os campos de controle do evento (`nSeqEvento`, `dhEvento`, órgão e autor, versão, descrição e protocolos) são preenchidos pela API.
+    /// 
+    /// **Eventos disponíveis**:
+    /// 
+    /// | Código | Evento | Grupo |
+    /// |--------|--------|-------|
+    /// | `110001` | Cancelamento de Evento | `cancelamento_evento` |
+    /// | `110130` | Comprovante de Entrega da NF-e | `comprovante_entrega` |
+    /// | `110131` | Cancelamento do Comprovante de Entrega da NF-e | `cancelamento_evento` |
+    /// | `110150` | Ator Interessado na NF-e | `ator_interessado` |
+    /// | `110192` | Insucesso na Entrega da NF-e | `insucesso_entrega` |
+    /// | `110193` | Cancelamento do Insucesso na Entrega da NF-e | `cancelamento_evento` |
+    /// | `110300` | Vinculação de Pagamento | `vinculacao_pagamento` |
+    /// | `110750` | Conciliação Financeira (ECONF) | `conciliacao_financeira` |
+    /// | `110751` | Cancelamento da Conciliação Financeira | `cancelamento_evento` |
+    /// | `111500` | Pedido de Prorrogação do ICMS - 1º prazo | `prorrogacao_icms` |
+    /// | `111501` | Pedido de Prorrogação do ICMS - 2º prazo | `prorrogacao_icms` |
+    /// | `111502` | Cancelamento do Pedido de Prorrogação - 1º prazo | `cancelamento_evento` |
+    /// | `111503` | Cancelamento do Pedido de Prorrogação - 2º prazo | `cancelamento_evento` |
+    /// | `112110` | Informação de efetivo pagamento integral para liberar crédito presumido do adquirente | - |
+    /// | `112120` | Importação em ALC/ZFM não convertida em isenção | `importacao_zfm_nao_convertida` |
+    /// | `112130` | Perecimento, perda, roubo ou furto durante o transporte contratado pelo fornecedor | `perecimento_fornecedor` |
+    /// | `112140` | Fornecimento não realizado com pagamento antecipado | `fornecimento_nao_realizado` |
+    /// | `112150` | Atualização da Data de Previsão de Entrega | `atualizacao_previsao_entrega` |
+    /// 
+    /// Os eventos de cancelamento (`110001`, `110131`, `110193`, `110751`, `111502` e `111503`) referenciam o evento original pelo ID gerado pela API (`cancelamento_evento.evento_id`). A vinculação de pagamento (`110300`) é cancelada pelo `110001`.
+    /// 
+    /// Para cancelar a NF-e ou emitir a carta de correção, continue usando as rotas `POST /nfe/{id}/cancelamento` e `POST /nfe/{id}/carta-correcao`. A manifestação do destinatário (`210200`, `210210`, `210220` e `210240`) é feita em `POST /distribuicao/nfe/manifestacoes`.
+    /// 
+    /// Após o registro, o evento pode ser consultado em `GET /nfe/eventos/{id}`, e seu XML e PDF baixados em `GET /nfe/eventos/{id}/xml` e `GET /nfe/eventos/{id}/pdf`.
+    /// 
+    /// **Informações adicionais**:
+    /// - Consumo: 1 unidade por requisição.
+    /// </remarks>
+    function CriarEventoNfe(Body: TNfePedidoEvento; Id: string): TDfeEvento;
     /// <summary>
     /// Baixar PDF do DANFE
     /// </summary>
@@ -4776,6 +5091,13 @@ type
     /// *Aplicãvel apenas à NF-e com DANFE Simplificado Tipo 2 (`tpImp` = 6). Margens laterais menores que 2 mm são ajustadas para 2 mm, o mínimo da NT 2026.003*.
     /// </param>
     function EnviarEmailNfe(Body: TDfePedidoEnvioEmail; Id: string; Logotipo: Boolean; NomeFantasia: Boolean; Formato: string; MensagemRodape: string; Canhoto: Boolean; QrcodeLateral: Boolean; Largura: Integer; Margem: string): TEmailStatusResponse;
+    /// <param name="Body">
+    /// Contém o código e os dados do evento.
+    /// </param>
+    /// <param name="Id">
+    /// ID único da NF-e gerado pela API.
+    /// </param>
+    function CriarEventoNfe(Body: TNfePedidoEvento; Id: string): TDfeEvento;
     /// <param name="Id">
     /// ID único da NF-e gerado pela API.
     /// </param>
@@ -4983,6 +5305,32 @@ type
     /// </remarks>
     function CancelarNfse(Body: TNfsePedidoCancelamento; Id: string): TNfseCancelamento;
     /// <summary>
+    /// Solicitar análise fiscal para cancelamento da NFS-e
+    /// </summary>
+    /// <param name="Id">
+    /// ID único da NFS-e gerado pela API.
+    /// </param>
+    /// <remarks>
+    /// Registra o evento `101103` (Solicitação de Análise Fiscal para Cancelamento
+    /// de NFS-e) no Sistema Nacional NFS-e. É o caminho para cancelar uma nota
+    /// autorizada quando o prazo de cancelamento pelo emitente já expirou: o
+    /// pedido é analisado pelo município.
+    /// 
+    /// Disponível apenas para a NFS-e Nacional (provedor `nacional`).
+    /// 
+    /// Com o evento registrado, a solicitação fica `em_analise` e a nota continua
+    /// `autorizada`. O resultado chega como um novo evento da nota, visível em
+    /// [listar eventos](#tag/Nfse/operation/ListarEventosNfse):
+    /// * `105104` - Cancelamento deferido por análise fiscal: a nota passa a
+    ///   `cancelada` na próxima [sincronização](#tag/Nfse/operation/SincronizarNfse);
+    /// * `105105` - Cancelamento indeferido por análise fiscal: a nota continua
+    ///   `autorizada`.
+    /// 
+    /// **Informações adicionais**:
+    /// - Consumo: 1 unidade por requisição enviada ao Sistema Nacional NFS-e.
+    /// </remarks>
+    function SolicitarAnaliseFiscalCancelamentoNfse(Body: TNfsePedidoAnaliseFiscal; Id: string): TNfseAnaliseFiscal;
+    /// <summary>
     /// Baixar XML do evento de cancelamento
     /// </summary>
     /// <param name="Id">
@@ -5025,6 +5373,28 @@ type
     /// - Consumo: 1 unidade por requisição.
     /// </remarks>
     function EnviarEmailNfse(Body: TDfePedidoEnvioEmail; Id: string; Logotipo: Boolean; MensagemRodape: string): TEmailStatusResponse;
+    /// <summary>
+    /// Listar eventos da NFS-e
+    /// </summary>
+    /// <param name="Id">
+    /// ID único da NFS-e gerado pela API.
+    /// </param>
+    /// <remarks>
+    /// Consulta, no Sistema Nacional NFS-e, todos os eventos registrados para a
+    /// nota: os do emitente (como o cancelamento e a solicitação de análise
+    /// fiscal) e os de terceiros e do Fisco (substituição, deferimento ou
+    /// indeferimento da análise fiscal, manifestações, cancelamento ou bloqueio
+    /// por ofício).
+    /// 
+    /// Disponível apenas para a NFS-e Nacional (provedor `nacional`).
+    /// 
+    /// A consulta não altera a situação da nota na API; para isso, use a
+    /// [sincronização](#tag/Nfse/operation/SincronizarNfse).
+    /// 
+    /// **Informações adicionais**:
+    /// - Consumo: 1 unidade por requisição enviada ao Sistema Nacional NFS-e.
+    /// </remarks>
+    function ListarEventosNfse(Id: string): TNfseEventoListagem;
     /// <summary>
     /// Baixar PDF do DANFSE
     /// </summary>
@@ -5169,6 +5539,10 @@ type
     /// <param name="Id">
     /// ID único da NFS-e gerado pela API.
     /// </param>
+    function SolicitarAnaliseFiscalCancelamentoNfse(Body: TNfsePedidoAnaliseFiscal; Id: string): TNfseAnaliseFiscal;
+    /// <param name="Id">
+    /// ID único da NFS-e gerado pela API.
+    /// </param>
     function BaixarXmlCancelamentoNfse(Id: string): TBytes;
     /// <param name="Id">
     /// ID único da NFS-e gerado pela API.
@@ -5193,6 +5567,10 @@ type
     /// Default: `""`
     /// </param>
     function EnviarEmailNfse(Body: TDfePedidoEnvioEmail; Id: string; Logotipo: Boolean; MensagemRodape: string): TEmailStatusResponse;
+    /// <param name="Id">
+    /// ID único da NFS-e gerado pela API.
+    /// </param>
+    function ListarEventosNfse(Id: string): TNfseEventoListagem;
     /// <param name="Id">
     /// ID único da NFS-e gerado pela API.
     /// </param>
@@ -5650,6 +6028,21 @@ begin
   Result := Response.ContentAsBytes;
 end;
 
+function TCteService.CriarEventoCte(Body: TCtePedidoEvento; Id: string): TDfeEvento;
+var
+  Request: IRestRequest;
+  Response: IRestResponse;
+begin
+  Request := CreateRequest('/cte/{id}/eventos', 'POST');
+  Request.AddBody(Converter.TCtePedidoEventoToJson(Body));
+  Request.AddUrlParam('id', Id);
+  Request.AddHeader('Content-Type', 'application/json');
+  Request.AddHeader('Accept', 'application/json');
+  Response := ExecuteRequest(Request);
+  CheckError(Response);
+  Result := Converter.TDfeEventoFromJson(Response.ContentAsString);
+end;
+
 function TCteService.BaixarPdfCte(Id: string; Logotipo: Boolean): TBytes;
 var
   Request: IRestRequest;
@@ -5914,6 +6307,21 @@ begin
   Response := ExecuteRequest(Request);
   CheckError(Response);
   Result := Response.ContentAsBytes;
+end;
+
+function TCteOsService.CriarEventoCteOs(Body: TCteOsPedidoEvento; Id: string): TDfeEvento;
+var
+  Request: IRestRequest;
+  Response: IRestResponse;
+begin
+  Request := CreateRequest('/cteos/{id}/eventos', 'POST');
+  Request.AddBody(Converter.TCteOsPedidoEventoToJson(Body));
+  Request.AddUrlParam('id', Id);
+  Request.AddHeader('Content-Type', 'application/json');
+  Request.AddHeader('Accept', 'application/json');
+  Response := ExecuteRequest(Request);
+  CheckError(Response);
+  Result := Converter.TDfeEventoFromJson(Response.ContentAsString);
 end;
 
 function TCteOsService.BaixarPdfCteOs(Id: string; Logotipo: Boolean): TBytes;
@@ -7056,6 +7464,21 @@ begin
   Result := Response.ContentAsBytes;
 end;
 
+function TMdfeService.CriarEventoMdfe(Body: TMdfePedidoEvento; Id: string): TDfeEvento;
+var
+  Request: IRestRequest;
+  Response: IRestResponse;
+begin
+  Request := CreateRequest('/mdfe/{id}/eventos', 'POST');
+  Request.AddBody(Converter.TMdfePedidoEventoToJson(Body));
+  Request.AddUrlParam('id', Id);
+  Request.AddHeader('Content-Type', 'application/json');
+  Request.AddHeader('Accept', 'application/json');
+  Response := ExecuteRequest(Request);
+  CheckError(Response);
+  Result := Converter.TDfeEventoFromJson(Response.ContentAsString);
+end;
+
 function TMdfeService.IncluirCondutorMdfe(Body: TMdfePedidoInclusaoCondutor; Id: string): TMdfeInclusaoCondutor;
 var
   Request: IRestRequest;
@@ -7482,6 +7905,21 @@ begin
   Result := Response.ContentAsBytes;
 end;
 
+function TNfceService.CriarEventoNfce(Body: TNfePedidoEvento; Id: string): TDfeEvento;
+var
+  Request: IRestRequest;
+  Response: IRestResponse;
+begin
+  Request := CreateRequest('/nfce/{id}/eventos', 'POST');
+  Request.AddBody(Converter.TNfePedidoEventoToJson(Body));
+  Request.AddUrlParam('id', Id);
+  Request.AddHeader('Content-Type', 'application/json');
+  Request.AddHeader('Accept', 'application/json');
+  Response := ExecuteRequest(Request);
+  CheckError(Response);
+  Result := Converter.TDfeEventoFromJson(Response.ContentAsString);
+end;
+
 function TNfceService.BaixarPdfNfce(Id: string; Logotipo: Boolean; NomeFantasia: Boolean; MensagemRodape: string; Resumido: Boolean; QrcodeLateral: Boolean; Largura: Integer; Margem: string): TBytes;
 var
   Request: IRestRequest;
@@ -7586,6 +8024,47 @@ begin
   Result := Converter.TDfeFromJson(Response.ContentAsString);
 end;
 
+function TNfcomService.ListarEventosNfcom(Top: Integer; Skip: Integer; Inlinecount: Boolean; DfeId: string): TDfeEventoListagem;
+var
+  Request: IRestRequest;
+  Response: IRestResponse;
+begin
+  Request := CreateRequest('/nfcom/eventos', 'GET');
+  Request.AddQueryParam('$top', IntToStr(Top));
+  Request.AddQueryParam('$skip', IntToStr(Skip));
+  Request.AddQueryParam('$inlinecount', BoolToParam(Inlinecount));
+  Request.AddQueryParam('dfe_id', DfeId);
+  Request.AddHeader('Accept', 'application/json');
+  Response := ExecuteRequest(Request);
+  CheckError(Response);
+  Result := Converter.TDfeEventoListagemFromJson(Response.ContentAsString);
+end;
+
+function TNfcomService.ConsultarEventoNfcom(Id: string): TDfeEvento;
+var
+  Request: IRestRequest;
+  Response: IRestResponse;
+begin
+  Request := CreateRequest('/nfcom/eventos/{id}', 'GET');
+  Request.AddUrlParam('id', Id);
+  Request.AddHeader('Accept', 'application/json');
+  Response := ExecuteRequest(Request);
+  CheckError(Response);
+  Result := Converter.TDfeEventoFromJson(Response.ContentAsString);
+end;
+
+function TNfcomService.BaixarXmlEventoNfcom(Id: string): TBytes;
+var
+  Request: IRestRequest;
+  Response: IRestResponse;
+begin
+  Request := CreateRequest('/nfcom/eventos/{id}/xml', 'GET');
+  Request.AddUrlParam('id', Id);
+  Response := ExecuteRequest(Request);
+  CheckError(Response);
+  Result := Response.ContentAsBytes;
+end;
+
 function TNfcomService.ConsultarStatusSefazNfcom(CpfCnpj: string; Autorizador: string): TDfeSefazStatus;
 var
   Request: IRestRequest;
@@ -7651,6 +8130,21 @@ begin
   Response := ExecuteRequest(Request);
   CheckError(Response);
   Result := Response.ContentAsBytes;
+end;
+
+function TNfcomService.CriarEventoNfcom(Body: TNfcomPedidoEvento; Id: string): TDfeEvento;
+var
+  Request: IRestRequest;
+  Response: IRestResponse;
+begin
+  Request := CreateRequest('/nfcom/{id}/eventos', 'POST');
+  Request.AddBody(Converter.TNfcomPedidoEventoToJson(Body));
+  Request.AddUrlParam('id', Id);
+  Request.AddHeader('Content-Type', 'application/json');
+  Request.AddHeader('Accept', 'application/json');
+  Response := ExecuteRequest(Request);
+  CheckError(Response);
+  Result := Converter.TDfeEventoFromJson(Response.ContentAsString);
 end;
 
 function TNfcomService.BaixarPdfNfcom(Id: string; Logotipo: Boolean): TBytes;
@@ -8091,6 +8585,21 @@ begin
   Result := Converter.TEmailStatusResponseFromJson(Response.ContentAsString);
 end;
 
+function TNfeService.CriarEventoNfe(Body: TNfePedidoEvento; Id: string): TDfeEvento;
+var
+  Request: IRestRequest;
+  Response: IRestResponse;
+begin
+  Request := CreateRequest('/nfe/{id}/eventos', 'POST');
+  Request.AddBody(Converter.TNfePedidoEventoToJson(Body));
+  Request.AddUrlParam('id', Id);
+  Request.AddHeader('Content-Type', 'application/json');
+  Request.AddHeader('Accept', 'application/json');
+  Response := ExecuteRequest(Request);
+  CheckError(Response);
+  Result := Converter.TDfeEventoFromJson(Response.ContentAsString);
+end;
+
 function TNfeService.BaixarPdfNfe(Id: string; Logotipo: Boolean; NomeFantasia: Boolean; Formato: string; MensagemRodape: string; Canhoto: Boolean; QrcodeLateral: Boolean; Largura: Integer; Margem: string): TBytes;
 var
   Request: IRestRequest;
@@ -8307,6 +8816,21 @@ begin
   Result := Converter.TNfseCancelamentoFromJson(Response.ContentAsString);
 end;
 
+function TNfseService.SolicitarAnaliseFiscalCancelamentoNfse(Body: TNfsePedidoAnaliseFiscal; Id: string): TNfseAnaliseFiscal;
+var
+  Request: IRestRequest;
+  Response: IRestResponse;
+begin
+  Request := CreateRequest('/nfse/{id}/cancelamento/analise-fiscal', 'POST');
+  Request.AddBody(Converter.TNfsePedidoAnaliseFiscalToJson(Body));
+  Request.AddUrlParam('id', Id);
+  Request.AddHeader('Content-Type', 'application/json');
+  Request.AddHeader('Accept', 'application/json');
+  Response := ExecuteRequest(Request);
+  CheckError(Response);
+  Result := Converter.TNfseAnaliseFiscalFromJson(Response.ContentAsString);
+end;
+
 function TNfseService.BaixarXmlCancelamentoNfse(Id: string): TBytes;
 var
   Request: IRestRequest;
@@ -8334,6 +8858,19 @@ begin
   Response := ExecuteRequest(Request);
   CheckError(Response);
   Result := Converter.TEmailStatusResponseFromJson(Response.ContentAsString);
+end;
+
+function TNfseService.ListarEventosNfse(Id: string): TNfseEventoListagem;
+var
+  Request: IRestRequest;
+  Response: IRestResponse;
+begin
+  Request := CreateRequest('/nfse/{id}/eventos', 'GET');
+  Request.AddUrlParam('id', Id);
+  Request.AddHeader('Accept', 'application/json');
+  Response := ExecuteRequest(Request);
+  CheckError(Response);
+  Result := Converter.TNfseEventoListagemFromJson(Response.ContentAsString);
 end;
 
 function TNfseService.BaixarPdfNfse(Id: string; Logotipo: Boolean; MensagemRodape: string): TBytes;

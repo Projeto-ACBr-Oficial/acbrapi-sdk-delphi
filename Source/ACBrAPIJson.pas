@@ -115,6 +115,14 @@ type
     function TCteOsSefazCompraGovReduzidoOSToJson(Source: TCteOsSefazCompraGovReduzidoOS): string;
     function TCteOsSefazCompraGovReduzidoOSFromJsonValue(Source: TJSONValue): TCteOsSefazCompraGovReduzidoOS;
     function TCteOsSefazCompraGovReduzidoOSFromJson(Source: string): TCteOsSefazCompraGovReduzidoOS;
+    function TCteOsSefazGPagAntecipadoOSToJsonValue(Source: TCteOsSefazGPagAntecipadoOS): TJSONValue;
+    function TCteOsSefazGPagAntecipadoOSToJson(Source: TCteOsSefazGPagAntecipadoOS): string;
+    function TCteOsSefazGPagAntecipadoOSFromJsonValue(Source: TJSONValue): TCteOsSefazGPagAntecipadoOS;
+    function TCteOsSefazGPagAntecipadoOSFromJson(Source: string): TCteOsSefazGPagAntecipadoOS;
+    function TCteOsSefazGMultaJurosOSToJsonValue(Source: TCteOsSefazGMultaJurosOS): TJSONValue;
+    function TCteOsSefazGMultaJurosOSToJson(Source: TCteOsSefazGMultaJurosOS): string;
+    function TCteOsSefazGMultaJurosOSFromJsonValue(Source: TJSONValue): TCteOsSefazGMultaJurosOS;
+    function TCteOsSefazGMultaJurosOSFromJson(Source: string): TCteOsSefazGMultaJurosOS;
     function TCteOsSefazIdeOSToJsonValue(Source: TCteOsSefazIdeOS): TJSONValue;
     function TCteOsSefazIdeOSToJson(Source: TCteOsSefazIdeOS): string;
     function TCteOsSefazIdeOSFromJsonValue(Source: TJSONValue): TCteOsSefazIdeOS;
@@ -191,6 +199,10 @@ type
     function TCteOsSefazICMSSNOSToJson(Source: TCteOsSefazICMSSNOS): string;
     function TCteOsSefazICMSSNOSFromJsonValue(Source: TJSONValue): TCteOsSefazICMSSNOS;
     function TCteOsSefazICMSSNOSFromJson(Source: string): TCteOsSefazICMSSNOS;
+    function TCteOsSefazGICMSPrevistoPagtoAntecipOSToJsonValue(Source: TCteOsSefazGICMSPrevistoPagtoAntecipOS): TJSONValue;
+    function TCteOsSefazGICMSPrevistoPagtoAntecipOSToJson(Source: TCteOsSefazGICMSPrevistoPagtoAntecipOS): string;
+    function TCteOsSefazGICMSPrevistoPagtoAntecipOSFromJsonValue(Source: TJSONValue): TCteOsSefazGICMSPrevistoPagtoAntecipOS;
+    function TCteOsSefazGICMSPrevistoPagtoAntecipOSFromJson(Source: string): TCteOsSefazGICMSPrevistoPagtoAntecipOS;
     function TCteOsSefazImpOSToJsonValue(Source: TCteOsSefazImpOS): TJSONValue;
     function TCteOsSefazImpOSToJson(Source: TCteOsSefazImpOS): string;
     function TCteOsSefazImpOSFromJsonValue(Source: TJSONValue): TCteOsSefazImpOS;
@@ -243,6 +255,18 @@ type
     function TCteOsSefazCIBSOSToJson(Source: TCteOsSefazCIBSOS): string;
     function TCteOsSefazCIBSOSFromJsonValue(Source: TJSONValue): TCteOsSefazCIBSOS;
     function TCteOsSefazCIBSOSFromJson(Source: string): TCteOsSefazCIBSOS;
+    function TCteOsSefazGIBSSNOSToJsonValue(Source: TCteOsSefazGIBSSNOS): TJSONValue;
+    function TCteOsSefazGIBSSNOSToJson(Source: TCteOsSefazGIBSSNOS): string;
+    function TCteOsSefazGIBSSNOSFromJsonValue(Source: TJSONValue): TCteOsSefazGIBSSNOS;
+    function TCteOsSefazGIBSSNOSFromJson(Source: string): TCteOsSefazGIBSSNOS;
+    function TCteOsSefazGCBSSNOSToJsonValue(Source: TCteOsSefazGCBSSNOS): TJSONValue;
+    function TCteOsSefazGCBSSNOSToJson(Source: TCteOsSefazGCBSSNOS): string;
+    function TCteOsSefazGCBSSNOSFromJsonValue(Source: TJSONValue): TCteOsSefazGCBSSNOS;
+    function TCteOsSefazGCBSSNOSFromJson(Source: string): TCteOsSefazGCBSSNOS;
+    function TCteOsSefazTribSNOSToJsonValue(Source: TCteOsSefazTribSNOS): TJSONValue;
+    function TCteOsSefazTribSNOSToJson(Source: TCteOsSefazTribSNOS): string;
+    function TCteOsSefazTribSNOSFromJsonValue(Source: TJSONValue): TCteOsSefazTribSNOS;
+    function TCteOsSefazTribSNOSFromJson(Source: string): TCteOsSefazTribSNOS;
     function TCteOsSefazEstornoCredOSToJsonValue(Source: TCteOsSefazEstornoCredOS): TJSONValue;
     function TCteOsSefazEstornoCredOSToJson(Source: TCteOsSefazEstornoCredOS): string;
     function TCteOsSefazEstornoCredOSFromJsonValue(Source: TJSONValue): TCteOsSefazEstornoCredOS;
@@ -371,10 +395,6 @@ type
     function TCteOsSefazRespTecOSToJson(Source: TCteOsSefazRespTecOS): string;
     function TCteOsSefazRespTecOSFromJsonValue(Source: TJSONValue): TCteOsSefazRespTecOS;
     function TCteOsSefazRespTecOSFromJson(Source: string): TCteOsSefazRespTecOS;
-    function TCteOsSefazGPagAntecipadoOSToJsonValue(Source: TCteOsSefazGPagAntecipadoOS): TJSONValue;
-    function TCteOsSefazGPagAntecipadoOSToJson(Source: TCteOsSefazGPagAntecipadoOS): string;
-    function TCteOsSefazGPagAntecipadoOSFromJsonValue(Source: TJSONValue): TCteOsSefazGPagAntecipadoOS;
-    function TCteOsSefazGPagAntecipadoOSFromJson(Source: string): TCteOsSefazGPagAntecipadoOS;
     function TCteOsSefazInfCteOSToJsonValue(Source: TCteOsSefazInfCteOS): TJSONValue;
     function TCteOsSefazInfCteOSToJson(Source: TCteOsSefazInfCteOS): string;
     function TCteOsSefazInfCteOSFromJsonValue(Source: TJSONValue): TCteOsSefazInfCteOS;
@@ -387,6 +407,14 @@ type
     function TCteOsPedidoEmissaoToJson(Source: TCteOsPedidoEmissao): string;
     function TCteOsPedidoEmissaoFromJsonValue(Source: TJSONValue): TCteOsPedidoEmissao;
     function TCteOsPedidoEmissaoFromJson(Source: string): TCteOsPedidoEmissao;
+    function TDfeAlertaToJsonValue(Source: TDfeAlerta): TJSONValue;
+    function TDfeAlertaToJson(Source: TDfeAlerta): string;
+    function TDfeAlertaFromJsonValue(Source: TJSONValue): TDfeAlerta;
+    function TDfeAlertaFromJson(Source: string): TDfeAlerta;
+    function TDfeAlertaListToJsonValue(Source: TDfeAlertaList): TJSONValue;
+    function TDfeAlertaListToJson(Source: TDfeAlertaList): string;
+    function TDfeAlertaListFromJsonValue(Source: TJSONValue): TDfeAlertaList;
+    function TDfeAlertaListFromJson(Source: string): TDfeAlertaList;
     function TDfeAutorEventoToJsonValue(Source: TDfeAutorEvento): TJSONValue;
     function TDfeAutorEventoToJson(Source: TDfeAutorEvento): string;
     function TDfeAutorEventoFromJsonValue(Source: TJSONValue): TDfeAutorEvento;
@@ -431,6 +459,34 @@ type
     function TCteOsCartaCorrecaoToJson(Source: TCteOsCartaCorrecao): string;
     function TCteOsCartaCorrecaoFromJsonValue(Source: TJSONValue): TCteOsCartaCorrecao;
     function TCteOsCartaCorrecaoFromJson(Source: string): TCteOsCartaCorrecao;
+    function TCteOsEventoGtvEspecieToJsonValue(Source: TCteOsEventoGtvEspecie): TJSONValue;
+    function TCteOsEventoGtvEspecieToJson(Source: TCteOsEventoGtvEspecie): string;
+    function TCteOsEventoGtvEspecieFromJsonValue(Source: TJSONValue): TCteOsEventoGtvEspecie;
+    function TCteOsEventoGtvEspecieFromJson(Source: string): TCteOsEventoGtvEspecie;
+    function TCteOsEventoGtvEspecieListToJsonValue(Source: TCteOsEventoGtvEspecieList): TJSONValue;
+    function TCteOsEventoGtvEspecieListToJson(Source: TCteOsEventoGtvEspecieList): string;
+    function TCteOsEventoGtvEspecieListFromJsonValue(Source: TJSONValue): TCteOsEventoGtvEspecieList;
+    function TCteOsEventoGtvEspecieListFromJson(Source: string): TCteOsEventoGtvEspecieList;
+    function TCteOsEventoGtvParticipanteToJsonValue(Source: TCteOsEventoGtvParticipante): TJSONValue;
+    function TCteOsEventoGtvParticipanteToJson(Source: TCteOsEventoGtvParticipante): string;
+    function TCteOsEventoGtvParticipanteFromJsonValue(Source: TJSONValue): TCteOsEventoGtvParticipante;
+    function TCteOsEventoGtvParticipanteFromJson(Source: string): TCteOsEventoGtvParticipante;
+    function TCteOsEventoGtvDocumentoToJsonValue(Source: TCteOsEventoGtvDocumento): TJSONValue;
+    function TCteOsEventoGtvDocumentoToJson(Source: TCteOsEventoGtvDocumento): string;
+    function TCteOsEventoGtvDocumentoFromJsonValue(Source: TJSONValue): TCteOsEventoGtvDocumento;
+    function TCteOsEventoGtvDocumentoFromJson(Source: string): TCteOsEventoGtvDocumento;
+    function TCteOsEventoGtvDocumentoListToJsonValue(Source: TCteOsEventoGtvDocumentoList): TJSONValue;
+    function TCteOsEventoGtvDocumentoListToJson(Source: TCteOsEventoGtvDocumentoList): string;
+    function TCteOsEventoGtvDocumentoListFromJsonValue(Source: TJSONValue): TCteOsEventoGtvDocumentoList;
+    function TCteOsEventoGtvDocumentoListFromJson(Source: string): TCteOsEventoGtvDocumentoList;
+    function TCteOsEventoGtvToJsonValue(Source: TCteOsEventoGtv): TJSONValue;
+    function TCteOsEventoGtvToJson(Source: TCteOsEventoGtv): string;
+    function TCteOsEventoGtvFromJsonValue(Source: TJSONValue): TCteOsEventoGtv;
+    function TCteOsEventoGtvFromJson(Source: string): TCteOsEventoGtv;
+    function TCteOsPedidoEventoToJsonValue(Source: TCteOsPedidoEvento): TJSONValue;
+    function TCteOsPedidoEventoToJson(Source: TCteOsPedidoEvento): string;
+    function TCteOsPedidoEventoFromJsonValue(Source: TJSONValue): TCteOsPedidoEvento;
+    function TCteOsPedidoEventoFromJson(Source: string): TCteOsPedidoEvento;
     function TDfeEventoToJsonValue(Source: TDfeEvento): TJSONValue;
     function TDfeEventoToJson(Source: TDfeEvento): string;
     function TDfeEventoFromJsonValue(Source: TJSONValue): TDfeEvento;
@@ -475,6 +531,10 @@ type
     function TInfoTomadorToJson(Source: TInfoTomador): string;
     function TInfoTomadorFromJsonValue(Source: TJSONValue): TInfoTomador;
     function TInfoTomadorFromJson(Source: string): TInfoTomador;
+    function TRTCInfoDestToJsonValue(Source: TRTCInfoDest): TJSONValue;
+    function TRTCInfoDestToJson(Source: TRTCInfoDest): string;
+    function TRTCInfoDestFromJsonValue(Source: TJSONValue): TRTCInfoDest;
+    function TRTCInfoDestFromJson(Source: string): TRTCInfoDest;
     function TInfoIntermediarioToJsonValue(Source: TInfoIntermediario): TJSONValue;
     function TInfoIntermediarioToJson(Source: TInfoIntermediario): string;
     function TInfoIntermediarioFromJsonValue(Source: TJSONValue): TInfoIntermediario;
@@ -631,10 +691,6 @@ type
     function TInfoRefNFSeToJson(Source: TInfoRefNFSe): string;
     function TInfoRefNFSeFromJsonValue(Source: TJSONValue): TInfoRefNFSe;
     function TInfoRefNFSeFromJson(Source: string): TInfoRefNFSe;
-    function TRTCInfoDestToJsonValue(Source: TRTCInfoDest): TJSONValue;
-    function TRTCInfoDestToJson(Source: TRTCInfoDest): string;
-    function TRTCInfoDestFromJsonValue(Source: TJSONValue): TRTCInfoDest;
-    function TRTCInfoDestFromJson(Source: string): TRTCInfoDest;
     function TRTCLocacaoImovelToJsonValue(Source: TRTCLocacaoImovel): TJSONValue;
     function TRTCLocacaoImovelToJson(Source: TRTCLocacaoImovel): string;
     function TRTCLocacaoImovelFromJsonValue(Source: TJSONValue): TRTCLocacaoImovel;
@@ -671,6 +727,34 @@ type
     function TRTCInfoBensMoveisListToJson(Source: TRTCInfoBensMoveisList): string;
     function TRTCInfoBensMoveisListFromJsonValue(Source: TJSONValue): TRTCInfoBensMoveisList;
     function TRTCInfoBensMoveisListFromJson(Source: string): TRTCInfoBensMoveisList;
+    function TRTCDetCobrancaCondominioToJsonValue(Source: TRTCDetCobrancaCondominio): TJSONValue;
+    function TRTCDetCobrancaCondominioToJson(Source: TRTCDetCobrancaCondominio): string;
+    function TRTCDetCobrancaCondominioFromJsonValue(Source: TJSONValue): TRTCDetCobrancaCondominio;
+    function TRTCDetCobrancaCondominioFromJson(Source: string): TRTCDetCobrancaCondominio;
+    function TRTCDetCobrancaCondominioListToJsonValue(Source: TRTCDetCobrancaCondominioList): TJSONValue;
+    function TRTCDetCobrancaCondominioListToJson(Source: TRTCDetCobrancaCondominioList): string;
+    function TRTCDetCobrancaCondominioListFromJsonValue(Source: TJSONValue): TRTCDetCobrancaCondominioList;
+    function TRTCDetCobrancaCondominioListFromJson(Source: string): TRTCDetCobrancaCondominioList;
+    function TRTCCobrancaCondominioToJsonValue(Source: TRTCCobrancaCondominio): TJSONValue;
+    function TRTCCobrancaCondominioToJson(Source: TRTCCobrancaCondominio): string;
+    function TRTCCobrancaCondominioFromJsonValue(Source: TJSONValue): TRTCCobrancaCondominio;
+    function TRTCCobrancaCondominioFromJson(Source: string): TRTCCobrancaCondominio;
+    function TRTCCobrancaCondominioListToJsonValue(Source: TRTCCobrancaCondominioList): TJSONValue;
+    function TRTCCobrancaCondominioListToJson(Source: TRTCCobrancaCondominioList): string;
+    function TRTCCobrancaCondominioListFromJsonValue(Source: TJSONValue): TRTCCobrancaCondominioList;
+    function TRTCCobrancaCondominioListFromJson(Source: string): TRTCCobrancaCondominioList;
+    function TRTCDescontoCondominioToJsonValue(Source: TRTCDescontoCondominio): TJSONValue;
+    function TRTCDescontoCondominioToJson(Source: TRTCDescontoCondominio): string;
+    function TRTCDescontoCondominioFromJsonValue(Source: TJSONValue): TRTCDescontoCondominio;
+    function TRTCDescontoCondominioFromJson(Source: string): TRTCDescontoCondominio;
+    function TRTCDescontoCondominioListToJsonValue(Source: TRTCDescontoCondominioList): TJSONValue;
+    function TRTCDescontoCondominioListToJson(Source: TRTCDescontoCondominioList): string;
+    function TRTCDescontoCondominioListFromJsonValue(Source: TJSONValue): TRTCDescontoCondominioList;
+    function TRTCDescontoCondominioListFromJson(Source: string): TRTCDescontoCondominioList;
+    function TRTCInfoCondominiosToJsonValue(Source: TRTCInfoCondominios): TJSONValue;
+    function TRTCInfoCondominiosToJson(Source: TRTCInfoCondominios): string;
+    function TRTCInfoCondominiosFromJsonValue(Source: TJSONValue): TRTCInfoCondominios;
+    function TRTCInfoCondominiosFromJson(Source: string): TRTCInfoCondominios;
     function TRTCListaDocFornecToJsonValue(Source: TRTCListaDocFornec): TJSONValue;
     function TRTCListaDocFornecToJson(Source: TRTCListaDocFornec): string;
     function TRTCListaDocFornecFromJsonValue(Source: TJSONValue): TRTCListaDocFornec;
@@ -847,6 +931,26 @@ type
     function TNfsePedidoCancelamentoToJson(Source: TNfsePedidoCancelamento): string;
     function TNfsePedidoCancelamentoFromJsonValue(Source: TJSONValue): TNfsePedidoCancelamento;
     function TNfsePedidoCancelamentoFromJson(Source: string): TNfsePedidoCancelamento;
+    function TNfsePedidoAnaliseFiscalToJsonValue(Source: TNfsePedidoAnaliseFiscal): TJSONValue;
+    function TNfsePedidoAnaliseFiscalToJson(Source: TNfsePedidoAnaliseFiscal): string;
+    function TNfsePedidoAnaliseFiscalFromJsonValue(Source: TJSONValue): TNfsePedidoAnaliseFiscal;
+    function TNfsePedidoAnaliseFiscalFromJson(Source: string): TNfsePedidoAnaliseFiscal;
+    function TNfseAnaliseFiscalToJsonValue(Source: TNfseAnaliseFiscal): TJSONValue;
+    function TNfseAnaliseFiscalToJson(Source: TNfseAnaliseFiscal): string;
+    function TNfseAnaliseFiscalFromJsonValue(Source: TJSONValue): TNfseAnaliseFiscal;
+    function TNfseAnaliseFiscalFromJson(Source: string): TNfseAnaliseFiscal;
+    function TNfseEventoToJsonValue(Source: TNfseEvento): TJSONValue;
+    function TNfseEventoToJson(Source: TNfseEvento): string;
+    function TNfseEventoFromJsonValue(Source: TJSONValue): TNfseEvento;
+    function TNfseEventoFromJson(Source: string): TNfseEvento;
+    function TNfseEventoListToJsonValue(Source: TNfseEventoList): TJSONValue;
+    function TNfseEventoListToJson(Source: TNfseEventoList): string;
+    function TNfseEventoListFromJsonValue(Source: TJSONValue): TNfseEventoList;
+    function TNfseEventoListFromJson(Source: string): TNfseEventoList;
+    function TNfseEventoListagemToJsonValue(Source: TNfseEventoListagem): TJSONValue;
+    function TNfseEventoListagemToJson(Source: TNfseEventoListagem): string;
+    function TNfseEventoListagemFromJsonValue(Source: TJSONValue): TNfseEventoListagem;
+    function TNfseEventoListagemFromJson(Source: string): TNfseEventoListagem;
     function TNfsePedidoSincronizacaoToJsonValue(Source: TNfsePedidoSincronizacao): TJSONValue;
     function TNfsePedidoSincronizacaoToJson(Source: TNfsePedidoSincronizacao): string;
     function TNfsePedidoSincronizacaoFromJsonValue(Source: TJSONValue): TNfsePedidoSincronizacao;
@@ -1155,6 +1259,10 @@ type
     function TNfcomSefazICMSSNToJson(Source: TNfcomSefazICMSSN): string;
     function TNfcomSefazICMSSNFromJsonValue(Source: TJSONValue): TNfcomSefazICMSSN;
     function TNfcomSefazICMSSNFromJson(Source: string): TNfcomSefazICMSSN;
+    function TNfcomSefazGICMSPrevistoPagtoAntecipToJsonValue(Source: TNfcomSefazGICMSPrevistoPagtoAntecip): TJSONValue;
+    function TNfcomSefazGICMSPrevistoPagtoAntecipToJson(Source: TNfcomSefazGICMSPrevistoPagtoAntecip): string;
+    function TNfcomSefazGICMSPrevistoPagtoAntecipFromJsonValue(Source: TJSONValue): TNfcomSefazGICMSPrevistoPagtoAntecip;
+    function TNfcomSefazGICMSPrevistoPagtoAntecipFromJson(Source: string): TNfcomSefazGICMSPrevistoPagtoAntecip;
     function TNfcomSefazICMSUFDestToJsonValue(Source: TNfcomSefazICMSUFDest): TJSONValue;
     function TNfcomSefazICMSUFDestToJson(Source: TNfcomSefazICMSUFDest): string;
     function TNfcomSefazICMSUFDestFromJsonValue(Source: TJSONValue): TNfcomSefazICMSUFDest;
@@ -1223,6 +1331,18 @@ type
     function TNfcomSefazCIBSToJson(Source: TNfcomSefazCIBS): string;
     function TNfcomSefazCIBSFromJsonValue(Source: TJSONValue): TNfcomSefazCIBS;
     function TNfcomSefazCIBSFromJson(Source: string): TNfcomSefazCIBS;
+    function TNfcomSefazGIBSSNToJsonValue(Source: TNfcomSefazGIBSSN): TJSONValue;
+    function TNfcomSefazGIBSSNToJson(Source: TNfcomSefazGIBSSN): string;
+    function TNfcomSefazGIBSSNFromJsonValue(Source: TJSONValue): TNfcomSefazGIBSSN;
+    function TNfcomSefazGIBSSNFromJson(Source: string): TNfcomSefazGIBSSN;
+    function TNfcomSefazGCBSSNToJsonValue(Source: TNfcomSefazGCBSSN): TJSONValue;
+    function TNfcomSefazGCBSSNToJson(Source: TNfcomSefazGCBSSN): string;
+    function TNfcomSefazGCBSSNFromJsonValue(Source: TJSONValue): TNfcomSefazGCBSSN;
+    function TNfcomSefazGCBSSNFromJson(Source: string): TNfcomSefazGCBSSN;
+    function TNfcomSefazTribSNToJsonValue(Source: TNfcomSefazTribSN): TJSONValue;
+    function TNfcomSefazTribSNToJson(Source: TNfcomSefazTribSN): string;
+    function TNfcomSefazTribSNFromJsonValue(Source: TJSONValue): TNfcomSefazTribSN;
+    function TNfcomSefazTribSNFromJson(Source: string): TNfcomSefazTribSN;
     function TNfcomSefazEstornoCredToJsonValue(Source: TNfcomSefazEstornoCred): TJSONValue;
     function TNfcomSefazEstornoCredToJson(Source: TNfcomSefazEstornoCred): string;
     function TNfcomSefazEstornoCredFromJsonValue(Source: TJSONValue): TNfcomSefazEstornoCred;
@@ -1235,6 +1355,10 @@ type
     function TNfcomSefazImpostoToJson(Source: TNfcomSefazImposto): string;
     function TNfcomSefazImpostoFromJsonValue(Source: TJSONValue): TNfcomSefazImposto;
     function TNfcomSefazImpostoFromJson(Source: string): TNfcomSefazImposto;
+    function TNfcomSefazGIBSCBSToJsonValue(Source: TNfcomSefazGIBSCBS): TJSONValue;
+    function TNfcomSefazGIBSCBSToJson(Source: TNfcomSefazGIBSCBS): string;
+    function TNfcomSefazGIBSCBSFromJsonValue(Source: TJSONValue): TNfcomSefazGIBSCBS;
+    function TNfcomSefazGIBSCBSFromJson(Source: string): TNfcomSefazGIBSCBS;
     function TNfcomSefazGProcToJsonValue(Source: TNfcomSefazGProc): TJSONValue;
     function TNfcomSefazGProcToJson(Source: TNfcomSefazGProc): string;
     function TNfcomSefazGProcFromJsonValue(Source: TJSONValue): TNfcomSefazGProc;
@@ -1295,6 +1419,10 @@ type
     function TNfcomSefazIBSCBSTotGCBSToJson(Source: TNfcomSefazIBSCBSTotGCBS): string;
     function TNfcomSefazIBSCBSTotGCBSFromJsonValue(Source: TJSONValue): TNfcomSefazIBSCBSTotGCBS;
     function TNfcomSefazIBSCBSTotGCBSFromJson(Source: string): TNfcomSefazIBSCBSTotGCBS;
+    function TNfcomSefazGTribSNToJsonValue(Source: TNfcomSefazGTribSN): TJSONValue;
+    function TNfcomSefazGTribSNToJson(Source: TNfcomSefazGTribSN): string;
+    function TNfcomSefazGTribSNFromJsonValue(Source: TJSONValue): TNfcomSefazGTribSN;
+    function TNfcomSefazGTribSNFromJson(Source: string): TNfcomSefazGTribSN;
     function TNfcomSefazGEstornoCredToJsonValue(Source: TNfcomSefazGEstornoCred): TJSONValue;
     function TNfcomSefazGEstornoCredToJson(Source: TNfcomSefazGEstornoCred): string;
     function TNfcomSefazGEstornoCredFromJsonValue(Source: TJSONValue): TNfcomSefazGEstornoCred;
@@ -1351,6 +1479,26 @@ type
     function TNfcomPedidoCancelamentoToJson(Source: TNfcomPedidoCancelamento): string;
     function TNfcomPedidoCancelamentoFromJsonValue(Source: TJSONValue): TNfcomPedidoCancelamento;
     function TNfcomPedidoCancelamentoFromJson(Source: string): TNfcomPedidoCancelamento;
+    function TDfeEventoListToJsonValue(Source: TDfeEventoList): TJSONValue;
+    function TDfeEventoListToJson(Source: TDfeEventoList): string;
+    function TDfeEventoListFromJsonValue(Source: TJSONValue): TDfeEventoList;
+    function TDfeEventoListFromJson(Source: string): TDfeEventoList;
+    function TDfeEventoListagemToJsonValue(Source: TDfeEventoListagem): TJSONValue;
+    function TDfeEventoListagemToJson(Source: TDfeEventoListagem): string;
+    function TDfeEventoListagemFromJsonValue(Source: TJSONValue): TDfeEventoListagem;
+    function TDfeEventoListagemFromJson(Source: string): TDfeEventoListagem;
+    function TNfcomEventoVinculacaoPagamentoToJsonValue(Source: TNfcomEventoVinculacaoPagamento): TJSONValue;
+    function TNfcomEventoVinculacaoPagamentoToJson(Source: TNfcomEventoVinculacaoPagamento): string;
+    function TNfcomEventoVinculacaoPagamentoFromJsonValue(Source: TJSONValue): TNfcomEventoVinculacaoPagamento;
+    function TNfcomEventoVinculacaoPagamentoFromJson(Source: string): TNfcomEventoVinculacaoPagamento;
+    function TNfcomEventoCancelamentoToJsonValue(Source: TNfcomEventoCancelamento): TJSONValue;
+    function TNfcomEventoCancelamentoToJson(Source: TNfcomEventoCancelamento): string;
+    function TNfcomEventoCancelamentoFromJsonValue(Source: TJSONValue): TNfcomEventoCancelamento;
+    function TNfcomEventoCancelamentoFromJson(Source: string): TNfcomEventoCancelamento;
+    function TNfcomPedidoEventoToJsonValue(Source: TNfcomPedidoEvento): TJSONValue;
+    function TNfcomPedidoEventoToJson(Source: TNfcomPedidoEvento): string;
+    function TNfcomPedidoEventoFromJsonValue(Source: TJSONValue): TNfcomPedidoEvento;
+    function TNfcomPedidoEventoFromJson(Source: string): TNfcomPedidoEvento;
     function TContaCotaToJsonValue(Source: TContaCota): TJSONValue;
     function TContaCotaToJson(Source: TContaCota): string;
     function TContaCotaFromJsonValue(Source: TJSONValue): TContaCota;
@@ -1399,6 +1547,10 @@ type
     function TCteSefazGPagAntecipadoToJson(Source: TCteSefazGPagAntecipado): string;
     function TCteSefazGPagAntecipadoFromJsonValue(Source: TJSONValue): TCteSefazGPagAntecipado;
     function TCteSefazGPagAntecipadoFromJson(Source: string): TCteSefazGPagAntecipado;
+    function TCteSefazGMultaJurosToJsonValue(Source: TCteSefazGMultaJuros): TJSONValue;
+    function TCteSefazGMultaJurosToJson(Source: TCteSefazGMultaJuros): string;
+    function TCteSefazGMultaJurosFromJsonValue(Source: TJSONValue): TCteSefazGMultaJuros;
+    function TCteSefazGMultaJurosFromJson(Source: string): TCteSefazGMultaJuros;
     function TCteSefazIdeToJsonValue(Source: TCteSefazIde): TJSONValue;
     function TCteSefazIdeToJson(Source: TCteSefazIde): string;
     function TCteSefazIdeFromJsonValue(Source: TJSONValue): TCteSefazIde;
@@ -1527,6 +1679,10 @@ type
     function TCteSefazICMSSNToJson(Source: TCteSefazICMSSN): string;
     function TCteSefazICMSSNFromJsonValue(Source: TJSONValue): TCteSefazICMSSN;
     function TCteSefazICMSSNFromJson(Source: string): TCteSefazICMSSN;
+    function TCteSefazGICMSPrevistoPagtoAntecipToJsonValue(Source: TCteSefazGICMSPrevistoPagtoAntecip): TJSONValue;
+    function TCteSefazGICMSPrevistoPagtoAntecipToJson(Source: TCteSefazGICMSPrevistoPagtoAntecip): string;
+    function TCteSefazGICMSPrevistoPagtoAntecipFromJsonValue(Source: TJSONValue): TCteSefazGICMSPrevistoPagtoAntecip;
+    function TCteSefazGICMSPrevistoPagtoAntecipFromJson(Source: string): TCteSefazGICMSPrevistoPagtoAntecip;
     function TCteSefazImpToJsonValue(Source: TCteSefazImp): TJSONValue;
     function TCteSefazImpToJson(Source: TCteSefazImp): string;
     function TCteSefazImpFromJsonValue(Source: TJSONValue): TCteSefazImp;
@@ -1575,6 +1731,18 @@ type
     function TCteSefazCIBSToJson(Source: TCteSefazCIBS): string;
     function TCteSefazCIBSFromJsonValue(Source: TJSONValue): TCteSefazCIBS;
     function TCteSefazCIBSFromJson(Source: string): TCteSefazCIBS;
+    function TCteSefazGIBSSNToJsonValue(Source: TCteSefazGIBSSN): TJSONValue;
+    function TCteSefazGIBSSNToJson(Source: TCteSefazGIBSSN): string;
+    function TCteSefazGIBSSNFromJsonValue(Source: TJSONValue): TCteSefazGIBSSN;
+    function TCteSefazGIBSSNFromJson(Source: string): TCteSefazGIBSSN;
+    function TCteSefazGCBSSNToJsonValue(Source: TCteSefazGCBSSN): TJSONValue;
+    function TCteSefazGCBSSNToJson(Source: TCteSefazGCBSSN): string;
+    function TCteSefazGCBSSNFromJsonValue(Source: TJSONValue): TCteSefazGCBSSN;
+    function TCteSefazGCBSSNFromJson(Source: string): TCteSefazGCBSSN;
+    function TCteSefazTribSNToJsonValue(Source: TCteSefazTribSN): TJSONValue;
+    function TCteSefazTribSNToJson(Source: TCteSefazTribSN): string;
+    function TCteSefazTribSNFromJsonValue(Source: TJSONValue): TCteSefazTribSN;
+    function TCteSefazTribSNFromJson(Source: string): TCteSefazTribSN;
     function TCteSefazEstornoCredToJsonValue(Source: TCteSefazEstornoCred): TJSONValue;
     function TCteSefazEstornoCredToJson(Source: TCteSefazEstornoCred): string;
     function TCteSefazEstornoCredFromJsonValue(Source: TJSONValue): TCteSefazEstornoCred;
@@ -1935,6 +2103,10 @@ type
     function TCteSimpSefazGPagAntecipadoSimpToJson(Source: TCteSimpSefazGPagAntecipadoSimp): string;
     function TCteSimpSefazGPagAntecipadoSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGPagAntecipadoSimp;
     function TCteSimpSefazGPagAntecipadoSimpFromJson(Source: string): TCteSimpSefazGPagAntecipadoSimp;
+    function TCteSimpSefazGMultaJurosSimpToJsonValue(Source: TCteSimpSefazGMultaJurosSimp): TJSONValue;
+    function TCteSimpSefazGMultaJurosSimpToJson(Source: TCteSimpSefazGMultaJurosSimp): string;
+    function TCteSimpSefazGMultaJurosSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGMultaJurosSimp;
+    function TCteSimpSefazGMultaJurosSimpFromJson(Source: string): TCteSimpSefazGMultaJurosSimp;
     function TCteSimpSefazIdeSimpToJsonValue(Source: TCteSimpSefazIdeSimp): TJSONValue;
     function TCteSimpSefazIdeSimpToJson(Source: TCteSimpSefazIdeSimp): string;
     function TCteSimpSefazIdeSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazIdeSimp;
@@ -2007,6 +2179,66 @@ type
     function TCteSimpSefazCompSimpListToJson(Source: TCteSimpSefazCompSimpList): string;
     function TCteSimpSefazCompSimpListFromJsonValue(Source: TJSONValue): TCteSimpSefazCompSimpList;
     function TCteSimpSefazCompSimpListFromJson(Source: string): TCteSimpSefazCompSimpList;
+    function TCteSimpSefazDifSimpToJsonValue(Source: TCteSimpSefazDifSimp): TJSONValue;
+    function TCteSimpSefazDifSimpToJson(Source: TCteSimpSefazDifSimp): string;
+    function TCteSimpSefazDifSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazDifSimp;
+    function TCteSimpSefazDifSimpFromJson(Source: string): TCteSimpSefazDifSimp;
+    function TCteSimpSefazDevTribSimpToJsonValue(Source: TCteSimpSefazDevTribSimp): TJSONValue;
+    function TCteSimpSefazDevTribSimpToJson(Source: TCteSimpSefazDevTribSimp): string;
+    function TCteSimpSefazDevTribSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazDevTribSimp;
+    function TCteSimpSefazDevTribSimpFromJson(Source: string): TCteSimpSefazDevTribSimp;
+    function TCteSimpSefazRedSimpToJsonValue(Source: TCteSimpSefazRedSimp): TJSONValue;
+    function TCteSimpSefazRedSimpToJson(Source: TCteSimpSefazRedSimp): string;
+    function TCteSimpSefazRedSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazRedSimp;
+    function TCteSimpSefazRedSimpFromJson(Source: string): TCteSimpSefazRedSimp;
+    function TCteSimpSefazGIBSUFSimpToJsonValue(Source: TCteSimpSefazGIBSUFSimp): TJSONValue;
+    function TCteSimpSefazGIBSUFSimpToJson(Source: TCteSimpSefazGIBSUFSimp): string;
+    function TCteSimpSefazGIBSUFSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSUFSimp;
+    function TCteSimpSefazGIBSUFSimpFromJson(Source: string): TCteSimpSefazGIBSUFSimp;
+    function TCteSimpSefazGIBSMunSimpToJsonValue(Source: TCteSimpSefazGIBSMunSimp): TJSONValue;
+    function TCteSimpSefazGIBSMunSimpToJson(Source: TCteSimpSefazGIBSMunSimp): string;
+    function TCteSimpSefazGIBSMunSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSMunSimp;
+    function TCteSimpSefazGIBSMunSimpFromJson(Source: string): TCteSimpSefazGIBSMunSimp;
+    function TCteSimpSefazALCZFMCBSSimpToJsonValue(Source: TCteSimpSefazALCZFMCBSSimp): TJSONValue;
+    function TCteSimpSefazALCZFMCBSSimpToJson(Source: TCteSimpSefazALCZFMCBSSimp): string;
+    function TCteSimpSefazALCZFMCBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazALCZFMCBSSimp;
+    function TCteSimpSefazALCZFMCBSSimpFromJson(Source: string): TCteSimpSefazALCZFMCBSSimp;
+    function TCteSimpSefazGCBSSimpToJsonValue(Source: TCteSimpSefazGCBSSimp): TJSONValue;
+    function TCteSimpSefazGCBSSimpToJson(Source: TCteSimpSefazGCBSSimp): string;
+    function TCteSimpSefazGCBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGCBSSimp;
+    function TCteSimpSefazGCBSSimpFromJson(Source: string): TCteSimpSefazGCBSSimp;
+    function TCteSimpSefazTribRegularSimpToJsonValue(Source: TCteSimpSefazTribRegularSimp): TJSONValue;
+    function TCteSimpSefazTribRegularSimpToJson(Source: TCteSimpSefazTribRegularSimp): string;
+    function TCteSimpSefazTribRegularSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribRegularSimp;
+    function TCteSimpSefazTribRegularSimpFromJson(Source: string): TCteSimpSefazTribRegularSimp;
+    function TCteSimpSefazTribCompraGovSimpToJsonValue(Source: TCteSimpSefazTribCompraGovSimp): TJSONValue;
+    function TCteSimpSefazTribCompraGovSimpToJson(Source: TCteSimpSefazTribCompraGovSimp): string;
+    function TCteSimpSefazTribCompraGovSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribCompraGovSimp;
+    function TCteSimpSefazTribCompraGovSimpFromJson(Source: string): TCteSimpSefazTribCompraGovSimp;
+    function TCteSimpSefazCIBSSimpToJsonValue(Source: TCteSimpSefazCIBSSimp): TJSONValue;
+    function TCteSimpSefazCIBSSimpToJson(Source: TCteSimpSefazCIBSSimp): string;
+    function TCteSimpSefazCIBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazCIBSSimp;
+    function TCteSimpSefazCIBSSimpFromJson(Source: string): TCteSimpSefazCIBSSimp;
+    function TCteSimpSefazGIBSSNSimpToJsonValue(Source: TCteSimpSefazGIBSSNSimp): TJSONValue;
+    function TCteSimpSefazGIBSSNSimpToJson(Source: TCteSimpSefazGIBSSNSimp): string;
+    function TCteSimpSefazGIBSSNSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSSNSimp;
+    function TCteSimpSefazGIBSSNSimpFromJson(Source: string): TCteSimpSefazGIBSSNSimp;
+    function TCteSimpSefazGCBSSNSimpToJsonValue(Source: TCteSimpSefazGCBSSNSimp): TJSONValue;
+    function TCteSimpSefazGCBSSNSimpToJson(Source: TCteSimpSefazGCBSSNSimp): string;
+    function TCteSimpSefazGCBSSNSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGCBSSNSimp;
+    function TCteSimpSefazGCBSSNSimpFromJson(Source: string): TCteSimpSefazGCBSSNSimp;
+    function TCteSimpSefazTribSNSimpToJsonValue(Source: TCteSimpSefazTribSNSimp): TJSONValue;
+    function TCteSimpSefazTribSNSimpToJson(Source: TCteSimpSefazTribSNSimp): string;
+    function TCteSimpSefazTribSNSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribSNSimp;
+    function TCteSimpSefazTribSNSimpFromJson(Source: string): TCteSimpSefazTribSNSimp;
+    function TCteSimpSefazEstornoCredSimpToJsonValue(Source: TCteSimpSefazEstornoCredSimp): TJSONValue;
+    function TCteSimpSefazEstornoCredSimpToJson(Source: TCteSimpSefazEstornoCredSimp): string;
+    function TCteSimpSefazEstornoCredSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazEstornoCredSimp;
+    function TCteSimpSefazEstornoCredSimpFromJson(Source: string): TCteSimpSefazEstornoCredSimp;
+    function TCteSimpSefazTribCTeSimpToJsonValue(Source: TCteSimpSefazTribCTeSimp): TJSONValue;
+    function TCteSimpSefazTribCTeSimpToJson(Source: TCteSimpSefazTribCTeSimp): string;
+    function TCteSimpSefazTribCTeSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribCTeSimp;
+    function TCteSimpSefazTribCTeSimpFromJson(Source: string): TCteSimpSefazTribCTeSimp;
     function TCteSimpSefazLacUnidCargaSimpToJsonValue(Source: TCteSimpSefazLacUnidCargaSimp): TJSONValue;
     function TCteSimpSefazLacUnidCargaSimpToJson(Source: TCteSimpSefazLacUnidCargaSimp): string;
     function TCteSimpSefazLacUnidCargaSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazLacUnidCargaSimp;
@@ -2247,6 +2479,10 @@ type
     function TCteSimpSefazICMSSNSimpToJson(Source: TCteSimpSefazICMSSNSimp): string;
     function TCteSimpSefazICMSSNSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazICMSSNSimp;
     function TCteSimpSefazICMSSNSimpFromJson(Source: string): TCteSimpSefazICMSSNSimp;
+    function TCteSimpSefazGICMSPrevistoPagtoAntecipSimpToJsonValue(Source: TCteSimpSefazGICMSPrevistoPagtoAntecipSimp): TJSONValue;
+    function TCteSimpSefazGICMSPrevistoPagtoAntecipSimpToJson(Source: TCteSimpSefazGICMSPrevistoPagtoAntecipSimp): string;
+    function TCteSimpSefazGICMSPrevistoPagtoAntecipSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGICMSPrevistoPagtoAntecipSimp;
+    function TCteSimpSefazGICMSPrevistoPagtoAntecipSimpFromJson(Source: string): TCteSimpSefazGICMSPrevistoPagtoAntecipSimp;
     function TCteSimpSefazImpSimpToJsonValue(Source: TCteSimpSefazImpSimp): TJSONValue;
     function TCteSimpSefazImpSimpToJson(Source: TCteSimpSefazImpSimp): string;
     function TCteSimpSefazImpSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazImpSimp;
@@ -2255,54 +2491,6 @@ type
     function TCteSimpSefazICMSUFFimSimpToJson(Source: TCteSimpSefazICMSUFFimSimp): string;
     function TCteSimpSefazICMSUFFimSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazICMSUFFimSimp;
     function TCteSimpSefazICMSUFFimSimpFromJson(Source: string): TCteSimpSefazICMSUFFimSimp;
-    function TCteSimpSefazDifSimpToJsonValue(Source: TCteSimpSefazDifSimp): TJSONValue;
-    function TCteSimpSefazDifSimpToJson(Source: TCteSimpSefazDifSimp): string;
-    function TCteSimpSefazDifSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazDifSimp;
-    function TCteSimpSefazDifSimpFromJson(Source: string): TCteSimpSefazDifSimp;
-    function TCteSimpSefazDevTribSimpToJsonValue(Source: TCteSimpSefazDevTribSimp): TJSONValue;
-    function TCteSimpSefazDevTribSimpToJson(Source: TCteSimpSefazDevTribSimp): string;
-    function TCteSimpSefazDevTribSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazDevTribSimp;
-    function TCteSimpSefazDevTribSimpFromJson(Source: string): TCteSimpSefazDevTribSimp;
-    function TCteSimpSefazRedSimpToJsonValue(Source: TCteSimpSefazRedSimp): TJSONValue;
-    function TCteSimpSefazRedSimpToJson(Source: TCteSimpSefazRedSimp): string;
-    function TCteSimpSefazRedSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazRedSimp;
-    function TCteSimpSefazRedSimpFromJson(Source: string): TCteSimpSefazRedSimp;
-    function TCteSimpSefazGIBSUFSimpToJsonValue(Source: TCteSimpSefazGIBSUFSimp): TJSONValue;
-    function TCteSimpSefazGIBSUFSimpToJson(Source: TCteSimpSefazGIBSUFSimp): string;
-    function TCteSimpSefazGIBSUFSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSUFSimp;
-    function TCteSimpSefazGIBSUFSimpFromJson(Source: string): TCteSimpSefazGIBSUFSimp;
-    function TCteSimpSefazGIBSMunSimpToJsonValue(Source: TCteSimpSefazGIBSMunSimp): TJSONValue;
-    function TCteSimpSefazGIBSMunSimpToJson(Source: TCteSimpSefazGIBSMunSimp): string;
-    function TCteSimpSefazGIBSMunSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSMunSimp;
-    function TCteSimpSefazGIBSMunSimpFromJson(Source: string): TCteSimpSefazGIBSMunSimp;
-    function TCteSimpSefazALCZFMCBSSimpToJsonValue(Source: TCteSimpSefazALCZFMCBSSimp): TJSONValue;
-    function TCteSimpSefazALCZFMCBSSimpToJson(Source: TCteSimpSefazALCZFMCBSSimp): string;
-    function TCteSimpSefazALCZFMCBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazALCZFMCBSSimp;
-    function TCteSimpSefazALCZFMCBSSimpFromJson(Source: string): TCteSimpSefazALCZFMCBSSimp;
-    function TCteSimpSefazGCBSSimpToJsonValue(Source: TCteSimpSefazGCBSSimp): TJSONValue;
-    function TCteSimpSefazGCBSSimpToJson(Source: TCteSimpSefazGCBSSimp): string;
-    function TCteSimpSefazGCBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGCBSSimp;
-    function TCteSimpSefazGCBSSimpFromJson(Source: string): TCteSimpSefazGCBSSimp;
-    function TCteSimpSefazTribRegularSimpToJsonValue(Source: TCteSimpSefazTribRegularSimp): TJSONValue;
-    function TCteSimpSefazTribRegularSimpToJson(Source: TCteSimpSefazTribRegularSimp): string;
-    function TCteSimpSefazTribRegularSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribRegularSimp;
-    function TCteSimpSefazTribRegularSimpFromJson(Source: string): TCteSimpSefazTribRegularSimp;
-    function TCteSimpSefazTribCompraGovSimpToJsonValue(Source: TCteSimpSefazTribCompraGovSimp): TJSONValue;
-    function TCteSimpSefazTribCompraGovSimpToJson(Source: TCteSimpSefazTribCompraGovSimp): string;
-    function TCteSimpSefazTribCompraGovSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribCompraGovSimp;
-    function TCteSimpSefazTribCompraGovSimpFromJson(Source: string): TCteSimpSefazTribCompraGovSimp;
-    function TCteSimpSefazCIBSSimpToJsonValue(Source: TCteSimpSefazCIBSSimp): TJSONValue;
-    function TCteSimpSefazCIBSSimpToJson(Source: TCteSimpSefazCIBSSimp): string;
-    function TCteSimpSefazCIBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazCIBSSimp;
-    function TCteSimpSefazCIBSSimpFromJson(Source: string): TCteSimpSefazCIBSSimp;
-    function TCteSimpSefazEstornoCredSimpToJsonValue(Source: TCteSimpSefazEstornoCredSimp): TJSONValue;
-    function TCteSimpSefazEstornoCredSimpToJson(Source: TCteSimpSefazEstornoCredSimp): string;
-    function TCteSimpSefazEstornoCredSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazEstornoCredSimp;
-    function TCteSimpSefazEstornoCredSimpFromJson(Source: string): TCteSimpSefazEstornoCredSimp;
-    function TCteSimpSefazTribCTeSimpToJsonValue(Source: TCteSimpSefazTribCTeSimp): TJSONValue;
-    function TCteSimpSefazTribCTeSimpToJson(Source: TCteSimpSefazTribCTeSimp): string;
-    function TCteSimpSefazTribCTeSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribCTeSimp;
-    function TCteSimpSefazTribCTeSimpFromJson(Source: string): TCteSimpSefazTribCTeSimp;
     function TCteSimpSefazInfCteImpSimpToJsonValue(Source: TCteSimpSefazInfCteImpSimp): TJSONValue;
     function TCteSimpSefazInfCteImpSimpToJson(Source: TCteSimpSefazInfCteImpSimp): string;
     function TCteSimpSefazInfCteImpSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazInfCteImpSimp;
@@ -2319,6 +2507,34 @@ type
     function TCteSimpSefazPgtoVincSimpToJson(Source: TCteSimpSefazPgtoVincSimp): string;
     function TCteSimpSefazPgtoVincSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazPgtoVincSimp;
     function TCteSimpSefazPgtoVincSimpFromJson(Source: string): TCteSimpSefazPgtoVincSimp;
+    function TCteSimpSefazGIBSGIBSUFSimpToJsonValue(Source: TCteSimpSefazGIBSGIBSUFSimp): TJSONValue;
+    function TCteSimpSefazGIBSGIBSUFSimpToJson(Source: TCteSimpSefazGIBSGIBSUFSimp): string;
+    function TCteSimpSefazGIBSGIBSUFSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSGIBSUFSimp;
+    function TCteSimpSefazGIBSGIBSUFSimpFromJson(Source: string): TCteSimpSefazGIBSGIBSUFSimp;
+    function TCteSimpSefazGIBSGIBSMunSimpToJsonValue(Source: TCteSimpSefazGIBSGIBSMunSimp): TJSONValue;
+    function TCteSimpSefazGIBSGIBSMunSimpToJson(Source: TCteSimpSefazGIBSGIBSMunSimp): string;
+    function TCteSimpSefazGIBSGIBSMunSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSGIBSMunSimp;
+    function TCteSimpSefazGIBSGIBSMunSimpFromJson(Source: string): TCteSimpSefazGIBSGIBSMunSimp;
+    function TCteSimpSefazGIBSSimpToJsonValue(Source: TCteSimpSefazGIBSSimp): TJSONValue;
+    function TCteSimpSefazGIBSSimpToJson(Source: TCteSimpSefazGIBSSimp): string;
+    function TCteSimpSefazGIBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSSimp;
+    function TCteSimpSefazGIBSSimpFromJson(Source: string): TCteSimpSefazGIBSSimp;
+    function TCteSimpSefazIBSCBSTotGCBSSimpToJsonValue(Source: TCteSimpSefazIBSCBSTotGCBSSimp): TJSONValue;
+    function TCteSimpSefazIBSCBSTotGCBSSimpToJson(Source: TCteSimpSefazIBSCBSTotGCBSSimp): string;
+    function TCteSimpSefazIBSCBSTotGCBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazIBSCBSTotGCBSSimp;
+    function TCteSimpSefazIBSCBSTotGCBSSimpFromJson(Source: string): TCteSimpSefazIBSCBSTotGCBSSimp;
+    function TCteSimpSefazGTribSNSimpToJsonValue(Source: TCteSimpSefazGTribSNSimp): TJSONValue;
+    function TCteSimpSefazGTribSNSimpToJson(Source: TCteSimpSefazGTribSNSimp): string;
+    function TCteSimpSefazGTribSNSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGTribSNSimp;
+    function TCteSimpSefazGTribSNSimpFromJson(Source: string): TCteSimpSefazGTribSNSimp;
+    function TCteSimpSefazGEstornoCredSimpToJsonValue(Source: TCteSimpSefazGEstornoCredSimp): TJSONValue;
+    function TCteSimpSefazGEstornoCredSimpToJson(Source: TCteSimpSefazGEstornoCredSimp): string;
+    function TCteSimpSefazGEstornoCredSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGEstornoCredSimp;
+    function TCteSimpSefazGEstornoCredSimpFromJson(Source: string): TCteSimpSefazGEstornoCredSimp;
+    function TCteSimpSefazIBSCBSTotSimpToJsonValue(Source: TCteSimpSefazIBSCBSTotSimp): TJSONValue;
+    function TCteSimpSefazIBSCBSTotSimpToJson(Source: TCteSimpSefazIBSCBSTotSimp): string;
+    function TCteSimpSefazIBSCBSTotSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazIBSCBSTotSimp;
+    function TCteSimpSefazIBSCBSTotSimpFromJson(Source: string): TCteSimpSefazIBSCBSTotSimp;
     function TCteSimpSefazTotalSimpToJsonValue(Source: TCteSimpSefazTotalSimp): TJSONValue;
     function TCteSimpSefazTotalSimpToJson(Source: TCteSimpSefazTotalSimp): string;
     function TCteSimpSefazTotalSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTotalSimp;
@@ -2371,6 +2587,26 @@ type
     function TCteCartaCorrecaoToJson(Source: TCteCartaCorrecao): string;
     function TCteCartaCorrecaoFromJsonValue(Source: TJSONValue): TCteCartaCorrecao;
     function TCteCartaCorrecaoFromJson(Source: string): TCteCartaCorrecao;
+    function TCteEventoCancelamentoToJsonValue(Source: TCteEventoCancelamento): TJSONValue;
+    function TCteEventoCancelamentoToJson(Source: TCteEventoCancelamento): string;
+    function TCteEventoCancelamentoFromJsonValue(Source: TJSONValue): TCteEventoCancelamento;
+    function TCteEventoCancelamentoFromJson(Source: string): TCteEventoCancelamento;
+    function TCteEventoInsucessoEntregaToJsonValue(Source: TCteEventoInsucessoEntrega): TJSONValue;
+    function TCteEventoInsucessoEntregaToJson(Source: TCteEventoInsucessoEntrega): string;
+    function TCteEventoInsucessoEntregaFromJsonValue(Source: TJSONValue): TCteEventoInsucessoEntrega;
+    function TCteEventoInsucessoEntregaFromJson(Source: string): TCteEventoInsucessoEntrega;
+    function TCteEventoComprovanteEntregaToJsonValue(Source: TCteEventoComprovanteEntrega): TJSONValue;
+    function TCteEventoComprovanteEntregaToJson(Source: TCteEventoComprovanteEntrega): string;
+    function TCteEventoComprovanteEntregaFromJsonValue(Source: TJSONValue): TCteEventoComprovanteEntrega;
+    function TCteEventoComprovanteEntregaFromJson(Source: string): TCteEventoComprovanteEntrega;
+    function TCteEventoRegistroMultimodalToJsonValue(Source: TCteEventoRegistroMultimodal): TJSONValue;
+    function TCteEventoRegistroMultimodalToJson(Source: TCteEventoRegistroMultimodal): string;
+    function TCteEventoRegistroMultimodalFromJsonValue(Source: TJSONValue): TCteEventoRegistroMultimodal;
+    function TCteEventoRegistroMultimodalFromJson(Source: string): TCteEventoRegistroMultimodal;
+    function TCtePedidoEventoToJsonValue(Source: TCtePedidoEvento): TJSONValue;
+    function TCtePedidoEventoToJson(Source: TCtePedidoEvento): string;
+    function TCtePedidoEventoFromJsonValue(Source: TJSONValue): TCtePedidoEvento;
+    function TCtePedidoEventoFromJson(Source: string): TCtePedidoEvento;
     function TMdfeNaoEncerradoToJsonValue(Source: TMdfeNaoEncerrado): TJSONValue;
     function TMdfeNaoEncerradoToJson(Source: TMdfeNaoEncerrado): string;
     function TMdfeNaoEncerradoFromJsonValue(Source: TJSONValue): TMdfeNaoEncerrado;
@@ -2823,6 +3059,18 @@ type
     function TMdfeInclusaoDfeToJson(Source: TMdfeInclusaoDfe): string;
     function TMdfeInclusaoDfeFromJsonValue(Source: TJSONValue): TMdfeInclusaoDfe;
     function TMdfeInclusaoDfeFromJson(Source: string): TMdfeInclusaoDfe;
+    function TMdfeEventoPagamentoOperacaoToJsonValue(Source: TMdfeEventoPagamentoOperacao): TJSONValue;
+    function TMdfeEventoPagamentoOperacaoToJson(Source: TMdfeEventoPagamentoOperacao): string;
+    function TMdfeEventoPagamentoOperacaoFromJsonValue(Source: TJSONValue): TMdfeEventoPagamentoOperacao;
+    function TMdfeEventoPagamentoOperacaoFromJson(Source: string): TMdfeEventoPagamentoOperacao;
+    function TMdfeEventoAlteracaoPagamentoToJsonValue(Source: TMdfeEventoAlteracaoPagamento): TJSONValue;
+    function TMdfeEventoAlteracaoPagamentoToJson(Source: TMdfeEventoAlteracaoPagamento): string;
+    function TMdfeEventoAlteracaoPagamentoFromJsonValue(Source: TJSONValue): TMdfeEventoAlteracaoPagamento;
+    function TMdfeEventoAlteracaoPagamentoFromJson(Source: string): TMdfeEventoAlteracaoPagamento;
+    function TMdfePedidoEventoToJsonValue(Source: TMdfePedidoEvento): TJSONValue;
+    function TMdfePedidoEventoToJson(Source: TMdfePedidoEvento): string;
+    function TMdfePedidoEventoFromJsonValue(Source: TJSONValue): TMdfePedidoEvento;
+    function TMdfePedidoEventoFromJson(Source: string): TMdfePedidoEvento;
     function TDfeContribuinteEnderecoToJsonValue(Source: TDfeContribuinteEndereco): TJSONValue;
     function TDfeContribuinteEnderecoToJson(Source: TDfeContribuinteEndereco): string;
     function TDfeContribuinteEnderecoFromJsonValue(Source: TJSONValue): TDfeContribuinteEndereco;
@@ -3079,6 +3327,10 @@ type
     function TNfeSefazICMSSN900ToJson(Source: TNfeSefazICMSSN900): string;
     function TNfeSefazICMSSN900FromJsonValue(Source: TJSONValue): TNfeSefazICMSSN900;
     function TNfeSefazICMSSN900FromJson(Source: string): TNfeSefazICMSSN900;
+    function TNfeSefazICMSPrevistoPagtoAntecipToJsonValue(Source: TNfeSefazICMSPrevistoPagtoAntecip): TJSONValue;
+    function TNfeSefazICMSPrevistoPagtoAntecipToJson(Source: TNfeSefazICMSPrevistoPagtoAntecip): string;
+    function TNfeSefazICMSPrevistoPagtoAntecipFromJsonValue(Source: TJSONValue): TNfeSefazICMSPrevistoPagtoAntecip;
+    function TNfeSefazICMSPrevistoPagtoAntecipFromJson(Source: string): TNfeSefazICMSPrevistoPagtoAntecip;
     function TNfeSefazICMSToJsonValue(Source: TNfeSefazICMS): TJSONValue;
     function TNfeSefazICMSToJson(Source: TNfeSefazICMS): string;
     function TNfeSefazICMSFromJsonValue(Source: TJSONValue): TNfeSefazICMS;
@@ -3291,6 +3543,18 @@ type
     function TNfeSefazAjusteCompetToJson(Source: TNfeSefazAjusteCompet): string;
     function TNfeSefazAjusteCompetFromJsonValue(Source: TJSONValue): TNfeSefazAjusteCompet;
     function TNfeSefazAjusteCompetFromJson(Source: string): TNfeSefazAjusteCompet;
+    function TNfeSefazGIBSSNToJsonValue(Source: TNfeSefazGIBSSN): TJSONValue;
+    function TNfeSefazGIBSSNToJson(Source: TNfeSefazGIBSSN): string;
+    function TNfeSefazGIBSSNFromJsonValue(Source: TJSONValue): TNfeSefazGIBSSN;
+    function TNfeSefazGIBSSNFromJson(Source: string): TNfeSefazGIBSSN;
+    function TNfeSefazGCBSSNToJsonValue(Source: TNfeSefazGCBSSN): TJSONValue;
+    function TNfeSefazGCBSSNToJson(Source: TNfeSefazGCBSSN): string;
+    function TNfeSefazGCBSSNFromJsonValue(Source: TJSONValue): TNfeSefazGCBSSN;
+    function TNfeSefazGCBSSNFromJson(Source: string): TNfeSefazGCBSSN;
+    function TNfeSefazTribSNToJsonValue(Source: TNfeSefazTribSN): TJSONValue;
+    function TNfeSefazTribSNToJson(Source: TNfeSefazTribSN): string;
+    function TNfeSefazTribSNFromJsonValue(Source: TJSONValue): TNfeSefazTribSN;
+    function TNfeSefazTribSNFromJson(Source: string): TNfeSefazTribSN;
     function TNfeSefazEstornoCredToJsonValue(Source: TNfeSefazEstornoCred): TJSONValue;
     function TNfeSefazEstornoCredToJson(Source: TNfeSefazEstornoCred): string;
     function TNfeSefazEstornoCredFromJsonValue(Source: TJSONValue): TNfeSefazEstornoCred;
@@ -3387,6 +3651,10 @@ type
     function TNfeSefazGEstornoCredToJson(Source: TNfeSefazGEstornoCred): string;
     function TNfeSefazGEstornoCredFromJsonValue(Source: TJSONValue): TNfeSefazGEstornoCred;
     function TNfeSefazGEstornoCredFromJson(Source: string): TNfeSefazGEstornoCred;
+    function TNfeSefazGTribSNToJsonValue(Source: TNfeSefazGTribSN): TJSONValue;
+    function TNfeSefazGTribSNToJson(Source: TNfeSefazGTribSN): string;
+    function TNfeSefazGTribSNFromJsonValue(Source: TJSONValue): TNfeSefazGTribSN;
+    function TNfeSefazGTribSNFromJson(Source: string): TNfeSefazGTribSN;
     function TNfeSefazIBSCBSMonoTotToJsonValue(Source: TNfeSefazIBSCBSMonoTot): TJSONValue;
     function TNfeSefazIBSCBSMonoTotToJson(Source: TNfeSefazIBSCBSMonoTot): string;
     function TNfeSefazIBSCBSMonoTotFromJsonValue(Source: TJSONValue): TNfeSefazIBSCBSMonoTot;
@@ -3467,6 +3735,18 @@ type
     function TNfeSefazInfIntermedToJson(Source: TNfeSefazInfIntermed): string;
     function TNfeSefazInfIntermedFromJsonValue(Source: TJSONValue): TNfeSefazInfIntermed;
     function TNfeSefazInfIntermedFromJson(Source: string): TNfeSefazInfIntermed;
+    function TNfeSefazGPgtoToJsonValue(Source: TNfeSefazGPgto): TJSONValue;
+    function TNfeSefazGPgtoToJson(Source: TNfeSefazGPgto): string;
+    function TNfeSefazGPgtoFromJsonValue(Source: TJSONValue): TNfeSefazGPgto;
+    function TNfeSefazGPgtoFromJson(Source: string): TNfeSefazGPgto;
+    function TNfeSefazGPgtoListToJsonValue(Source: TNfeSefazGPgtoList): TJSONValue;
+    function TNfeSefazGPgtoListToJson(Source: TNfeSefazGPgtoList): string;
+    function TNfeSefazGPgtoListFromJsonValue(Source: TJSONValue): TNfeSefazGPgtoList;
+    function TNfeSefazGPgtoListFromJson(Source: string): TNfeSefazGPgtoList;
+    function TNfeSefazPgtoVincToJsonValue(Source: TNfeSefazPgtoVinc): TJSONValue;
+    function TNfeSefazPgtoVincToJson(Source: TNfeSefazPgtoVinc): string;
+    function TNfeSefazPgtoVincFromJsonValue(Source: TJSONValue): TNfeSefazPgtoVinc;
+    function TNfeSefazPgtoVincFromJson(Source: string): TNfeSefazPgtoVinc;
     function TNfeSefazInfAdicObsContToJsonValue(Source: TNfeSefazInfAdicObsCont): TJSONValue;
     function TNfeSefazInfAdicObsContToJson(Source: TNfeSefazInfAdicObsCont): string;
     function TNfeSefazInfAdicObsContFromJsonValue(Source: TJSONValue): TNfeSefazInfAdicObsCont;
@@ -3599,14 +3879,70 @@ type
     function TDfeInutilizacaoToJson(Source: TDfeInutilizacao): string;
     function TDfeInutilizacaoFromJsonValue(Source: TJSONValue): TDfeInutilizacao;
     function TDfeInutilizacaoFromJson(Source: string): TDfeInutilizacao;
-    function TDfeEventoListToJsonValue(Source: TDfeEventoList): TJSONValue;
-    function TDfeEventoListToJson(Source: TDfeEventoList): string;
-    function TDfeEventoListFromJsonValue(Source: TJSONValue): TDfeEventoList;
-    function TDfeEventoListFromJson(Source: string): TDfeEventoList;
-    function TDfeEventoListagemToJsonValue(Source: TDfeEventoListagem): TJSONValue;
-    function TDfeEventoListagemToJson(Source: TDfeEventoListagem): string;
-    function TDfeEventoListagemFromJsonValue(Source: TJSONValue): TDfeEventoListagem;
-    function TDfeEventoListagemFromJson(Source: string): TDfeEventoListagem;
+    function TNfeEventoCancelamentoToJsonValue(Source: TNfeEventoCancelamento): TJSONValue;
+    function TNfeEventoCancelamentoToJson(Source: TNfeEventoCancelamento): string;
+    function TNfeEventoCancelamentoFromJsonValue(Source: TJSONValue): TNfeEventoCancelamento;
+    function TNfeEventoCancelamentoFromJson(Source: string): TNfeEventoCancelamento;
+    function TNfeEventoItemToJsonValue(Source: TNfeEventoItem): TJSONValue;
+    function TNfeEventoItemToJson(Source: TNfeEventoItem): string;
+    function TNfeEventoItemFromJsonValue(Source: TJSONValue): TNfeEventoItem;
+    function TNfeEventoItemFromJson(Source: string): TNfeEventoItem;
+    function TNfeEventoItemListToJsonValue(Source: TNfeEventoItemList): TJSONValue;
+    function TNfeEventoItemListToJson(Source: TNfeEventoItemList): string;
+    function TNfeEventoItemListFromJsonValue(Source: TJSONValue): TNfeEventoItemList;
+    function TNfeEventoItemListFromJson(Source: string): TNfeEventoItemList;
+    function TNfeEventoItensToJsonValue(Source: TNfeEventoItens): TJSONValue;
+    function TNfeEventoItensToJson(Source: TNfeEventoItens): string;
+    function TNfeEventoItensFromJsonValue(Source: TJSONValue): TNfeEventoItens;
+    function TNfeEventoItensFromJson(Source: string): TNfeEventoItens;
+    function TNfeEventoPrevisaoEntregaToJsonValue(Source: TNfeEventoPrevisaoEntrega): TJSONValue;
+    function TNfeEventoPrevisaoEntregaToJson(Source: TNfeEventoPrevisaoEntrega): string;
+    function TNfeEventoPrevisaoEntregaFromJsonValue(Source: TJSONValue): TNfeEventoPrevisaoEntrega;
+    function TNfeEventoPrevisaoEntregaFromJson(Source: string): TNfeEventoPrevisaoEntrega;
+    function TNfeEventoInsucessoEntregaToJsonValue(Source: TNfeEventoInsucessoEntrega): TJSONValue;
+    function TNfeEventoInsucessoEntregaToJson(Source: TNfeEventoInsucessoEntrega): string;
+    function TNfeEventoInsucessoEntregaFromJsonValue(Source: TJSONValue): TNfeEventoInsucessoEntrega;
+    function TNfeEventoInsucessoEntregaFromJson(Source: string): TNfeEventoInsucessoEntrega;
+    function TNfeEventoProrrogacaoItemToJsonValue(Source: TNfeEventoProrrogacaoItem): TJSONValue;
+    function TNfeEventoProrrogacaoItemToJson(Source: TNfeEventoProrrogacaoItem): string;
+    function TNfeEventoProrrogacaoItemFromJsonValue(Source: TJSONValue): TNfeEventoProrrogacaoItem;
+    function TNfeEventoProrrogacaoItemFromJson(Source: string): TNfeEventoProrrogacaoItem;
+    function TNfeEventoProrrogacaoItemListToJsonValue(Source: TNfeEventoProrrogacaoItemList): TJSONValue;
+    function TNfeEventoProrrogacaoItemListToJson(Source: TNfeEventoProrrogacaoItemList): string;
+    function TNfeEventoProrrogacaoItemListFromJsonValue(Source: TJSONValue): TNfeEventoProrrogacaoItemList;
+    function TNfeEventoProrrogacaoItemListFromJson(Source: string): TNfeEventoProrrogacaoItemList;
+    function TNfeEventoProrrogacaoToJsonValue(Source: TNfeEventoProrrogacao): TJSONValue;
+    function TNfeEventoProrrogacaoToJson(Source: TNfeEventoProrrogacao): string;
+    function TNfeEventoProrrogacaoFromJsonValue(Source: TJSONValue): TNfeEventoProrrogacao;
+    function TNfeEventoProrrogacaoFromJson(Source: string): TNfeEventoProrrogacao;
+    function TNfeEventoComprovanteEntregaToJsonValue(Source: TNfeEventoComprovanteEntrega): TJSONValue;
+    function TNfeEventoComprovanteEntregaToJson(Source: TNfeEventoComprovanteEntrega): string;
+    function TNfeEventoComprovanteEntregaFromJsonValue(Source: TJSONValue): TNfeEventoComprovanteEntrega;
+    function TNfeEventoComprovanteEntregaFromJson(Source: string): TNfeEventoComprovanteEntrega;
+    function TNfeEventoAtorInteressadoToJsonValue(Source: TNfeEventoAtorInteressado): TJSONValue;
+    function TNfeEventoAtorInteressadoToJson(Source: TNfeEventoAtorInteressado): string;
+    function TNfeEventoAtorInteressadoFromJsonValue(Source: TJSONValue): TNfeEventoAtorInteressado;
+    function TNfeEventoAtorInteressadoFromJson(Source: string): TNfeEventoAtorInteressado;
+    function TNfeEventoVinculacaoPagamentoToJsonValue(Source: TNfeEventoVinculacaoPagamento): TJSONValue;
+    function TNfeEventoVinculacaoPagamentoToJson(Source: TNfeEventoVinculacaoPagamento): string;
+    function TNfeEventoVinculacaoPagamentoFromJsonValue(Source: TJSONValue): TNfeEventoVinculacaoPagamento;
+    function TNfeEventoVinculacaoPagamentoFromJson(Source: string): TNfeEventoVinculacaoPagamento;
+    function TNfeEventoConciliacaoPagamentoToJsonValue(Source: TNfeEventoConciliacaoPagamento): TJSONValue;
+    function TNfeEventoConciliacaoPagamentoToJson(Source: TNfeEventoConciliacaoPagamento): string;
+    function TNfeEventoConciliacaoPagamentoFromJsonValue(Source: TJSONValue): TNfeEventoConciliacaoPagamento;
+    function TNfeEventoConciliacaoPagamentoFromJson(Source: string): TNfeEventoConciliacaoPagamento;
+    function TNfeEventoConciliacaoPagamentoListToJsonValue(Source: TNfeEventoConciliacaoPagamentoList): TJSONValue;
+    function TNfeEventoConciliacaoPagamentoListToJson(Source: TNfeEventoConciliacaoPagamentoList): string;
+    function TNfeEventoConciliacaoPagamentoListFromJsonValue(Source: TJSONValue): TNfeEventoConciliacaoPagamentoList;
+    function TNfeEventoConciliacaoPagamentoListFromJson(Source: string): TNfeEventoConciliacaoPagamentoList;
+    function TNfeEventoConciliacaoToJsonValue(Source: TNfeEventoConciliacao): TJSONValue;
+    function TNfeEventoConciliacaoToJson(Source: TNfeEventoConciliacao): string;
+    function TNfeEventoConciliacaoFromJsonValue(Source: TJSONValue): TNfeEventoConciliacao;
+    function TNfeEventoConciliacaoFromJson(Source: string): TNfeEventoConciliacao;
+    function TNfePedidoEventoToJsonValue(Source: TNfePedidoEvento): TJSONValue;
+    function TNfePedidoEventoToJson(Source: TNfePedidoEvento): string;
+    function TNfePedidoEventoFromJsonValue(Source: TJSONValue): TNfePedidoEvento;
+    function TNfePedidoEventoFromJson(Source: string): TNfePedidoEvento;
     function TNfcePedidoCancelamentoToJsonValue(Source: TNfcePedidoCancelamento): TJSONValue;
     function TNfcePedidoCancelamentoToJson(Source: TNfcePedidoCancelamento): string;
     function TNfcePedidoCancelamentoFromJsonValue(Source: TJSONValue): TNfcePedidoCancelamento;
@@ -5496,6 +5832,129 @@ begin
   end;
 end;
 
+function TJsonConverter.TCteOsSefazGPagAntecipadoOSToJsonValue(Source: TCteOsSefazGPagAntecipadoOS): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Source.chDFePagAntHasValue then
+      Json.ObjAddProp(Result, 'chDFePagAnt', Self.stringToJsonValue(Source.chDFePagAnt));
+    if Source.chCTePagAntHasValue then
+      Json.ObjAddProp(Result, 'chCTePagAnt', Self.stringToJsonValue(Source.chCTePagAnt));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGPagAntecipadoOSToJson(Source: TCteOsSefazGPagAntecipadoOS): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsSefazGPagAntecipadoOSToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGPagAntecipadoOSFromJsonValue(Source: TJSONValue): TCteOsSefazGPagAntecipadoOS;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsSefazGPagAntecipadoOS.Create;
+  try
+    if Json.ObjContains(Source, 'chDFePagAnt', JValue) then
+      Result.chDFePagAnt := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'chCTePagAnt', JValue) then
+      Result.chCTePagAnt := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGPagAntecipadoOSFromJson(Source: string): TCteOsSefazGPagAntecipadoOS;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsSefazGPagAntecipadoOSFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGMultaJurosOSToJsonValue(Source: TCteOsSefazGMultaJurosOS): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'chCTeRef', Self.stringToJsonValue(Source.chCTeRef));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGMultaJurosOSToJson(Source: TCteOsSefazGMultaJurosOS): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsSefazGMultaJurosOSToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGMultaJurosOSFromJsonValue(Source: TJSONValue): TCteOsSefazGMultaJurosOS;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsSefazGMultaJurosOS.Create;
+  try
+    if Json.ObjContains(Source, 'chCTeRef', JValue) then
+      Result.chCTeRef := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGMultaJurosOSFromJson(Source: string): TCteOsSefazGMultaJurosOS;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsSefazGMultaJurosOSFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TCteOsSefazIdeOSToJsonValue(Source: TCteOsSefazIdeOS): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -5550,6 +6009,12 @@ begin
       Json.ObjAddProp(Result, 'xJust', Self.stringToJsonValue(Source.xJust));
     if Assigned(Source.gCompraGov) then
       Json.ObjAddProp(Result, 'gCompraGov', Self.TCteOsSefazCompraGovReduzidoOSToJsonValue(Source.gCompraGov));
+    if Source.tpPagAntHasValue then
+      Json.ObjAddProp(Result, 'tpPagAnt', Self.IntegerToJsonValue(Source.tpPagAnt));
+    if Assigned(Source.gPagAntecipado) then
+      Json.ObjAddProp(Result, 'gPagAntecipado', Self.TCteOsSefazGPagAntecipadoOSToJsonValue(Source.gPagAntecipado));
+    if Assigned(Source.gMultaJuros) then
+      Json.ObjAddProp(Result, 'gMultaJuros', Self.TCteOsSefazGMultaJurosOSToJsonValue(Source.gMultaJuros));
   except
     Result.Free;
     raise;
@@ -5641,6 +6106,12 @@ begin
       Result.xJust := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gCompraGov', JValue) then
       Result.gCompraGov := Self.TCteOsSefazCompraGovReduzidoOSFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'tpPagAnt', JValue) then
+      Result.tpPagAnt := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gPagAntecipado', JValue) then
+      Result.gPagAntecipado := Self.TCteOsSefazGPagAntecipadoOSFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gMultaJuros', JValue) then
+      Result.gMultaJuros := Self.TCteOsSefazGMultaJurosOSFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -6104,6 +6575,8 @@ begin
       Json.ObjAddProp(Result, 'CRT', Self.IntegerToJsonValue(Source.CRT));
     if Source.ISUFEmitHasValue then
       Json.ObjAddProp(Result, 'ISUFEmit', Self.stringToJsonValue(Source.ISUFEmit));
+    if Source.tpRegimeIBSCBSHasValue then
+      Json.ObjAddProp(Result, 'tpRegimeIBSCBS', Self.IntegerToJsonValue(Source.tpRegimeIBSCBS));
   except
     Result.Free;
     raise;
@@ -6149,6 +6622,8 @@ begin
       Result.CRT := Self.IntegerFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ISUFEmit', JValue) then
       Result.ISUFEmit := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'tpRegimeIBSCBS', JValue) then
+      Result.tpRegimeIBSCBS := Self.IntegerFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -6477,6 +6952,8 @@ begin
   Result := Json.CreateObject;
   try
     Json.ObjAddProp(Result, 'vTPrest', Self.DoubleToJsonValue(Source.vTPrest));
+    if Source.vTPrestLiqHasValue then
+      Json.ObjAddProp(Result, 'vTPrestLiq', Self.DoubleToJsonValue(Source.vTPrestLiq));
     Json.ObjAddProp(Result, 'vRec', Self.DoubleToJsonValue(Source.vRec));
     if Assigned(Source.Comp) then
       Json.ObjAddProp(Result, 'Comp', Self.TCteOsSefazCompOSListToJsonValue(Source.Comp));
@@ -6511,6 +6988,8 @@ begin
   try
     if Json.ObjContains(Source, 'vTPrest', JValue) then
       Result.vTPrest := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vTPrestLiq', JValue) then
+      Result.vTPrestLiq := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'vRec', JValue) then
       Result.vRec := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'Comp', JValue) then
@@ -6973,6 +7452,65 @@ begin
   end;
 end;
 
+function TJsonConverter.TCteOsSefazGICMSPrevistoPagtoAntecipOSToJsonValue(Source: TCteOsSefazGICMSPrevistoPagtoAntecipOS): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vICMSPrevisto', Self.DoubleToJsonValue(Source.vICMSPrevisto));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGICMSPrevistoPagtoAntecipOSToJson(Source: TCteOsSefazGICMSPrevistoPagtoAntecipOS): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsSefazGICMSPrevistoPagtoAntecipOSToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGICMSPrevistoPagtoAntecipOSFromJsonValue(Source: TJSONValue): TCteOsSefazGICMSPrevistoPagtoAntecipOS;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsSefazGICMSPrevistoPagtoAntecipOS.Create;
+  try
+    if Json.ObjContains(Source, 'vICMSPrevisto', JValue) then
+      Result.vICMSPrevisto := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGICMSPrevistoPagtoAntecipOSFromJson(Source: string): TCteOsSefazGICMSPrevistoPagtoAntecipOS;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsSefazGICMSPrevistoPagtoAntecipOSFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TCteOsSefazImpOSToJsonValue(Source: TCteOsSefazImpOS): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -6994,6 +7532,8 @@ begin
       Json.ObjAddProp(Result, 'ICMSOutraUF', Self.TCteOsSefazICMSOutraUFOSToJsonValue(Source.ICMSOutraUF));
     if Assigned(Source.ICMSSN) then
       Json.ObjAddProp(Result, 'ICMSSN', Self.TCteOsSefazICMSSNOSToJsonValue(Source.ICMSSN));
+    if Assigned(Source.gICMSPrevistoPagtoAntecip) then
+      Json.ObjAddProp(Result, 'gICMSPrevistoPagtoAntecip', Self.TCteOsSefazGICMSPrevistoPagtoAntecipOSToJsonValue(Source.gICMSPrevistoPagtoAntecip));
   except
     Result.Free;
     raise;
@@ -7035,6 +7575,8 @@ begin
       Result.ICMSOutraUF := Self.TCteOsSefazICMSOutraUFOSFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ICMSSN', JValue) then
       Result.ICMSSN := Self.TCteOsSefazICMSSNOSFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gICMSPrevistoPagtoAntecip', JValue) then
+      Result.gICMSPrevistoPagtoAntecip := Self.TCteOsSefazGICMSPrevistoPagtoAntecipOSFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -7917,6 +8459,194 @@ begin
   end;
 end;
 
+function TJsonConverter.TCteOsSefazGIBSSNOSToJsonValue(Source: TCteOsSefazGIBSSNOS): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pIBSSN', Self.DoubleToJsonValue(Source.pIBSSN));
+    Json.ObjAddProp(Result, 'vIBSSN', Self.DoubleToJsonValue(Source.vIBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGIBSSNOSToJson(Source: TCteOsSefazGIBSSNOS): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsSefazGIBSSNOSToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGIBSSNOSFromJsonValue(Source: TJSONValue): TCteOsSefazGIBSSNOS;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsSefazGIBSSNOS.Create;
+  try
+    if Json.ObjContains(Source, 'pIBSSN', JValue) then
+      Result.pIBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBSSN', JValue) then
+      Result.vIBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGIBSSNOSFromJson(Source: string): TCteOsSefazGIBSSNOS;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsSefazGIBSSNOSFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGCBSSNOSToJsonValue(Source: TCteOsSefazGCBSSNOS): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pCBSSN', Self.DoubleToJsonValue(Source.pCBSSN));
+    Json.ObjAddProp(Result, 'vCBSSN', Self.DoubleToJsonValue(Source.vCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGCBSSNOSToJson(Source: TCteOsSefazGCBSSNOS): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsSefazGCBSSNOSToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGCBSSNOSFromJsonValue(Source: TJSONValue): TCteOsSefazGCBSSNOS;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsSefazGCBSSNOS.Create;
+  try
+    if Json.ObjContains(Source, 'pCBSSN', JValue) then
+      Result.pCBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBSSN', JValue) then
+      Result.vCBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazGCBSSNOSFromJson(Source: string): TCteOsSefazGCBSSNOS;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsSefazGCBSSNOSFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazTribSNOSToJsonValue(Source: TCteOsSefazTribSNOS): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Assigned(Source.gIBSSN) then
+      Json.ObjAddProp(Result, 'gIBSSN', Self.TCteOsSefazGIBSSNOSToJsonValue(Source.gIBSSN));
+    if Assigned(Source.gCBSSN) then
+      Json.ObjAddProp(Result, 'gCBSSN', Self.TCteOsSefazGCBSSNOSToJsonValue(Source.gCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazTribSNOSToJson(Source: TCteOsSefazTribSNOS): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsSefazTribSNOSToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazTribSNOSFromJsonValue(Source: TJSONValue): TCteOsSefazTribSNOS;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsSefazTribSNOS.Create;
+  try
+    if Json.ObjContains(Source, 'gIBSSN', JValue) then
+      Result.gIBSSN := Self.TCteOsSefazGIBSSNOSFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gCBSSN', JValue) then
+      Result.gCBSSN := Self.TCteOsSefazGCBSSNOSFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsSefazTribSNOSFromJson(Source: string): TCteOsSefazTribSNOS;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsSefazTribSNOSFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TCteOsSefazEstornoCredOSToJsonValue(Source: TCteOsSefazEstornoCredOS): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -7995,6 +8725,8 @@ begin
       Json.ObjAddProp(Result, 'indDoacao', Self.IntegerToJsonValue(Source.indDoacao));
     if Assigned(Source.gIBSCBS) then
       Json.ObjAddProp(Result, 'gIBSCBS', Self.TCteOsSefazCIBSOSToJsonValue(Source.gIBSCBS));
+    if Assigned(Source.gTribSN) then
+      Json.ObjAddProp(Result, 'gTribSN', Self.TCteOsSefazTribSNOSToJsonValue(Source.gTribSN));
     if Assigned(Source.gEstornoCred) then
       Json.ObjAddProp(Result, 'gEstornoCred', Self.TCteOsSefazEstornoCredOSToJsonValue(Source.gEstornoCred));
   except
@@ -8034,6 +8766,8 @@ begin
       Result.indDoacao := Self.IntegerFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gIBSCBS', JValue) then
       Result.gIBSCBS := Self.TCteOsSefazCIBSOSFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gTribSN', JValue) then
+      Result.gTribSN := Self.TCteOsSefazTribSNOSFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gEstornoCred', JValue) then
       Result.gEstornoCred := Self.TCteOsSefazEstornoCredOSFromJsonValue(JValue);
   except
@@ -10068,65 +10802,6 @@ begin
   end;
 end;
 
-function TJsonConverter.TCteOsSefazGPagAntecipadoOSToJsonValue(Source: TCteOsSefazGPagAntecipadoOS): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    Json.ObjAddProp(Result, 'chCTePagAnt', Self.stringToJsonValue(Source.chCTePagAnt));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteOsSefazGPagAntecipadoOSToJson(Source: TCteOsSefazGPagAntecipadoOS): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteOsSefazGPagAntecipadoOSToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteOsSefazGPagAntecipadoOSFromJsonValue(Source: TJSONValue): TCteOsSefazGPagAntecipadoOS;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteOsSefazGPagAntecipadoOS.Create;
-  try
-    if Json.ObjContains(Source, 'chCTePagAnt', JValue) then
-      Result.chCTePagAnt := Self.stringFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteOsSefazGPagAntecipadoOSFromJson(Source: string): TCteOsSefazGPagAntecipadoOS;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteOsSefazGPagAntecipadoOSFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
 function TJsonConverter.TCteOsSefazInfCteOSToJsonValue(Source: TCteOsSefazInfCteOS): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -10368,6 +11043,132 @@ begin
   end;
 end;
 
+function TJsonConverter.TDfeAlertaToJsonValue(Source: TDfeAlerta): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Source.codigoHasValue then
+      Json.ObjAddProp(Result, 'codigo', Self.IntegerToJsonValue(Source.codigo));
+    if Source.mensagemHasValue then
+      Json.ObjAddProp(Result, 'mensagem', Self.stringToJsonValue(Source.mensagem));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TDfeAlertaToJson(Source: TDfeAlerta): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TDfeAlertaToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TDfeAlertaFromJsonValue(Source: TJSONValue): TDfeAlerta;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TDfeAlerta.Create;
+  try
+    if Json.ObjContains(Source, 'codigo', JValue) then
+      Result.codigo := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'mensagem', JValue) then
+      Result.mensagem := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TDfeAlertaFromJson(Source: string): TDfeAlerta;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TDfeAlertaFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TDfeAlertaListToJsonValue(Source: TDfeAlertaList): TJSONValue;
+var
+  Index: Integer;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateArray;
+  try
+    for Index := 0 to Source.Count - 1 do
+      Json.ArrayAdd(Result, Self.TDfeAlertaToJsonValue(Source[Index]));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TDfeAlertaListToJson(Source: TDfeAlertaList): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TDfeAlertaListToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TDfeAlertaListFromJsonValue(Source: TJSONValue): TDfeAlertaList;
+var
+  Index: Integer;
+begin
+  if not Json.IsArray(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TDfeAlertaList.Create;
+  try
+    for Index := 0 to Json.ArrayLength(Source) - 1 do
+      Result.Add(Self.TDfeAlertaFromJsonValue(Json.ArrayGet(Source, Index)));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TDfeAlertaListFromJson(Source: string): TDfeAlertaList;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TDfeAlertaListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TDfeAutorEventoToJsonValue(Source: TDfeAutorEvento): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -10439,6 +11240,8 @@ begin
   try
     if Source.digest_valueHasValue then
       Json.ObjAddProp(Result, 'digest_value', Self.stringToJsonValue(Source.digest_value));
+    if Assigned(Source.alertas) then
+      Json.ObjAddProp(Result, 'alertas', Self.TDfeAlertaListToJsonValue(Source.alertas));
     if Source.idHasValue then
       Json.ObjAddProp(Result, 'id', Self.stringToJsonValue(Source.id));
     if Source.ambienteHasValue then
@@ -10498,6 +11301,8 @@ begin
   try
     if Json.ObjContains(Source, 'digest_value', JValue) then
       Result.digest_value := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'alertas', JValue) then
+      Result.alertas := Self.TDfeAlertaListFromJsonValue(JValue);
     if Json.ObjContains(Source, 'id', JValue) then
       Result.id := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ambiente', JValue) then
@@ -11258,6 +12063,484 @@ begin
   JValue := JsonToJsonValue(Source);
   try
     Result := TCteOsCartaCorrecaoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvEspecieToJsonValue(Source: TCteOsEventoGtvEspecie): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'tipo', Self.IntegerToJsonValue(Source.tipo));
+    if Source.valorHasValue then
+      Json.ObjAddProp(Result, 'valor', Self.DoubleToJsonValue(Source.valor));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvEspecieToJson(Source: TCteOsEventoGtvEspecie): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsEventoGtvEspecieToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvEspecieFromJsonValue(Source: TJSONValue): TCteOsEventoGtvEspecie;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsEventoGtvEspecie.Create;
+  try
+    if Json.ObjContains(Source, 'tipo', JValue) then
+      Result.tipo := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'valor', JValue) then
+      Result.valor := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvEspecieFromJson(Source: string): TCteOsEventoGtvEspecie;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsEventoGtvEspecieFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvEspecieListToJsonValue(Source: TCteOsEventoGtvEspecieList): TJSONValue;
+var
+  Index: Integer;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateArray;
+  try
+    for Index := 0 to Source.Count - 1 do
+      Json.ArrayAdd(Result, Self.TCteOsEventoGtvEspecieToJsonValue(Source[Index]));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvEspecieListToJson(Source: TCteOsEventoGtvEspecieList): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsEventoGtvEspecieListToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvEspecieListFromJsonValue(Source: TJSONValue): TCteOsEventoGtvEspecieList;
+var
+  Index: Integer;
+begin
+  if not Json.IsArray(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsEventoGtvEspecieList.Create;
+  try
+    for Index := 0 to Json.ArrayLength(Source) - 1 do
+      Result.Add(Self.TCteOsEventoGtvEspecieFromJsonValue(Json.ArrayGet(Source, Index)));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvEspecieListFromJson(Source: string): TCteOsEventoGtvEspecieList;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsEventoGtvEspecieListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvParticipanteToJsonValue(Source: TCteOsEventoGtvParticipante): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'cpf_cnpj', Self.stringToJsonValue(Source.cpf_cnpj));
+    if Source.inscricao_estadualHasValue then
+      Json.ObjAddProp(Result, 'inscricao_estadual', Self.stringToJsonValue(Source.inscricao_estadual));
+    Json.ObjAddProp(Result, 'uf', Self.stringToJsonValue(Source.uf));
+    Json.ObjAddProp(Result, 'nome', Self.stringToJsonValue(Source.nome));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvParticipanteToJson(Source: TCteOsEventoGtvParticipante): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsEventoGtvParticipanteToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvParticipanteFromJsonValue(Source: TJSONValue): TCteOsEventoGtvParticipante;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsEventoGtvParticipante.Create;
+  try
+    if Json.ObjContains(Source, 'cpf_cnpj', JValue) then
+      Result.cpf_cnpj := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'inscricao_estadual', JValue) then
+      Result.inscricao_estadual := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'uf', JValue) then
+      Result.uf := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'nome', JValue) then
+      Result.nome := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvParticipanteFromJson(Source: string): TCteOsEventoGtvParticipante;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsEventoGtvParticipanteFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvDocumentoToJsonValue(Source: TCteOsEventoGtvDocumento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'numero', Self.stringToJsonValue(Source.numero));
+    Json.ObjAddProp(Result, 'id', Self.stringToJsonValue(Source.id));
+    if Source.serieHasValue then
+      Json.ObjAddProp(Result, 'serie', Self.stringToJsonValue(Source.serie));
+    if Source.subserieHasValue then
+      Json.ObjAddProp(Result, 'subserie', Self.stringToJsonValue(Source.subserie));
+    Json.ObjAddProp(Result, 'data_emissao', Self.TDateToJsonValue(Source.data_emissao));
+    Json.ObjAddProp(Result, 'digito_verificador', Self.stringToJsonValue(Source.digito_verificador));
+    Json.ObjAddProp(Result, 'quantidade_volumes', Self.DoubleToJsonValue(Source.quantidade_volumes));
+    Json.ObjAddProp(Result, 'especies', Self.TCteOsEventoGtvEspecieListToJsonValue(Source.especies));
+    Json.ObjAddProp(Result, 'remetente', Self.TCteOsEventoGtvParticipanteToJsonValue(Source.remetente));
+    Json.ObjAddProp(Result, 'destinatario', Self.TCteOsEventoGtvParticipanteToJsonValue(Source.destinatario));
+    if Source.placaHasValue then
+      Json.ObjAddProp(Result, 'placa', Self.stringToJsonValue(Source.placa));
+    if Source.uf_veiculoHasValue then
+      Json.ObjAddProp(Result, 'uf_veiculo', Self.stringToJsonValue(Source.uf_veiculo));
+    if Source.rntrcHasValue then
+      Json.ObjAddProp(Result, 'rntrc', Self.stringToJsonValue(Source.rntrc));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvDocumentoToJson(Source: TCteOsEventoGtvDocumento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsEventoGtvDocumentoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvDocumentoFromJsonValue(Source: TJSONValue): TCteOsEventoGtvDocumento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsEventoGtvDocumento.Create;
+  try
+    if Json.ObjContains(Source, 'numero', JValue) then
+      Result.numero := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'id', JValue) then
+      Result.id := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'serie', JValue) then
+      Result.serie := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'subserie', JValue) then
+      Result.subserie := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'data_emissao', JValue) then
+      Result.data_emissao := Self.TDateFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'digito_verificador', JValue) then
+      Result.digito_verificador := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'quantidade_volumes', JValue) then
+      Result.quantidade_volumes := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'especies', JValue) then
+      Result.especies := Self.TCteOsEventoGtvEspecieListFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'remetente', JValue) then
+      Result.remetente := Self.TCteOsEventoGtvParticipanteFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'destinatario', JValue) then
+      Result.destinatario := Self.TCteOsEventoGtvParticipanteFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'placa', JValue) then
+      Result.placa := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'uf_veiculo', JValue) then
+      Result.uf_veiculo := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'rntrc', JValue) then
+      Result.rntrc := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvDocumentoFromJson(Source: string): TCteOsEventoGtvDocumento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsEventoGtvDocumentoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvDocumentoListToJsonValue(Source: TCteOsEventoGtvDocumentoList): TJSONValue;
+var
+  Index: Integer;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateArray;
+  try
+    for Index := 0 to Source.Count - 1 do
+      Json.ArrayAdd(Result, Self.TCteOsEventoGtvDocumentoToJsonValue(Source[Index]));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvDocumentoListToJson(Source: TCteOsEventoGtvDocumentoList): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsEventoGtvDocumentoListToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvDocumentoListFromJsonValue(Source: TJSONValue): TCteOsEventoGtvDocumentoList;
+var
+  Index: Integer;
+begin
+  if not Json.IsArray(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsEventoGtvDocumentoList.Create;
+  try
+    for Index := 0 to Json.ArrayLength(Source) - 1 do
+      Result.Add(Self.TCteOsEventoGtvDocumentoFromJsonValue(Json.ArrayGet(Source, Index)));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvDocumentoListFromJson(Source: string): TCteOsEventoGtvDocumentoList;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsEventoGtvDocumentoListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvToJsonValue(Source: TCteOsEventoGtv): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'documentos', Self.TCteOsEventoGtvDocumentoListToJsonValue(Source.documentos));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvToJson(Source: TCteOsEventoGtv): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsEventoGtvToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvFromJsonValue(Source: TJSONValue): TCteOsEventoGtv;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsEventoGtv.Create;
+  try
+    if Json.ObjContains(Source, 'documentos', JValue) then
+      Result.documentos := Self.TCteOsEventoGtvDocumentoListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsEventoGtvFromJson(Source: string): TCteOsEventoGtv;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsEventoGtvFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsPedidoEventoToJsonValue(Source: TCteOsPedidoEvento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'tipo_evento', Self.stringToJsonValue(Source.tipo_evento));
+    if Assigned(Source.gtv) then
+      Json.ObjAddProp(Result, 'gtv', Self.TCteOsEventoGtvToJsonValue(Source.gtv));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsPedidoEventoToJson(Source: TCteOsPedidoEvento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteOsPedidoEventoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteOsPedidoEventoFromJsonValue(Source: TJSONValue): TCteOsPedidoEvento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteOsPedidoEvento.Create;
+  try
+    if Json.ObjContains(Source, 'tipo_evento', JValue) then
+      Result.tipo_evento := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gtv', JValue) then
+      Result.gtv := Self.TCteOsEventoGtvFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteOsPedidoEventoFromJson(Source: string): TCteOsPedidoEvento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteOsPedidoEventoFromJsonValue(JValue);
   finally
     JValue.Free;
   end;
@@ -12109,6 +13392,93 @@ begin
   end;
 end;
 
+function TJsonConverter.TRTCInfoDestToJsonValue(Source: TRTCInfoDest): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Source.CNPJHasValue then
+      Json.ObjAddProp(Result, 'CNPJ', Self.stringToJsonValue(Source.CNPJ));
+    if Source.CPFHasValue then
+      Json.ObjAddProp(Result, 'CPF', Self.stringToJsonValue(Source.CPF));
+    if Source.NIFHasValue then
+      Json.ObjAddProp(Result, 'NIF', Self.stringToJsonValue(Source.NIF));
+    if Source.cNaoNIFHasValue then
+      Json.ObjAddProp(Result, 'cNaoNIF', Self.IntegerToJsonValue(Source.cNaoNIF));
+    Json.ObjAddProp(Result, 'xNome', Self.stringToJsonValue(Source.xNome));
+    if Assigned(Source.&end) then
+      Json.ObjAddProp(Result, 'end', Self.TEnderecoToJsonValue(Source.&end));
+    if Source.foneHasValue then
+      Json.ObjAddProp(Result, 'fone', Self.stringToJsonValue(Source.fone));
+    if Source.emailHasValue then
+      Json.ObjAddProp(Result, 'email', Self.stringToJsonValue(Source.email));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCInfoDestToJson(Source: TRTCInfoDest): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TRTCInfoDestToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCInfoDestFromJsonValue(Source: TJSONValue): TRTCInfoDest;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TRTCInfoDest.Create;
+  try
+    if Json.ObjContains(Source, 'CNPJ', JValue) then
+      Result.CNPJ := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'CPF', JValue) then
+      Result.CPF := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'NIF', JValue) then
+      Result.NIF := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cNaoNIF', JValue) then
+      Result.cNaoNIF := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'xNome', JValue) then
+      Result.xNome := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'end', JValue) then
+      Result.&end := Self.TEnderecoFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'fone', JValue) then
+      Result.fone := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'email', JValue) then
+      Result.email := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCInfoDestFromJson(Source: string): TRTCInfoDest;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TRTCInfoDestFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TInfoIntermediarioToJsonValue(Source: TInfoIntermediario): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -12371,15 +13741,26 @@ begin
     Json.ObjAddProp(Result, 'mdPrestacao', Self.IntegerToJsonValue(Source.mdPrestacao));
     Json.ObjAddProp(Result, 'vincPrest', Self.IntegerToJsonValue(Source.vincPrest));
     Json.ObjAddProp(Result, 'tpMoeda', Self.stringToJsonValue(Source.tpMoeda));
-    Json.ObjAddProp(Result, 'vServMoeda', Self.DoubleToJsonValue(Source.vServMoeda));
+    if Source.nFaturaHasValue then
+      Json.ObjAddProp(Result, 'nFatura', Self.stringToJsonValue(Source.nFatura));
+    if Source.vFaturaHasValue then
+      Json.ObjAddProp(Result, 'vFatura', Self.DoubleToJsonValue(Source.vFatura));
+    if Source.vServMoedaHasValue then
+      Json.ObjAddProp(Result, 'vServMoeda', Self.DoubleToJsonValue(Source.vServMoeda));
     Json.ObjAddProp(Result, 'mecAFComexP', Self.stringToJsonValue(Source.mecAFComexP));
     Json.ObjAddProp(Result, 'mecAFComexT', Self.stringToJsonValue(Source.mecAFComexT));
     Json.ObjAddProp(Result, 'movTempBens', Self.IntegerToJsonValue(Source.movTempBens));
+    if Source.nDUIMPHasValue then
+      Json.ObjAddProp(Result, 'nDUIMP', Self.stringToJsonValue(Source.nDUIMP));
+    if Source.nDUEHasValue then
+      Json.ObjAddProp(Result, 'nDUE', Self.stringToJsonValue(Source.nDUE));
     if Source.nDIHasValue then
       Json.ObjAddProp(Result, 'nDI', Self.stringToJsonValue(Source.nDI));
     if Source.nREHasValue then
       Json.ObjAddProp(Result, 'nRE', Self.stringToJsonValue(Source.nRE));
     Json.ObjAddProp(Result, 'mdic', Self.IntegerToJsonValue(Source.mdic));
+    if Source.nContCambioHasValue then
+      Json.ObjAddProp(Result, 'nContCambio', Self.stringToJsonValue(Source.nContCambio));
   except
     Result.Free;
     raise;
@@ -12415,6 +13796,10 @@ begin
       Result.vincPrest := Self.IntegerFromJsonValue(JValue);
     if Json.ObjContains(Source, 'tpMoeda', JValue) then
       Result.tpMoeda := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'nFatura', JValue) then
+      Result.nFatura := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vFatura', JValue) then
+      Result.vFatura := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'vServMoeda', JValue) then
       Result.vServMoeda := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'mecAFComexP', JValue) then
@@ -12423,12 +13808,18 @@ begin
       Result.mecAFComexT := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'movTempBens', JValue) then
       Result.movTempBens := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'nDUIMP', JValue) then
+      Result.nDUIMP := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'nDUE', JValue) then
+      Result.nDUE := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'nDI', JValue) then
       Result.nDI := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'nRE', JValue) then
       Result.nRE := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'mdic', JValue) then
       Result.mdic := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'nContCambio', JValue) then
+      Result.nContCambio := Self.stringFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -12761,6 +14152,8 @@ begin
       Json.ObjAddProp(Result, 'desc', Self.stringToJsonValue(Source.desc));
     Json.ObjAddProp(Result, 'dtIni', Self.TDateToJsonValue(Source.dtIni));
     Json.ObjAddProp(Result, 'dtFim', Self.TDateToJsonValue(Source.dtFim));
+    if Source.cMunHasValue then
+      Json.ObjAddProp(Result, 'cMun', Self.stringToJsonValue(Source.cMun));
     if Source.idAtvEvtHasValue then
       Json.ObjAddProp(Result, 'idAtvEvt', Self.stringToJsonValue(Source.idAtvEvt));
     if Source.idHasValue then
@@ -12804,6 +14197,8 @@ begin
       Result.dtIni := Self.TDateFromJsonValue(JValue);
     if Json.ObjContains(Source, 'dtFim', JValue) then
       Result.dtFim := Self.TDateFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cMun', JValue) then
+      Result.cMun := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'idAtvEvt', JValue) then
       Result.idAtvEvt := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'id', JValue) then
@@ -13691,6 +15086,8 @@ begin
       Json.ObjAddProp(Result, 'vAjusteBCISSQN', Self.DoubleToJsonValue(Source.vAjusteBCISSQN));
     if Assigned(Source.documentos) then
       Json.ObjAddProp(Result, 'documentos', Self.TListaDocAjusteBCToJsonValue(Source.documentos));
+    if Source.vAjusteBCIBSCBSComExtHasValue then
+      Json.ObjAddProp(Result, 'vAjusteBCIBSCBSComExt', Self.DoubleToJsonValue(Source.vAjusteBCIBSCBSComExt));
   except
     Result.Free;
     raise;
@@ -13726,6 +15123,8 @@ begin
       Result.vAjusteBCISSQN := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'documentos', JValue) then
       Result.documentos := Self.TListaDocAjusteBCFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vAjusteBCIBSCBSComExt', JValue) then
+      Result.vAjusteBCIBSCBSComExt := Self.DoubleFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -14952,93 +16351,6 @@ begin
   end;
 end;
 
-function TJsonConverter.TRTCInfoDestToJsonValue(Source: TRTCInfoDest): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    if Source.CNPJHasValue then
-      Json.ObjAddProp(Result, 'CNPJ', Self.stringToJsonValue(Source.CNPJ));
-    if Source.CPFHasValue then
-      Json.ObjAddProp(Result, 'CPF', Self.stringToJsonValue(Source.CPF));
-    if Source.NIFHasValue then
-      Json.ObjAddProp(Result, 'NIF', Self.stringToJsonValue(Source.NIF));
-    if Source.cNaoNIFHasValue then
-      Json.ObjAddProp(Result, 'cNaoNIF', Self.IntegerToJsonValue(Source.cNaoNIF));
-    Json.ObjAddProp(Result, 'xNome', Self.stringToJsonValue(Source.xNome));
-    if Assigned(Source.&end) then
-      Json.ObjAddProp(Result, 'end', Self.TEnderecoToJsonValue(Source.&end));
-    if Source.foneHasValue then
-      Json.ObjAddProp(Result, 'fone', Self.stringToJsonValue(Source.fone));
-    if Source.emailHasValue then
-      Json.ObjAddProp(Result, 'email', Self.stringToJsonValue(Source.email));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TRTCInfoDestToJson(Source: TRTCInfoDest): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TRTCInfoDestToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TRTCInfoDestFromJsonValue(Source: TJSONValue): TRTCInfoDest;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TRTCInfoDest.Create;
-  try
-    if Json.ObjContains(Source, 'CNPJ', JValue) then
-      Result.CNPJ := Self.stringFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'CPF', JValue) then
-      Result.CPF := Self.stringFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'NIF', JValue) then
-      Result.NIF := Self.stringFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'cNaoNIF', JValue) then
-      Result.cNaoNIF := Self.IntegerFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'xNome', JValue) then
-      Result.xNome := Self.stringFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'end', JValue) then
-      Result.&end := Self.TEnderecoFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'fone', JValue) then
-      Result.fone := Self.stringFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'email', JValue) then
-      Result.email := Self.stringFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TRTCInfoDestFromJson(Source: string): TRTCInfoDest;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TRTCInfoDestFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
 function TJsonConverter.TRTCLocacaoImovelToJsonValue(Source: TRTCLocacaoImovel): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -15654,6 +16966,459 @@ begin
   JValue := JsonToJsonValue(Source);
   try
     Result := TRTCInfoBensMoveisListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCDetCobrancaCondominioToJsonValue(Source: TRTCDetCobrancaCondominio): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'tpDetCobranca', Self.stringToJsonValue(Source.tpDetCobranca));
+    if Source.xTpDetCobrancaHasValue then
+      Json.ObjAddProp(Result, 'xTpDetCobranca', Self.stringToJsonValue(Source.xTpDetCobranca));
+    Json.ObjAddProp(Result, 'vDetCobranca', Self.DoubleToJsonValue(Source.vDetCobranca));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCDetCobrancaCondominioToJson(Source: TRTCDetCobrancaCondominio): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TRTCDetCobrancaCondominioToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCDetCobrancaCondominioFromJsonValue(Source: TJSONValue): TRTCDetCobrancaCondominio;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TRTCDetCobrancaCondominio.Create;
+  try
+    if Json.ObjContains(Source, 'tpDetCobranca', JValue) then
+      Result.tpDetCobranca := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'xTpDetCobranca', JValue) then
+      Result.xTpDetCobranca := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vDetCobranca', JValue) then
+      Result.vDetCobranca := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCDetCobrancaCondominioFromJson(Source: string): TRTCDetCobrancaCondominio;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TRTCDetCobrancaCondominioFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCDetCobrancaCondominioListToJsonValue(Source: TRTCDetCobrancaCondominioList): TJSONValue;
+var
+  Index: Integer;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateArray;
+  try
+    for Index := 0 to Source.Count - 1 do
+      Json.ArrayAdd(Result, Self.TRTCDetCobrancaCondominioToJsonValue(Source[Index]));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCDetCobrancaCondominioListToJson(Source: TRTCDetCobrancaCondominioList): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TRTCDetCobrancaCondominioListToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCDetCobrancaCondominioListFromJsonValue(Source: TJSONValue): TRTCDetCobrancaCondominioList;
+var
+  Index: Integer;
+begin
+  if not Json.IsArray(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TRTCDetCobrancaCondominioList.Create;
+  try
+    for Index := 0 to Json.ArrayLength(Source) - 1 do
+      Result.Add(Self.TRTCDetCobrancaCondominioFromJsonValue(Json.ArrayGet(Source, Index)));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCDetCobrancaCondominioListFromJson(Source: string): TRTCDetCobrancaCondominioList;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TRTCDetCobrancaCondominioListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCCobrancaCondominioToJsonValue(Source: TRTCCobrancaCondominio): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'tpCobranca', Self.stringToJsonValue(Source.tpCobranca));
+    if Source.xTpCobrancaHasValue then
+      Json.ObjAddProp(Result, 'xTpCobranca', Self.stringToJsonValue(Source.xTpCobranca));
+    Json.ObjAddProp(Result, 'vCobranca', Self.DoubleToJsonValue(Source.vCobranca));
+    if Assigned(Source.gDetCobranca) then
+      Json.ObjAddProp(Result, 'gDetCobranca', Self.TRTCDetCobrancaCondominioListToJsonValue(Source.gDetCobranca));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCCobrancaCondominioToJson(Source: TRTCCobrancaCondominio): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TRTCCobrancaCondominioToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCCobrancaCondominioFromJsonValue(Source: TJSONValue): TRTCCobrancaCondominio;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TRTCCobrancaCondominio.Create;
+  try
+    if Json.ObjContains(Source, 'tpCobranca', JValue) then
+      Result.tpCobranca := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'xTpCobranca', JValue) then
+      Result.xTpCobranca := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCobranca', JValue) then
+      Result.vCobranca := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gDetCobranca', JValue) then
+      Result.gDetCobranca := Self.TRTCDetCobrancaCondominioListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCCobrancaCondominioFromJson(Source: string): TRTCCobrancaCondominio;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TRTCCobrancaCondominioFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCCobrancaCondominioListToJsonValue(Source: TRTCCobrancaCondominioList): TJSONValue;
+var
+  Index: Integer;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateArray;
+  try
+    for Index := 0 to Source.Count - 1 do
+      Json.ArrayAdd(Result, Self.TRTCCobrancaCondominioToJsonValue(Source[Index]));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCCobrancaCondominioListToJson(Source: TRTCCobrancaCondominioList): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TRTCCobrancaCondominioListToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCCobrancaCondominioListFromJsonValue(Source: TJSONValue): TRTCCobrancaCondominioList;
+var
+  Index: Integer;
+begin
+  if not Json.IsArray(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TRTCCobrancaCondominioList.Create;
+  try
+    for Index := 0 to Json.ArrayLength(Source) - 1 do
+      Result.Add(Self.TRTCCobrancaCondominioFromJsonValue(Json.ArrayGet(Source, Index)));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCCobrancaCondominioListFromJson(Source: string): TRTCCobrancaCondominioList;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TRTCCobrancaCondominioListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCDescontoCondominioToJsonValue(Source: TRTCDescontoCondominio): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'tpDesconto', Self.IntegerToJsonValue(Source.tpDesconto));
+    Json.ObjAddProp(Result, 'vDesconto', Self.DoubleToJsonValue(Source.vDesconto));
+    Json.ObjAddProp(Result, 'xTpDesconto', Self.stringToJsonValue(Source.xTpDesconto));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCDescontoCondominioToJson(Source: TRTCDescontoCondominio): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TRTCDescontoCondominioToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCDescontoCondominioFromJsonValue(Source: TJSONValue): TRTCDescontoCondominio;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TRTCDescontoCondominio.Create;
+  try
+    if Json.ObjContains(Source, 'tpDesconto', JValue) then
+      Result.tpDesconto := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vDesconto', JValue) then
+      Result.vDesconto := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'xTpDesconto', JValue) then
+      Result.xTpDesconto := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCDescontoCondominioFromJson(Source: string): TRTCDescontoCondominio;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TRTCDescontoCondominioFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCDescontoCondominioListToJsonValue(Source: TRTCDescontoCondominioList): TJSONValue;
+var
+  Index: Integer;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateArray;
+  try
+    for Index := 0 to Source.Count - 1 do
+      Json.ArrayAdd(Result, Self.TRTCDescontoCondominioToJsonValue(Source[Index]));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCDescontoCondominioListToJson(Source: TRTCDescontoCondominioList): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TRTCDescontoCondominioListToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCDescontoCondominioListFromJsonValue(Source: TJSONValue): TRTCDescontoCondominioList;
+var
+  Index: Integer;
+begin
+  if not Json.IsArray(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TRTCDescontoCondominioList.Create;
+  try
+    for Index := 0 to Json.ArrayLength(Source) - 1 do
+      Result.Add(Self.TRTCDescontoCondominioFromJsonValue(Json.ArrayGet(Source, Index)));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCDescontoCondominioListFromJson(Source: string): TRTCDescontoCondominioList;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TRTCDescontoCondominioListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCInfoCondominiosToJsonValue(Source: TRTCInfoCondominios): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'dVencOrig', Self.TDateToJsonValue(Source.dVencOrig));
+    Json.ObjAddProp(Result, 'gCobranca', Self.TRTCCobrancaCondominioListToJsonValue(Source.gCobranca));
+    if Assigned(Source.gDesconto) then
+      Json.ObjAddProp(Result, 'gDesconto', Self.TRTCDescontoCondominioListToJsonValue(Source.gDesconto));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCInfoCondominiosToJson(Source: TRTCInfoCondominios): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TRTCInfoCondominiosToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TRTCInfoCondominiosFromJsonValue(Source: TJSONValue): TRTCInfoCondominios;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TRTCInfoCondominios.Create;
+  try
+    if Json.ObjContains(Source, 'dVencOrig', JValue) then
+      Result.dVencOrig := Self.TDateFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gCobranca', JValue) then
+      Result.gCobranca := Self.TRTCCobrancaCondominioListFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gDesconto', JValue) then
+      Result.gDesconto := Self.TRTCDescontoCondominioListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TRTCInfoCondominiosFromJson(Source: string): TRTCInfoCondominios;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TRTCInfoCondominiosFromJsonValue(JValue);
   finally
     JValue.Free;
   end;
@@ -16593,13 +18358,16 @@ begin
       Json.ObjAddProp(Result, 'gRefNFSe', Self.TInfoRefNFSeToJsonValue(Source.gRefNFSe));
     if Source.tpEnteGovHasValue then
       Json.ObjAddProp(Result, 'tpEnteGov', Self.IntegerToJsonValue(Source.tpEnteGov));
-    Json.ObjAddProp(Result, 'indDest', Self.IntegerToJsonValue(Source.indDest));
+    if Source.indDestHasValue then
+      Json.ObjAddProp(Result, 'indDest', Self.IntegerToJsonValue(Source.indDest));
     if Assigned(Source.dest) then
       Json.ObjAddProp(Result, 'dest', Self.TRTCInfoDestToJsonValue(Source.dest));
     if Assigned(Source.imovel) then
       Json.ObjAddProp(Result, 'imovel', Self.TRTCInfoImovelToJsonValue(Source.imovel));
     if Assigned(Source.bensMoveis) then
       Json.ObjAddProp(Result, 'bensMoveis', Self.TRTCInfoBensMoveisListToJsonValue(Source.bensMoveis));
+    if Assigned(Source.condominios) then
+      Json.ObjAddProp(Result, 'condominios', Self.TRTCInfoCondominiosToJsonValue(Source.condominios));
     Json.ObjAddProp(Result, 'valores', Self.TRTCInfoValoresIBSCBSToJsonValue(Source.valores));
   except
     Result.Free;
@@ -16650,6 +18418,8 @@ begin
       Result.imovel := Self.TRTCInfoImovelFromJsonValue(JValue);
     if Json.ObjContains(Source, 'bensMoveis', JValue) then
       Result.bensMoveis := Self.TRTCInfoBensMoveisListFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'condominios', JValue) then
+      Result.condominios := Self.TRTCInfoCondominiosFromJsonValue(JValue);
     if Json.ObjContains(Source, 'valores', JValue) then
       Result.valores := Self.TRTCInfoValoresIBSCBSFromJsonValue(JValue);
   except
@@ -16701,6 +18471,10 @@ begin
     Json.ObjAddProp(Result, 'prest', Self.TInfoPrestadorToJsonValue(Source.prest));
     if Assigned(Source.toma) then
       Json.ObjAddProp(Result, 'toma', Self.TInfoTomadorToJsonValue(Source.toma));
+    if Source.indDestHasValue then
+      Json.ObjAddProp(Result, 'indDest', Self.IntegerToJsonValue(Source.indDest));
+    if Assigned(Source.dest) then
+      Json.ObjAddProp(Result, 'dest', Self.TRTCInfoDestToJsonValue(Source.dest));
     if Assigned(Source.interm) then
       Json.ObjAddProp(Result, 'interm', Self.TInfoIntermediarioToJsonValue(Source.interm));
     Json.ObjAddProp(Result, 'serv', Self.TServToJsonValue(Source.serv));
@@ -16760,6 +18534,10 @@ begin
       Result.prest := Self.TInfoPrestadorFromJsonValue(JValue);
     if Json.ObjContains(Source, 'toma', JValue) then
       Result.toma := Self.TInfoTomadorFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'indDest', JValue) then
+      Result.indDest := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'dest', JValue) then
+      Result.dest := Self.TRTCInfoDestFromJsonValue(JValue);
     if Json.ObjContains(Source, 'interm', JValue) then
       Result.interm := Self.TInfoIntermediarioFromJsonValue(JValue);
     if Json.ObjContains(Source, 'serv', JValue) then
@@ -18966,6 +20744,352 @@ begin
   JValue := JsonToJsonValue(Source);
   try
     Result := TNfsePedidoCancelamentoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfsePedidoAnaliseFiscalToJsonValue(Source: TNfsePedidoAnaliseFiscal): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Source.codigoHasValue then
+      Json.ObjAddProp(Result, 'codigo', Self.IntegerToJsonValue(Source.codigo));
+    if Source.motivoHasValue then
+      Json.ObjAddProp(Result, 'motivo', Self.stringToJsonValue(Source.motivo));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfsePedidoAnaliseFiscalToJson(Source: TNfsePedidoAnaliseFiscal): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfsePedidoAnaliseFiscalToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfsePedidoAnaliseFiscalFromJsonValue(Source: TJSONValue): TNfsePedidoAnaliseFiscal;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfsePedidoAnaliseFiscal.Create;
+  try
+    if Json.ObjContains(Source, 'codigo', JValue) then
+      Result.codigo := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'motivo', JValue) then
+      Result.motivo := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfsePedidoAnaliseFiscalFromJson(Source: string): TNfsePedidoAnaliseFiscal;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfsePedidoAnaliseFiscalFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfseAnaliseFiscalToJsonValue(Source: TNfseAnaliseFiscal): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Source.statusHasValue then
+      Json.ObjAddProp(Result, 'status', Self.stringToJsonValue(Source.status));
+    if Source.codigoHasValue then
+      Json.ObjAddProp(Result, 'codigo', Self.IntegerToJsonValue(Source.codigo));
+    if Source.motivoHasValue then
+      Json.ObjAddProp(Result, 'motivo', Self.stringToJsonValue(Source.motivo));
+    if Source.data_horaHasValue then
+      Json.ObjAddProp(Result, 'data_hora', Self.TDateTimeToJsonValue(Source.data_hora));
+    if Assigned(Source.mensagens) then
+      Json.ObjAddProp(Result, 'mensagens', Self.TNfseMensagemRetornoListToJsonValue(Source.mensagens));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfseAnaliseFiscalToJson(Source: TNfseAnaliseFiscal): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfseAnaliseFiscalToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfseAnaliseFiscalFromJsonValue(Source: TJSONValue): TNfseAnaliseFiscal;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfseAnaliseFiscal.Create;
+  try
+    if Json.ObjContains(Source, 'status', JValue) then
+      Result.status := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'codigo', JValue) then
+      Result.codigo := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'motivo', JValue) then
+      Result.motivo := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'data_hora', JValue) then
+      Result.data_hora := Self.TDateTimeFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'mensagens', JValue) then
+      Result.mensagens := Self.TNfseMensagemRetornoListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfseAnaliseFiscalFromJson(Source: string): TNfseAnaliseFiscal;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfseAnaliseFiscalFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoToJsonValue(Source: TNfseEvento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Source.tipo_eventoHasValue then
+      Json.ObjAddProp(Result, 'tipo_evento', Self.stringToJsonValue(Source.tipo_evento));
+    if Source.descricaoHasValue then
+      Json.ObjAddProp(Result, 'descricao', Self.stringToJsonValue(Source.descricao));
+    if Source.numero_pedidoHasValue then
+      Json.ObjAddProp(Result, 'numero_pedido', Self.IntegerToJsonValue(Source.numero_pedido));
+    if Source.data_horaHasValue then
+      Json.ObjAddProp(Result, 'data_hora', Self.TDateTimeToJsonValue(Source.data_hora));
+    if Source.autor_cpf_cnpjHasValue then
+      Json.ObjAddProp(Result, 'autor_cpf_cnpj', Self.stringToJsonValue(Source.autor_cpf_cnpj));
+    if Source.xmlHasValue then
+      Json.ObjAddProp(Result, 'xml', Self.stringToJsonValue(Source.xml));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoToJson(Source: TNfseEvento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfseEventoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoFromJsonValue(Source: TJSONValue): TNfseEvento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfseEvento.Create;
+  try
+    if Json.ObjContains(Source, 'tipo_evento', JValue) then
+      Result.tipo_evento := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'descricao', JValue) then
+      Result.descricao := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'numero_pedido', JValue) then
+      Result.numero_pedido := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'data_hora', JValue) then
+      Result.data_hora := Self.TDateTimeFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'autor_cpf_cnpj', JValue) then
+      Result.autor_cpf_cnpj := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'xml', JValue) then
+      Result.xml := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoFromJson(Source: string): TNfseEvento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfseEventoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoListToJsonValue(Source: TNfseEventoList): TJSONValue;
+var
+  Index: Integer;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateArray;
+  try
+    for Index := 0 to Source.Count - 1 do
+      Json.ArrayAdd(Result, Self.TNfseEventoToJsonValue(Source[Index]));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoListToJson(Source: TNfseEventoList): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfseEventoListToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoListFromJsonValue(Source: TJSONValue): TNfseEventoList;
+var
+  Index: Integer;
+begin
+  if not Json.IsArray(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfseEventoList.Create;
+  try
+    for Index := 0 to Json.ArrayLength(Source) - 1 do
+      Result.Add(Self.TNfseEventoFromJsonValue(Json.ArrayGet(Source, Index)));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoListFromJson(Source: string): TNfseEventoList;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfseEventoListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoListagemToJsonValue(Source: TNfseEventoListagem): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Source._countHasValue then
+      Json.ObjAddProp(Result, '@count', Self.IntegerToJsonValue(Source._count));
+    if Assigned(Source.data) then
+      Json.ObjAddProp(Result, 'data', Self.TNfseEventoListToJsonValue(Source.data));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoListagemToJson(Source: TNfseEventoListagem): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfseEventoListagemToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoListagemFromJsonValue(Source: TJSONValue): TNfseEventoListagem;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfseEventoListagem.Create;
+  try
+    if Json.ObjContains(Source, '@count', JValue) then
+      Result._count := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'data', JValue) then
+      Result.data := Self.TNfseEventoListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfseEventoListagemFromJson(Source: string): TNfseEventoListagem;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfseEventoListagemFromJsonValue(JValue);
   finally
     JValue.Free;
   end;
@@ -23451,6 +25575,8 @@ begin
       Json.ObjAddProp(Result, 'enderEmit', Self.TNfcomSefazEndeEmiToJsonValue(Source.enderEmit));
     if Source.ISUFEmitHasValue then
       Json.ObjAddProp(Result, 'ISUFEmit', Self.stringToJsonValue(Source.ISUFEmit));
+    if Source.tpRegimeIBSCBSHasValue then
+      Json.ObjAddProp(Result, 'tpRegimeIBSCBS', Self.IntegerToJsonValue(Source.tpRegimeIBSCBS));
   except
     Result.Free;
     raise;
@@ -23496,6 +25622,8 @@ begin
       Result.enderEmit := Self.TNfcomSefazEndeEmiFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ISUFEmit', JValue) then
       Result.ISUFEmit := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'tpRegimeIBSCBS', JValue) then
+      Result.tpRegimeIBSCBS := Self.IntegerFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -23718,6 +25846,8 @@ begin
       Json.ObjAddProp(Result, 'NroTermPrinc', Self.stringToJsonValue(Source.NroTermPrinc));
     if Source.cUFPrincHasValue then
       Json.ObjAddProp(Result, 'cUFPrinc', Self.IntegerToJsonValue(Source.cUFPrinc));
+    if Source.cMunPrincHasValue then
+      Json.ObjAddProp(Result, 'cMunPrinc', Self.stringToJsonValue(Source.cMunPrinc));
     if Source.NroTermAdicHasValue then
       Json.ObjAddProp(Result, 'NroTermAdic', Self.stringToJsonValue(Source.NroTermAdic));
     if Source.cUFAdicHasValue then
@@ -23767,6 +25897,8 @@ begin
       Result.NroTermPrinc := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'cUFPrinc', JValue) then
       Result.cUFPrinc := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cMunPrinc', JValue) then
+      Result.cMunPrinc := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'NroTermAdic', JValue) then
       Result.NroTermAdic := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'cUFAdic', JValue) then
@@ -24157,6 +26289,10 @@ begin
     if Source.vOutroHasValue then
       Json.ObjAddProp(Result, 'vOutro', Self.DoubleToJsonValue(Source.vOutro));
     Json.ObjAddProp(Result, 'vProd', Self.DoubleToJsonValue(Source.vProd));
+    if Source.vItemLiqHasValue then
+      Json.ObjAddProp(Result, 'vItemLiq', Self.DoubleToJsonValue(Source.vItemLiq));
+    if Source.vProdLiqHasValue then
+      Json.ObjAddProp(Result, 'vProdLiq', Self.DoubleToJsonValue(Source.vProdLiq));
     if Source.dExpiracaoHasValue then
       Json.ObjAddProp(Result, 'dExpiracao', Self.TDateToJsonValue(Source.dExpiracao));
     if Source.indDevolucaoHasValue then
@@ -24216,6 +26352,10 @@ begin
       Result.vOutro := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'vProd', JValue) then
       Result.vProd := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vItemLiq', JValue) then
+      Result.vItemLiq := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vProdLiq', JValue) then
+      Result.vProdLiq := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'dExpiracao', JValue) then
       Result.dExpiracao := Self.TDateFromJsonValue(JValue);
     if Json.ObjContains(Source, 'indDevolucao', JValue) then
@@ -24683,6 +26823,65 @@ begin
   JValue := JsonToJsonValue(Source);
   try
     Result := TNfcomSefazICMSSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGICMSPrevistoPagtoAntecipToJsonValue(Source: TNfcomSefazGICMSPrevistoPagtoAntecip): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vICMSPrevisto', Self.DoubleToJsonValue(Source.vICMSPrevisto));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGICMSPrevistoPagtoAntecipToJson(Source: TNfcomSefazGICMSPrevistoPagtoAntecip): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfcomSefazGICMSPrevistoPagtoAntecipToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGICMSPrevistoPagtoAntecipFromJsonValue(Source: TJSONValue): TNfcomSefazGICMSPrevistoPagtoAntecip;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfcomSefazGICMSPrevistoPagtoAntecip.Create;
+  try
+    if Json.ObjContains(Source, 'vICMSPrevisto', JValue) then
+      Result.vICMSPrevisto := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGICMSPrevistoPagtoAntecipFromJson(Source: string): TNfcomSefazGICMSPrevistoPagtoAntecip;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfcomSefazGICMSPrevistoPagtoAntecipFromJsonValue(JValue);
   finally
     JValue.Free;
   end;
@@ -25880,6 +28079,194 @@ begin
   end;
 end;
 
+function TJsonConverter.TNfcomSefazGIBSSNToJsonValue(Source: TNfcomSefazGIBSSN): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pIBSSN', Self.DoubleToJsonValue(Source.pIBSSN));
+    Json.ObjAddProp(Result, 'vIBSSN', Self.DoubleToJsonValue(Source.vIBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGIBSSNToJson(Source: TNfcomSefazGIBSSN): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfcomSefazGIBSSNToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGIBSSNFromJsonValue(Source: TJSONValue): TNfcomSefazGIBSSN;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfcomSefazGIBSSN.Create;
+  try
+    if Json.ObjContains(Source, 'pIBSSN', JValue) then
+      Result.pIBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBSSN', JValue) then
+      Result.vIBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGIBSSNFromJson(Source: string): TNfcomSefazGIBSSN;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfcomSefazGIBSSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGCBSSNToJsonValue(Source: TNfcomSefazGCBSSN): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pCBSSN', Self.DoubleToJsonValue(Source.pCBSSN));
+    Json.ObjAddProp(Result, 'vCBSSN', Self.DoubleToJsonValue(Source.vCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGCBSSNToJson(Source: TNfcomSefazGCBSSN): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfcomSefazGCBSSNToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGCBSSNFromJsonValue(Source: TJSONValue): TNfcomSefazGCBSSN;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfcomSefazGCBSSN.Create;
+  try
+    if Json.ObjContains(Source, 'pCBSSN', JValue) then
+      Result.pCBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBSSN', JValue) then
+      Result.vCBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGCBSSNFromJson(Source: string): TNfcomSefazGCBSSN;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfcomSefazGCBSSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazTribSNToJsonValue(Source: TNfcomSefazTribSN): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Assigned(Source.gIBSSN) then
+      Json.ObjAddProp(Result, 'gIBSSN', Self.TNfcomSefazGIBSSNToJsonValue(Source.gIBSSN));
+    if Assigned(Source.gCBSSN) then
+      Json.ObjAddProp(Result, 'gCBSSN', Self.TNfcomSefazGCBSSNToJsonValue(Source.gCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazTribSNToJson(Source: TNfcomSefazTribSN): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfcomSefazTribSNToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazTribSNFromJsonValue(Source: TJSONValue): TNfcomSefazTribSN;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfcomSefazTribSN.Create;
+  try
+    if Json.ObjContains(Source, 'gIBSSN', JValue) then
+      Result.gIBSSN := Self.TNfcomSefazGIBSSNFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gCBSSN', JValue) then
+      Result.gCBSSN := Self.TNfcomSefazGCBSSNFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazTribSNFromJson(Source: string): TNfcomSefazTribSN;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfcomSefazTribSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TNfcomSefazEstornoCredToJsonValue(Source: TNfcomSefazEstornoCred): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -25958,6 +28345,8 @@ begin
       Json.ObjAddProp(Result, 'indDoacao', Self.IntegerToJsonValue(Source.indDoacao));
     if Assigned(Source.gIBSCBS) then
       Json.ObjAddProp(Result, 'gIBSCBS', Self.TNfcomSefazCIBSToJsonValue(Source.gIBSCBS));
+    if Assigned(Source.gTribSN) then
+      Json.ObjAddProp(Result, 'gTribSN', Self.TNfcomSefazTribSNToJsonValue(Source.gTribSN));
     if Assigned(Source.gEstornoCred) then
       Json.ObjAddProp(Result, 'gEstornoCred', Self.TNfcomSefazEstornoCredToJsonValue(Source.gEstornoCred));
   except
@@ -25997,6 +28386,8 @@ begin
       Result.indDoacao := Self.IntegerFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gIBSCBS', JValue) then
       Result.gIBSCBS := Self.TNfcomSefazCIBSFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gTribSN', JValue) then
+      Result.gTribSN := Self.TNfcomSefazTribSNFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gEstornoCred', JValue) then
       Result.gEstornoCred := Self.TNfcomSefazEstornoCredFromJsonValue(JValue);
   except
@@ -26038,6 +28429,8 @@ begin
       Json.ObjAddProp(Result, 'ICMS90', Self.TNfcomSefazICMS90ToJsonValue(Source.ICMS90));
     if Assigned(Source.ICMSSN) then
       Json.ObjAddProp(Result, 'ICMSSN', Self.TNfcomSefazICMSSNToJsonValue(Source.ICMSSN));
+    if Assigned(Source.gICMSPrevistoPagtoAntecip) then
+      Json.ObjAddProp(Result, 'gICMSPrevistoPagtoAntecip', Self.TNfcomSefazGICMSPrevistoPagtoAntecipToJsonValue(Source.gICMSPrevistoPagtoAntecip));
     if Assigned(Source.ICMSUFDest) then
       Json.ObjAddProp(Result, 'ICMSUFDest', Self.TNfcomSefazICMSUFDestListToJsonValue(Source.ICMSUFDest));
     if Source.indSemCSTHasValue then
@@ -26095,6 +28488,8 @@ begin
       Result.ICMS90 := Self.TNfcomSefazICMS90FromJsonValue(JValue);
     if Json.ObjContains(Source, 'ICMSSN', JValue) then
       Result.ICMSSN := Self.TNfcomSefazICMSSNFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gICMSPrevistoPagtoAntecip', JValue) then
+      Result.gICMSPrevistoPagtoAntecip := Self.TNfcomSefazGICMSPrevistoPagtoAntecipFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ICMSUFDest', JValue) then
       Result.ICMSUFDest := Self.TNfcomSefazICMSUFDestListFromJsonValue(JValue);
     if Json.ObjContains(Source, 'indSemCST', JValue) then
@@ -26124,6 +28519,74 @@ begin
   JValue := JsonToJsonValue(Source);
   try
     Result := TNfcomSefazImpostoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGIBSCBSToJsonValue(Source: TNfcomSefazGIBSCBS): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vBC', Self.DoubleToJsonValue(Source.vBC));
+    Json.ObjAddProp(Result, 'vIBSUF', Self.DoubleToJsonValue(Source.vIBSUF));
+    Json.ObjAddProp(Result, 'vIBSMun', Self.DoubleToJsonValue(Source.vIBSMun));
+    Json.ObjAddProp(Result, 'vCBS', Self.DoubleToJsonValue(Source.vCBS));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGIBSCBSToJson(Source: TNfcomSefazGIBSCBS): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfcomSefazGIBSCBSToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGIBSCBSFromJsonValue(Source: TJSONValue): TNfcomSefazGIBSCBS;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfcomSefazGIBSCBS.Create;
+  try
+    if Json.ObjContains(Source, 'vBC', JValue) then
+      Result.vBC := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBSUF', JValue) then
+      Result.vIBSUF := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBSMun', JValue) then
+      Result.vIBSMun := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBS', JValue) then
+      Result.vCBS := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGIBSCBSFromJson(Source: string): TNfcomSefazGIBSCBS;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfcomSefazGIBSCBSFromJsonValue(JValue);
   finally
     JValue.Free;
   end;
@@ -26283,6 +28746,8 @@ begin
       Json.ObjAddProp(Result, 'vCOFINS', Self.DoubleToJsonValue(Source.vCOFINS));
     if Source.vFCPHasValue then
       Json.ObjAddProp(Result, 'vFCP', Self.DoubleToJsonValue(Source.vFCP));
+    if Assigned(Source.gIBSCBS) then
+      Json.ObjAddProp(Result, 'gIBSCBS', Self.TNfcomSefazGIBSCBSToJsonValue(Source.gIBSCBS));
     Json.ObjAddProp(Result, 'gProc', Self.TNfcomSefazGProcListToJsonValue(Source.gProc));
   except
     Result.Free;
@@ -26337,6 +28802,8 @@ begin
       Result.vCOFINS := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'vFCP', JValue) then
       Result.vFCP := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gIBSCBS', JValue) then
+      Result.gIBSCBS := Self.TNfcomSefazGIBSCBSFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gProc', JValue) then
       Result.gProc := Self.TNfcomSefazGProcListFromJsonValue(JValue);
   except
@@ -27170,6 +29637,68 @@ begin
   end;
 end;
 
+function TJsonConverter.TNfcomSefazGTribSNToJsonValue(Source: TNfcomSefazGTribSN): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vIBSSN', Self.DoubleToJsonValue(Source.vIBSSN));
+    Json.ObjAddProp(Result, 'vCBSSN', Self.DoubleToJsonValue(Source.vCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGTribSNToJson(Source: TNfcomSefazGTribSN): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfcomSefazGTribSNToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGTribSNFromJsonValue(Source: TJSONValue): TNfcomSefazGTribSN;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfcomSefazGTribSN.Create;
+  try
+    if Json.ObjContains(Source, 'vIBSSN', JValue) then
+      Result.vIBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBSSN', JValue) then
+      Result.vCBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomSefazGTribSNFromJson(Source: string): TNfcomSefazGTribSN;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfcomSefazGTribSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TNfcomSefazGEstornoCredToJsonValue(Source: TNfcomSefazGEstornoCred): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -27244,6 +29773,8 @@ begin
     Json.ObjAddProp(Result, 'vBCIBSCBS', Self.DoubleToJsonValue(Source.vBCIBSCBS));
     Json.ObjAddProp(Result, 'gIBS', Self.TNfcomSefazGIBSToJsonValue(Source.gIBS));
     Json.ObjAddProp(Result, 'gCBS', Self.TNfcomSefazIBSCBSTotGCBSToJsonValue(Source.gCBS));
+    if Assigned(Source.gTribSN) then
+      Json.ObjAddProp(Result, 'gTribSN', Self.TNfcomSefazGTribSNToJsonValue(Source.gTribSN));
     if Assigned(Source.gEstornoCred) then
       Json.ObjAddProp(Result, 'gEstornoCred', Self.TNfcomSefazGEstornoCredToJsonValue(Source.gEstornoCred));
   except
@@ -27281,6 +29812,8 @@ begin
       Result.gIBS := Self.TNfcomSefazGIBSFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gCBS', JValue) then
       Result.gCBS := Self.TNfcomSefazIBSCBSTotGCBSFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gTribSN', JValue) then
+      Result.gTribSN := Self.TNfcomSefazGTribSNFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gEstornoCred', JValue) then
       Result.gEstornoCred := Self.TNfcomSefazGEstornoCredFromJsonValue(JValue);
   except
@@ -27311,6 +29844,8 @@ begin
   Result := Json.CreateObject;
   try
     Json.ObjAddProp(Result, 'vProd', Self.DoubleToJsonValue(Source.vProd));
+    if Source.vProdLiqHasValue then
+      Json.ObjAddProp(Result, 'vProdLiq', Self.DoubleToJsonValue(Source.vProdLiq));
     Json.ObjAddProp(Result, 'ICMSTot', Self.TNfcomSefazICMSTotToJsonValue(Source.ICMSTot));
     Json.ObjAddProp(Result, 'vCOFINS', Self.DoubleToJsonValue(Source.vCOFINS));
     Json.ObjAddProp(Result, 'vPIS', Self.DoubleToJsonValue(Source.vPIS));
@@ -27355,6 +29890,8 @@ begin
   try
     if Json.ObjContains(Source, 'vProd', JValue) then
       Result.vProd := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vProdLiq', JValue) then
+      Result.vProdLiq := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ICMSTot', JValue) then
       Result.ICMSTot := Self.TNfcomSefazICMSTotFromJsonValue(JValue);
     if Json.ObjContains(Source, 'vCOFINS', JValue) then
@@ -28190,6 +30727,326 @@ begin
   end;
 end;
 
+function TJsonConverter.TDfeEventoListToJsonValue(Source: TDfeEventoList): TJSONValue;
+var
+  Index: Integer;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateArray;
+  try
+    for Index := 0 to Source.Count - 1 do
+      Json.ArrayAdd(Result, Self.TDfeEventoToJsonValue(Source[Index]));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TDfeEventoListToJson(Source: TDfeEventoList): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TDfeEventoListToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TDfeEventoListFromJsonValue(Source: TJSONValue): TDfeEventoList;
+var
+  Index: Integer;
+begin
+  if not Json.IsArray(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TDfeEventoList.Create;
+  try
+    for Index := 0 to Json.ArrayLength(Source) - 1 do
+      Result.Add(Self.TDfeEventoFromJsonValue(Json.ArrayGet(Source, Index)));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TDfeEventoListFromJson(Source: string): TDfeEventoList;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TDfeEventoListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TDfeEventoListagemToJsonValue(Source: TDfeEventoListagem): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Source._countHasValue then
+      Json.ObjAddProp(Result, '@count', Self.IntegerToJsonValue(Source._count));
+    if Assigned(Source.data) then
+      Json.ObjAddProp(Result, 'data', Self.TDfeEventoListToJsonValue(Source.data));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TDfeEventoListagemToJson(Source: TDfeEventoListagem): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TDfeEventoListagemToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TDfeEventoListagemFromJsonValue(Source: TJSONValue): TDfeEventoListagem;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TDfeEventoListagem.Create;
+  try
+    if Json.ObjContains(Source, '@count', JValue) then
+      Result._count := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'data', JValue) then
+      Result.data := Self.TDfeEventoListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TDfeEventoListagemFromJson(Source: string): TDfeEventoListagem;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TDfeEventoListagemFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomEventoVinculacaoPagamentoToJsonValue(Source: TNfcomEventoVinculacaoPagamento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'id_transacao', Self.stringToJsonValue(Source.id_transacao));
+    Json.ObjAddProp(Result, 'meio_pagamento', Self.stringToJsonValue(Source.meio_pagamento));
+    Json.ObjAddProp(Result, 'cnpj_recebedor', Self.stringToJsonValue(Source.cnpj_recebedor));
+    Json.ObjAddProp(Result, 'cnpj_base_psp', Self.stringToJsonValue(Source.cnpj_base_psp));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomEventoVinculacaoPagamentoToJson(Source: TNfcomEventoVinculacaoPagamento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfcomEventoVinculacaoPagamentoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomEventoVinculacaoPagamentoFromJsonValue(Source: TJSONValue): TNfcomEventoVinculacaoPagamento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfcomEventoVinculacaoPagamento.Create;
+  try
+    if Json.ObjContains(Source, 'id_transacao', JValue) then
+      Result.id_transacao := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'meio_pagamento', JValue) then
+      Result.meio_pagamento := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cnpj_recebedor', JValue) then
+      Result.cnpj_recebedor := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cnpj_base_psp', JValue) then
+      Result.cnpj_base_psp := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomEventoVinculacaoPagamentoFromJson(Source: string): TNfcomEventoVinculacaoPagamento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfcomEventoVinculacaoPagamentoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomEventoCancelamentoToJsonValue(Source: TNfcomEventoCancelamento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'evento_id', Self.stringToJsonValue(Source.evento_id));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomEventoCancelamentoToJson(Source: TNfcomEventoCancelamento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfcomEventoCancelamentoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomEventoCancelamentoFromJsonValue(Source: TJSONValue): TNfcomEventoCancelamento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfcomEventoCancelamento.Create;
+  try
+    if Json.ObjContains(Source, 'evento_id', JValue) then
+      Result.evento_id := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomEventoCancelamentoFromJson(Source: string): TNfcomEventoCancelamento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfcomEventoCancelamentoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomPedidoEventoToJsonValue(Source: TNfcomPedidoEvento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'tipo_evento', Self.stringToJsonValue(Source.tipo_evento));
+    if Assigned(Source.vinculacao_pagamento) then
+      Json.ObjAddProp(Result, 'vinculacao_pagamento', Self.TNfcomEventoVinculacaoPagamentoToJsonValue(Source.vinculacao_pagamento));
+    if Assigned(Source.cancelamento_evento) then
+      Json.ObjAddProp(Result, 'cancelamento_evento', Self.TNfcomEventoCancelamentoToJsonValue(Source.cancelamento_evento));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomPedidoEventoToJson(Source: TNfcomPedidoEvento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfcomPedidoEventoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfcomPedidoEventoFromJsonValue(Source: TJSONValue): TNfcomPedidoEvento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfcomPedidoEvento.Create;
+  try
+    if Json.ObjContains(Source, 'tipo_evento', JValue) then
+      Result.tipo_evento := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vinculacao_pagamento', JValue) then
+      Result.vinculacao_pagamento := Self.TNfcomEventoVinculacaoPagamentoFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cancelamento_evento', JValue) then
+      Result.cancelamento_evento := Self.TNfcomEventoCancelamentoFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfcomPedidoEventoFromJson(Source: string): TNfcomPedidoEvento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfcomPedidoEventoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TContaCotaToJsonValue(Source: TContaCota): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -29014,7 +31871,10 @@ begin
   end;
   Result := Json.CreateObject;
   try
-    Json.ObjAddProp(Result, 'chCTePagAnt', Self.stringToJsonValue(Source.chCTePagAnt));
+    if Source.chDFePagAntHasValue then
+      Json.ObjAddProp(Result, 'chDFePagAnt', Self.stringToJsonValue(Source.chDFePagAnt));
+    if Source.chCTePagAntHasValue then
+      Json.ObjAddProp(Result, 'chCTePagAnt', Self.stringToJsonValue(Source.chCTePagAnt));
   except
     Result.Free;
     raise;
@@ -29044,6 +31904,8 @@ begin
   end;
   Result := TCteSefazGPagAntecipado.Create;
   try
+    if Json.ObjContains(Source, 'chDFePagAnt', JValue) then
+      Result.chDFePagAnt := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'chCTePagAnt', JValue) then
       Result.chCTePagAnt := Self.stringFromJsonValue(JValue);
   except
@@ -29059,6 +31921,65 @@ begin
   JValue := JsonToJsonValue(Source);
   try
     Result := TCteSefazGPagAntecipadoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGMultaJurosToJsonValue(Source: TCteSefazGMultaJuros): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'chCTeRef', Self.stringToJsonValue(Source.chCTeRef));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGMultaJurosToJson(Source: TCteSefazGMultaJuros): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSefazGMultaJurosToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGMultaJurosFromJsonValue(Source: TJSONValue): TCteSefazGMultaJuros;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSefazGMultaJuros.Create;
+  try
+    if Json.ObjContains(Source, 'chCTeRef', JValue) then
+      Result.chCTeRef := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGMultaJurosFromJson(Source: string): TCteSefazGMultaJuros;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSefazGMultaJurosFromJsonValue(JValue);
   finally
     JValue.Free;
   end;
@@ -29123,6 +32044,8 @@ begin
       Json.ObjAddProp(Result, 'tpPagAnt', Self.IntegerToJsonValue(Source.tpPagAnt));
     if Assigned(Source.gPagAntecipado) then
       Json.ObjAddProp(Result, 'gPagAntecipado', Self.TCteSefazGPagAntecipadoToJsonValue(Source.gPagAntecipado));
+    if Assigned(Source.gMultaJuros) then
+      Json.ObjAddProp(Result, 'gMultaJuros', Self.TCteSefazGMultaJurosToJsonValue(Source.gMultaJuros));
   except
     Result.Free;
     raise;
@@ -29226,6 +32149,8 @@ begin
       Result.tpPagAnt := Self.IntegerFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gPagAntecipado', JValue) then
       Result.gPagAntecipado := Self.TCteSefazGPagAntecipadoFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gMultaJuros', JValue) then
+      Result.gMultaJuros := Self.TCteSefazGMultaJurosFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -30353,6 +33278,8 @@ begin
       Json.ObjAddProp(Result, 'CRT', Self.IntegerToJsonValue(Source.CRT));
     if Source.ISUFEmitHasValue then
       Json.ObjAddProp(Result, 'ISUFEmit', Self.stringToJsonValue(Source.ISUFEmit));
+    if Source.tpRegimeIBSCBSHasValue then
+      Json.ObjAddProp(Result, 'tpRegimeIBSCBS', Self.IntegerToJsonValue(Source.tpRegimeIBSCBS));
   except
     Result.Free;
     raise;
@@ -30400,6 +33327,8 @@ begin
       Result.CRT := Self.IntegerFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ISUFEmit', JValue) then
       Result.ISUFEmit := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'tpRegimeIBSCBS', JValue) then
+      Result.tpRegimeIBSCBS := Self.IntegerFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -30888,6 +33817,8 @@ begin
   Result := Json.CreateObject;
   try
     Json.ObjAddProp(Result, 'vTPrest', Self.DoubleToJsonValue(Source.vTPrest));
+    if Source.vTPrestLiqHasValue then
+      Json.ObjAddProp(Result, 'vTPrestLiq', Self.DoubleToJsonValue(Source.vTPrestLiq));
     Json.ObjAddProp(Result, 'vRec', Self.DoubleToJsonValue(Source.vRec));
     if Assigned(Source.Comp) then
       Json.ObjAddProp(Result, 'Comp', Self.TCteSefazCompListToJsonValue(Source.Comp));
@@ -30922,6 +33853,8 @@ begin
   try
     if Json.ObjContains(Source, 'vTPrest', JValue) then
       Result.vTPrest := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vTPrestLiq', JValue) then
+      Result.vTPrestLiq := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'vRec', JValue) then
       Result.vRec := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'Comp', JValue) then
@@ -31464,6 +34397,65 @@ begin
   end;
 end;
 
+function TJsonConverter.TCteSefazGICMSPrevistoPagtoAntecipToJsonValue(Source: TCteSefazGICMSPrevistoPagtoAntecip): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vICMSPrevisto', Self.DoubleToJsonValue(Source.vICMSPrevisto));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGICMSPrevistoPagtoAntecipToJson(Source: TCteSefazGICMSPrevistoPagtoAntecip): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSefazGICMSPrevistoPagtoAntecipToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGICMSPrevistoPagtoAntecipFromJsonValue(Source: TJSONValue): TCteSefazGICMSPrevistoPagtoAntecip;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSefazGICMSPrevistoPagtoAntecip.Create;
+  try
+    if Json.ObjContains(Source, 'vICMSPrevisto', JValue) then
+      Result.vICMSPrevisto := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGICMSPrevistoPagtoAntecipFromJson(Source: string): TCteSefazGICMSPrevistoPagtoAntecip;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSefazGICMSPrevistoPagtoAntecipFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TCteSefazImpToJsonValue(Source: TCteSefazImp): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -31487,6 +34479,8 @@ begin
       Json.ObjAddProp(Result, 'ICMSOutraUF', Self.TCteSefazICMSOutraUFToJsonValue(Source.ICMSOutraUF));
     if Assigned(Source.ICMSSN) then
       Json.ObjAddProp(Result, 'ICMSSN', Self.TCteSefazICMSSNToJsonValue(Source.ICMSSN));
+    if Assigned(Source.gICMSPrevistoPagtoAntecip) then
+      Json.ObjAddProp(Result, 'gICMSPrevistoPagtoAntecip', Self.TCteSefazGICMSPrevistoPagtoAntecipToJsonValue(Source.gICMSPrevistoPagtoAntecip));
   except
     Result.Free;
     raise;
@@ -31530,6 +34524,8 @@ begin
       Result.ICMSOutraUF := Self.TCteSefazICMSOutraUFFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ICMSSN', JValue) then
       Result.ICMSSN := Self.TCteSefazICMSSNFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gICMSPrevistoPagtoAntecip', JValue) then
+      Result.gICMSPrevistoPagtoAntecip := Self.TCteSefazGICMSPrevistoPagtoAntecipFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -32336,6 +35332,194 @@ begin
   end;
 end;
 
+function TJsonConverter.TCteSefazGIBSSNToJsonValue(Source: TCteSefazGIBSSN): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pIBSSN', Self.DoubleToJsonValue(Source.pIBSSN));
+    Json.ObjAddProp(Result, 'vIBSSN', Self.DoubleToJsonValue(Source.vIBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGIBSSNToJson(Source: TCteSefazGIBSSN): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSefazGIBSSNToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGIBSSNFromJsonValue(Source: TJSONValue): TCteSefazGIBSSN;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSefazGIBSSN.Create;
+  try
+    if Json.ObjContains(Source, 'pIBSSN', JValue) then
+      Result.pIBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBSSN', JValue) then
+      Result.vIBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGIBSSNFromJson(Source: string): TCteSefazGIBSSN;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSefazGIBSSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGCBSSNToJsonValue(Source: TCteSefazGCBSSN): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pCBSSN', Self.DoubleToJsonValue(Source.pCBSSN));
+    Json.ObjAddProp(Result, 'vCBSSN', Self.DoubleToJsonValue(Source.vCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGCBSSNToJson(Source: TCteSefazGCBSSN): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSefazGCBSSNToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGCBSSNFromJsonValue(Source: TJSONValue): TCteSefazGCBSSN;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSefazGCBSSN.Create;
+  try
+    if Json.ObjContains(Source, 'pCBSSN', JValue) then
+      Result.pCBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBSSN', JValue) then
+      Result.vCBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSefazGCBSSNFromJson(Source: string): TCteSefazGCBSSN;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSefazGCBSSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSefazTribSNToJsonValue(Source: TCteSefazTribSN): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Assigned(Source.gIBSSN) then
+      Json.ObjAddProp(Result, 'gIBSSN', Self.TCteSefazGIBSSNToJsonValue(Source.gIBSSN));
+    if Assigned(Source.gCBSSN) then
+      Json.ObjAddProp(Result, 'gCBSSN', Self.TCteSefazGCBSSNToJsonValue(Source.gCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSefazTribSNToJson(Source: TCteSefazTribSN): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSefazTribSNToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSefazTribSNFromJsonValue(Source: TJSONValue): TCteSefazTribSN;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSefazTribSN.Create;
+  try
+    if Json.ObjContains(Source, 'gIBSSN', JValue) then
+      Result.gIBSSN := Self.TCteSefazGIBSSNFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gCBSSN', JValue) then
+      Result.gCBSSN := Self.TCteSefazGCBSSNFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSefazTribSNFromJson(Source: string): TCteSefazTribSN;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSefazTribSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TCteSefazEstornoCredToJsonValue(Source: TCteSefazEstornoCred): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -32414,6 +35598,8 @@ begin
       Json.ObjAddProp(Result, 'indDoacao', Self.IntegerToJsonValue(Source.indDoacao));
     if Assigned(Source.gIBSCBS) then
       Json.ObjAddProp(Result, 'gIBSCBS', Self.TCteSefazCIBSToJsonValue(Source.gIBSCBS));
+    if Assigned(Source.gTribSN) then
+      Json.ObjAddProp(Result, 'gTribSN', Self.TCteSefazTribSNToJsonValue(Source.gTribSN));
     if Assigned(Source.gEstornoCred) then
       Json.ObjAddProp(Result, 'gEstornoCred', Self.TCteSefazEstornoCredToJsonValue(Source.gEstornoCred));
   except
@@ -32453,6 +35639,8 @@ begin
       Result.indDoacao := Self.IntegerFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gIBSCBS', JValue) then
       Result.gIBSCBS := Self.TCteSefazCIBSFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gTribSN', JValue) then
+      Result.gTribSN := Self.TCteSefazTribSNFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gEstornoCred', JValue) then
       Result.gEstornoCred := Self.TCteSefazEstornoCredFromJsonValue(JValue);
   except
@@ -38408,6 +41596,65 @@ begin
   end;
 end;
 
+function TJsonConverter.TCteSimpSefazGMultaJurosSimpToJsonValue(Source: TCteSimpSefazGMultaJurosSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'chCTeRef', Self.stringToJsonValue(Source.chCTeRef));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGMultaJurosSimpToJson(Source: TCteSimpSefazGMultaJurosSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGMultaJurosSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGMultaJurosSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGMultaJurosSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGMultaJurosSimp.Create;
+  try
+    if Json.ObjContains(Source, 'chCTeRef', JValue) then
+      Result.chCTeRef := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGMultaJurosSimpFromJson(Source: string): TCteSimpSefazGMultaJurosSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGMultaJurosSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TCteSimpSefazIdeSimpToJsonValue(Source: TCteSimpSefazIdeSimp): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -38456,6 +41703,8 @@ begin
       Json.ObjAddProp(Result, 'tpPagAnt', Self.IntegerToJsonValue(Source.tpPagAnt));
     if Assigned(Source.gPagAntecipado) then
       Json.ObjAddProp(Result, 'gPagAntecipado', Self.TCteSimpSefazGPagAntecipadoSimpToJsonValue(Source.gPagAntecipado));
+    if Assigned(Source.gMultaJuros) then
+      Json.ObjAddProp(Result, 'gMultaJuros', Self.TCteSimpSefazGMultaJurosSimpToJsonValue(Source.gMultaJuros));
   except
     Result.Free;
     raise;
@@ -38543,6 +41792,8 @@ begin
       Result.tpPagAnt := Self.IntegerFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gPagAntecipado', JValue) then
       Result.gPagAntecipado := Self.TCteSimpSefazGPagAntecipadoSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gMultaJuros', JValue) then
+      Result.gMultaJuros := Self.TCteSimpSefazGMultaJurosSimpFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -39202,6 +42453,8 @@ begin
       Json.ObjAddProp(Result, 'CRT', Self.IntegerToJsonValue(Source.CRT));
     if Source.ISUFEmitHasValue then
       Json.ObjAddProp(Result, 'ISUFEmit', Self.stringToJsonValue(Source.ISUFEmit));
+    if Source.tpRegimeIBSCBSHasValue then
+      Json.ObjAddProp(Result, 'tpRegimeIBSCBS', Self.IntegerToJsonValue(Source.tpRegimeIBSCBS));
   except
     Result.Free;
     raise;
@@ -39249,6 +42502,8 @@ begin
       Result.CRT := Self.IntegerFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ISUFEmit', JValue) then
       Result.ISUFEmit := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'tpRegimeIBSCBS', JValue) then
+      Result.tpRegimeIBSCBS := Self.IntegerFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -39768,6 +43023,1046 @@ begin
   JValue := JsonToJsonValue(Source);
   try
     Result := TCteSimpSefazCompSimpListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazDifSimpToJsonValue(Source: TCteSimpSefazDifSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pDif', Self.DoubleToJsonValue(Source.pDif));
+    Json.ObjAddProp(Result, 'vDif', Self.DoubleToJsonValue(Source.vDif));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazDifSimpToJson(Source: TCteSimpSefazDifSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazDifSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazDifSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazDifSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazDifSimp.Create;
+  try
+    if Json.ObjContains(Source, 'pDif', JValue) then
+      Result.pDif := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vDif', JValue) then
+      Result.vDif := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazDifSimpFromJson(Source: string): TCteSimpSefazDifSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazDifSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazDevTribSimpToJsonValue(Source: TCteSimpSefazDevTribSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Source.pDevTribHasValue then
+      Json.ObjAddProp(Result, 'pDevTrib', Self.DoubleToJsonValue(Source.pDevTrib));
+    Json.ObjAddProp(Result, 'vDevTrib', Self.DoubleToJsonValue(Source.vDevTrib));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazDevTribSimpToJson(Source: TCteSimpSefazDevTribSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazDevTribSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazDevTribSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazDevTribSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazDevTribSimp.Create;
+  try
+    if Json.ObjContains(Source, 'pDevTrib', JValue) then
+      Result.pDevTrib := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vDevTrib', JValue) then
+      Result.vDevTrib := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazDevTribSimpFromJson(Source: string): TCteSimpSefazDevTribSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazDevTribSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazRedSimpToJsonValue(Source: TCteSimpSefazRedSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pRedAliq', Self.DoubleToJsonValue(Source.pRedAliq));
+    Json.ObjAddProp(Result, 'pAliqEfet', Self.DoubleToJsonValue(Source.pAliqEfet));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazRedSimpToJson(Source: TCteSimpSefazRedSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazRedSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazRedSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazRedSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazRedSimp.Create;
+  try
+    if Json.ObjContains(Source, 'pRedAliq', JValue) then
+      Result.pRedAliq := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'pAliqEfet', JValue) then
+      Result.pAliqEfet := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazRedSimpFromJson(Source: string): TCteSimpSefazRedSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazRedSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSUFSimpToJsonValue(Source: TCteSimpSefazGIBSUFSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pIBSUF', Self.DoubleToJsonValue(Source.pIBSUF));
+    if Assigned(Source.gDif) then
+      Json.ObjAddProp(Result, 'gDif', Self.TCteSimpSefazDifSimpToJsonValue(Source.gDif));
+    if Assigned(Source.gDevTrib) then
+      Json.ObjAddProp(Result, 'gDevTrib', Self.TCteSimpSefazDevTribSimpToJsonValue(Source.gDevTrib));
+    if Assigned(Source.gRed) then
+      Json.ObjAddProp(Result, 'gRed', Self.TCteSimpSefazRedSimpToJsonValue(Source.gRed));
+    Json.ObjAddProp(Result, 'vIBSUF', Self.DoubleToJsonValue(Source.vIBSUF));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSUFSimpToJson(Source: TCteSimpSefazGIBSUFSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGIBSUFSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSUFSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSUFSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGIBSUFSimp.Create;
+  try
+    if Json.ObjContains(Source, 'pIBSUF', JValue) then
+      Result.pIBSUF := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gDif', JValue) then
+      Result.gDif := Self.TCteSimpSefazDifSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gDevTrib', JValue) then
+      Result.gDevTrib := Self.TCteSimpSefazDevTribSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gRed', JValue) then
+      Result.gRed := Self.TCteSimpSefazRedSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBSUF', JValue) then
+      Result.vIBSUF := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSUFSimpFromJson(Source: string): TCteSimpSefazGIBSUFSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGIBSUFSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSMunSimpToJsonValue(Source: TCteSimpSefazGIBSMunSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pIBSMun', Self.DoubleToJsonValue(Source.pIBSMun));
+    if Assigned(Source.gDif) then
+      Json.ObjAddProp(Result, 'gDif', Self.TCteSimpSefazDifSimpToJsonValue(Source.gDif));
+    if Assigned(Source.gDevTrib) then
+      Json.ObjAddProp(Result, 'gDevTrib', Self.TCteSimpSefazDevTribSimpToJsonValue(Source.gDevTrib));
+    if Assigned(Source.gRed) then
+      Json.ObjAddProp(Result, 'gRed', Self.TCteSimpSefazRedSimpToJsonValue(Source.gRed));
+    Json.ObjAddProp(Result, 'vIBSMun', Self.DoubleToJsonValue(Source.vIBSMun));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSMunSimpToJson(Source: TCteSimpSefazGIBSMunSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGIBSMunSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSMunSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSMunSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGIBSMunSimp.Create;
+  try
+    if Json.ObjContains(Source, 'pIBSMun', JValue) then
+      Result.pIBSMun := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gDif', JValue) then
+      Result.gDif := Self.TCteSimpSefazDifSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gDevTrib', JValue) then
+      Result.gDevTrib := Self.TCteSimpSefazDevTribSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gRed', JValue) then
+      Result.gRed := Self.TCteSimpSefazRedSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBSMun', JValue) then
+      Result.vIBSMun := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSMunSimpFromJson(Source: string): TCteSimpSefazGIBSMunSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGIBSMunSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazALCZFMCBSSimpToJsonValue(Source: TCteSimpSefazALCZFMCBSSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pAliqEfetRegCBS', Self.DoubleToJsonValue(Source.pAliqEfetRegCBS));
+    Json.ObjAddProp(Result, 'vTribRegCBS', Self.DoubleToJsonValue(Source.vTribRegCBS));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazALCZFMCBSSimpToJson(Source: TCteSimpSefazALCZFMCBSSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazALCZFMCBSSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazALCZFMCBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazALCZFMCBSSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazALCZFMCBSSimp.Create;
+  try
+    if Json.ObjContains(Source, 'pAliqEfetRegCBS', JValue) then
+      Result.pAliqEfetRegCBS := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vTribRegCBS', JValue) then
+      Result.vTribRegCBS := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazALCZFMCBSSimpFromJson(Source: string): TCteSimpSefazALCZFMCBSSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazALCZFMCBSSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGCBSSimpToJsonValue(Source: TCteSimpSefazGCBSSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pCBS', Self.DoubleToJsonValue(Source.pCBS));
+    if Assigned(Source.gDif) then
+      Json.ObjAddProp(Result, 'gDif', Self.TCteSimpSefazDifSimpToJsonValue(Source.gDif));
+    if Assigned(Source.gDevTrib) then
+      Json.ObjAddProp(Result, 'gDevTrib', Self.TCteSimpSefazDevTribSimpToJsonValue(Source.gDevTrib));
+    if Assigned(Source.gRed) then
+      Json.ObjAddProp(Result, 'gRed', Self.TCteSimpSefazRedSimpToJsonValue(Source.gRed));
+    if Assigned(Source.gALCZFMCBS) then
+      Json.ObjAddProp(Result, 'gALCZFMCBS', Self.TCteSimpSefazALCZFMCBSSimpToJsonValue(Source.gALCZFMCBS));
+    Json.ObjAddProp(Result, 'vCBS', Self.DoubleToJsonValue(Source.vCBS));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGCBSSimpToJson(Source: TCteSimpSefazGCBSSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGCBSSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGCBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGCBSSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGCBSSimp.Create;
+  try
+    if Json.ObjContains(Source, 'pCBS', JValue) then
+      Result.pCBS := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gDif', JValue) then
+      Result.gDif := Self.TCteSimpSefazDifSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gDevTrib', JValue) then
+      Result.gDevTrib := Self.TCteSimpSefazDevTribSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gRed', JValue) then
+      Result.gRed := Self.TCteSimpSefazRedSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gALCZFMCBS', JValue) then
+      Result.gALCZFMCBS := Self.TCteSimpSefazALCZFMCBSSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBS', JValue) then
+      Result.vCBS := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGCBSSimpFromJson(Source: string): TCteSimpSefazGCBSSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGCBSSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribRegularSimpToJsonValue(Source: TCteSimpSefazTribRegularSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'CSTReg', Self.stringToJsonValue(Source.CSTReg));
+    Json.ObjAddProp(Result, 'cClassTribReg', Self.stringToJsonValue(Source.cClassTribReg));
+    Json.ObjAddProp(Result, 'pAliqEfetRegIBSUF', Self.DoubleToJsonValue(Source.pAliqEfetRegIBSUF));
+    Json.ObjAddProp(Result, 'vTribRegIBSUF', Self.DoubleToJsonValue(Source.vTribRegIBSUF));
+    Json.ObjAddProp(Result, 'pAliqEfetRegIBSMun', Self.DoubleToJsonValue(Source.pAliqEfetRegIBSMun));
+    Json.ObjAddProp(Result, 'vTribRegIBSMun', Self.DoubleToJsonValue(Source.vTribRegIBSMun));
+    Json.ObjAddProp(Result, 'pAliqEfetRegCBS', Self.DoubleToJsonValue(Source.pAliqEfetRegCBS));
+    Json.ObjAddProp(Result, 'vTribRegCBS', Self.DoubleToJsonValue(Source.vTribRegCBS));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribRegularSimpToJson(Source: TCteSimpSefazTribRegularSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazTribRegularSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribRegularSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribRegularSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazTribRegularSimp.Create;
+  try
+    if Json.ObjContains(Source, 'CSTReg', JValue) then
+      Result.CSTReg := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cClassTribReg', JValue) then
+      Result.cClassTribReg := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'pAliqEfetRegIBSUF', JValue) then
+      Result.pAliqEfetRegIBSUF := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vTribRegIBSUF', JValue) then
+      Result.vTribRegIBSUF := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'pAliqEfetRegIBSMun', JValue) then
+      Result.pAliqEfetRegIBSMun := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vTribRegIBSMun', JValue) then
+      Result.vTribRegIBSMun := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'pAliqEfetRegCBS', JValue) then
+      Result.pAliqEfetRegCBS := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vTribRegCBS', JValue) then
+      Result.vTribRegCBS := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribRegularSimpFromJson(Source: string): TCteSimpSefazTribRegularSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazTribRegularSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribCompraGovSimpToJsonValue(Source: TCteSimpSefazTribCompraGovSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Source.pAliqIBSUFHasValue then
+      Json.ObjAddProp(Result, 'pAliqIBSUF', Self.DoubleToJsonValue(Source.pAliqIBSUF));
+    Json.ObjAddProp(Result, 'vTribIBSUF', Self.DoubleToJsonValue(Source.vTribIBSUF));
+    if Source.pAliqIBSMunHasValue then
+      Json.ObjAddProp(Result, 'pAliqIBSMun', Self.DoubleToJsonValue(Source.pAliqIBSMun));
+    Json.ObjAddProp(Result, 'vTribIBSMun', Self.DoubleToJsonValue(Source.vTribIBSMun));
+    if Source.pAliqCBSHasValue then
+      Json.ObjAddProp(Result, 'pAliqCBS', Self.DoubleToJsonValue(Source.pAliqCBS));
+    Json.ObjAddProp(Result, 'vTribCBS', Self.DoubleToJsonValue(Source.vTribCBS));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribCompraGovSimpToJson(Source: TCteSimpSefazTribCompraGovSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazTribCompraGovSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribCompraGovSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribCompraGovSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazTribCompraGovSimp.Create;
+  try
+    if Json.ObjContains(Source, 'pAliqIBSUF', JValue) then
+      Result.pAliqIBSUF := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vTribIBSUF', JValue) then
+      Result.vTribIBSUF := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'pAliqIBSMun', JValue) then
+      Result.pAliqIBSMun := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vTribIBSMun', JValue) then
+      Result.vTribIBSMun := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'pAliqCBS', JValue) then
+      Result.pAliqCBS := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vTribCBS', JValue) then
+      Result.vTribCBS := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribCompraGovSimpFromJson(Source: string): TCteSimpSefazTribCompraGovSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazTribCompraGovSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazCIBSSimpToJsonValue(Source: TCteSimpSefazCIBSSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vBC', Self.DoubleToJsonValue(Source.vBC));
+    Json.ObjAddProp(Result, 'gIBSUF', Self.TCteSimpSefazGIBSUFSimpToJsonValue(Source.gIBSUF));
+    Json.ObjAddProp(Result, 'gIBSMun', Self.TCteSimpSefazGIBSMunSimpToJsonValue(Source.gIBSMun));
+    Json.ObjAddProp(Result, 'vIBS', Self.DoubleToJsonValue(Source.vIBS));
+    Json.ObjAddProp(Result, 'gCBS', Self.TCteSimpSefazGCBSSimpToJsonValue(Source.gCBS));
+    if Assigned(Source.gTribRegular) then
+      Json.ObjAddProp(Result, 'gTribRegular', Self.TCteSimpSefazTribRegularSimpToJsonValue(Source.gTribRegular));
+    if Assigned(Source.gTribCompraGov) then
+      Json.ObjAddProp(Result, 'gTribCompraGov', Self.TCteSimpSefazTribCompraGovSimpToJsonValue(Source.gTribCompraGov));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazCIBSSimpToJson(Source: TCteSimpSefazCIBSSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazCIBSSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazCIBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazCIBSSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazCIBSSimp.Create;
+  try
+    if Json.ObjContains(Source, 'vBC', JValue) then
+      Result.vBC := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gIBSUF', JValue) then
+      Result.gIBSUF := Self.TCteSimpSefazGIBSUFSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gIBSMun', JValue) then
+      Result.gIBSMun := Self.TCteSimpSefazGIBSMunSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBS', JValue) then
+      Result.vIBS := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gCBS', JValue) then
+      Result.gCBS := Self.TCteSimpSefazGCBSSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gTribRegular', JValue) then
+      Result.gTribRegular := Self.TCteSimpSefazTribRegularSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gTribCompraGov', JValue) then
+      Result.gTribCompraGov := Self.TCteSimpSefazTribCompraGovSimpFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazCIBSSimpFromJson(Source: string): TCteSimpSefazCIBSSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazCIBSSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSSNSimpToJsonValue(Source: TCteSimpSefazGIBSSNSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pIBSSN', Self.DoubleToJsonValue(Source.pIBSSN));
+    Json.ObjAddProp(Result, 'vIBSSN', Self.DoubleToJsonValue(Source.vIBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSSNSimpToJson(Source: TCteSimpSefazGIBSSNSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGIBSSNSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSSNSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSSNSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGIBSSNSimp.Create;
+  try
+    if Json.ObjContains(Source, 'pIBSSN', JValue) then
+      Result.pIBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBSSN', JValue) then
+      Result.vIBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSSNSimpFromJson(Source: string): TCteSimpSefazGIBSSNSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGIBSSNSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGCBSSNSimpToJsonValue(Source: TCteSimpSefazGCBSSNSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pCBSSN', Self.DoubleToJsonValue(Source.pCBSSN));
+    Json.ObjAddProp(Result, 'vCBSSN', Self.DoubleToJsonValue(Source.vCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGCBSSNSimpToJson(Source: TCteSimpSefazGCBSSNSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGCBSSNSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGCBSSNSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGCBSSNSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGCBSSNSimp.Create;
+  try
+    if Json.ObjContains(Source, 'pCBSSN', JValue) then
+      Result.pCBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBSSN', JValue) then
+      Result.vCBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGCBSSNSimpFromJson(Source: string): TCteSimpSefazGCBSSNSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGCBSSNSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribSNSimpToJsonValue(Source: TCteSimpSefazTribSNSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Assigned(Source.gIBSSN) then
+      Json.ObjAddProp(Result, 'gIBSSN', Self.TCteSimpSefazGIBSSNSimpToJsonValue(Source.gIBSSN));
+    if Assigned(Source.gCBSSN) then
+      Json.ObjAddProp(Result, 'gCBSSN', Self.TCteSimpSefazGCBSSNSimpToJsonValue(Source.gCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribSNSimpToJson(Source: TCteSimpSefazTribSNSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazTribSNSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribSNSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribSNSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazTribSNSimp.Create;
+  try
+    if Json.ObjContains(Source, 'gIBSSN', JValue) then
+      Result.gIBSSN := Self.TCteSimpSefazGIBSSNSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gCBSSN', JValue) then
+      Result.gCBSSN := Self.TCteSimpSefazGCBSSNSimpFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribSNSimpFromJson(Source: string): TCteSimpSefazTribSNSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazTribSNSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazEstornoCredSimpToJsonValue(Source: TCteSimpSefazEstornoCredSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vIBSEstCred', Self.DoubleToJsonValue(Source.vIBSEstCred));
+    Json.ObjAddProp(Result, 'vCBSEstCred', Self.DoubleToJsonValue(Source.vCBSEstCred));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazEstornoCredSimpToJson(Source: TCteSimpSefazEstornoCredSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazEstornoCredSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazEstornoCredSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazEstornoCredSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazEstornoCredSimp.Create;
+  try
+    if Json.ObjContains(Source, 'vIBSEstCred', JValue) then
+      Result.vIBSEstCred := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBSEstCred', JValue) then
+      Result.vCBSEstCred := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazEstornoCredSimpFromJson(Source: string): TCteSimpSefazEstornoCredSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazEstornoCredSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribCTeSimpToJsonValue(Source: TCteSimpSefazTribCTeSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'CST', Self.stringToJsonValue(Source.CST));
+    if Source.cClassTribHasValue then
+      Json.ObjAddProp(Result, 'cClassTrib', Self.stringToJsonValue(Source.cClassTrib));
+    if Source.indDoacaoHasValue then
+      Json.ObjAddProp(Result, 'indDoacao', Self.IntegerToJsonValue(Source.indDoacao));
+    if Assigned(Source.gIBSCBS) then
+      Json.ObjAddProp(Result, 'gIBSCBS', Self.TCteSimpSefazCIBSSimpToJsonValue(Source.gIBSCBS));
+    if Assigned(Source.gTribSN) then
+      Json.ObjAddProp(Result, 'gTribSN', Self.TCteSimpSefazTribSNSimpToJsonValue(Source.gTribSN));
+    if Assigned(Source.gEstornoCred) then
+      Json.ObjAddProp(Result, 'gEstornoCred', Self.TCteSimpSefazEstornoCredSimpToJsonValue(Source.gEstornoCred));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribCTeSimpToJson(Source: TCteSimpSefazTribCTeSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazTribCTeSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribCTeSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribCTeSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazTribCTeSimp.Create;
+  try
+    if Json.ObjContains(Source, 'CST', JValue) then
+      Result.CST := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cClassTrib', JValue) then
+      Result.cClassTrib := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'indDoacao', JValue) then
+      Result.indDoacao := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gIBSCBS', JValue) then
+      Result.gIBSCBS := Self.TCteSimpSefazCIBSSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gTribSN', JValue) then
+      Result.gTribSN := Self.TCteSimpSefazTribSNSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gEstornoCred', JValue) then
+      Result.gEstornoCred := Self.TCteSimpSefazEstornoCredSimpFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazTribCTeSimpFromJson(Source: string): TCteSimpSefazTribCTeSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazTribCTeSimpFromJsonValue(JValue);
   finally
     JValue.Free;
   end;
@@ -40684,9 +44979,13 @@ begin
     Json.ObjAddProp(Result, 'cMunFim', Self.stringToJsonValue(Source.cMunFim));
     Json.ObjAddProp(Result, 'xMunFim', Self.stringToJsonValue(Source.xMunFim));
     Json.ObjAddProp(Result, 'vPrest', Self.DoubleToJsonValue(Source.vPrest));
+    if Source.vPrestLiqHasValue then
+      Json.ObjAddProp(Result, 'vPrestLiq', Self.DoubleToJsonValue(Source.vPrestLiq));
     Json.ObjAddProp(Result, 'vRec', Self.DoubleToJsonValue(Source.vRec));
     if Assigned(Source.Comp) then
       Json.ObjAddProp(Result, 'Comp', Self.TCteSimpSefazCompSimpListToJsonValue(Source.Comp));
+    if Assigned(Source.IBSCBS) then
+      Json.ObjAddProp(Result, 'IBSCBS', Self.TCteSimpSefazTribCTeSimpToJsonValue(Source.IBSCBS));
     if Assigned(Source.infNFe) then
       Json.ObjAddProp(Result, 'infNFe', Self.TCteSimpSefazInfNFeSimpListToJsonValue(Source.infNFe));
     if Assigned(Source.infDocAnt) then
@@ -40732,10 +45031,14 @@ begin
       Result.xMunFim := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'vPrest', JValue) then
       Result.vPrest := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vPrestLiq', JValue) then
+      Result.vPrestLiq := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'vRec', JValue) then
       Result.vRec := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'Comp', JValue) then
       Result.Comp := Self.TCteSimpSefazCompSimpListFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'IBSCBS', JValue) then
+      Result.IBSCBS := Self.TCteSimpSefazTribCTeSimpFromJsonValue(JValue);
     if Json.ObjContains(Source, 'infNFe', JValue) then
       Result.infNFe := Self.TCteSimpSefazInfNFeSimpListFromJsonValue(JValue);
     if Json.ObjContains(Source, 'infDocAnt', JValue) then
@@ -43827,6 +48130,65 @@ begin
   end;
 end;
 
+function TJsonConverter.TCteSimpSefazGICMSPrevistoPagtoAntecipSimpToJsonValue(Source: TCteSimpSefazGICMSPrevistoPagtoAntecipSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vICMSPrevisto', Self.DoubleToJsonValue(Source.vICMSPrevisto));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGICMSPrevistoPagtoAntecipSimpToJson(Source: TCteSimpSefazGICMSPrevistoPagtoAntecipSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGICMSPrevistoPagtoAntecipSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGICMSPrevistoPagtoAntecipSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGICMSPrevistoPagtoAntecipSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGICMSPrevistoPagtoAntecipSimp.Create;
+  try
+    if Json.ObjContains(Source, 'vICMSPrevisto', JValue) then
+      Result.vICMSPrevisto := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGICMSPrevistoPagtoAntecipSimpFromJson(Source: string): TCteSimpSefazGICMSPrevistoPagtoAntecipSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGICMSPrevistoPagtoAntecipSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TCteSimpSefazImpSimpToJsonValue(Source: TCteSimpSefazImpSimp): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -43850,6 +48212,8 @@ begin
       Json.ObjAddProp(Result, 'ICMSOutraUF', Self.TCteSimpSefazICMSOutraUFSimpToJsonValue(Source.ICMSOutraUF));
     if Assigned(Source.ICMSSN) then
       Json.ObjAddProp(Result, 'ICMSSN', Self.TCteSimpSefazICMSSNSimpToJsonValue(Source.ICMSSN));
+    if Assigned(Source.gICMSPrevistoPagtoAntecip) then
+      Json.ObjAddProp(Result, 'gICMSPrevistoPagtoAntecip', Self.TCteSimpSefazGICMSPrevistoPagtoAntecipSimpToJsonValue(Source.gICMSPrevistoPagtoAntecip));
   except
     Result.Free;
     raise;
@@ -43893,6 +48257,8 @@ begin
       Result.ICMSOutraUF := Self.TCteSimpSefazICMSOutraUFSimpFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ICMSSN', JValue) then
       Result.ICMSSN := Self.TCteSimpSefazICMSSNSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gICMSPrevistoPagtoAntecip', JValue) then
+      Result.gICMSPrevistoPagtoAntecip := Self.TCteSimpSefazGICMSPrevistoPagtoAntecipSimpFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -43983,854 +48349,6 @@ begin
   JValue := JsonToJsonValue(Source);
   try
     Result := TCteSimpSefazICMSUFFimSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazDifSimpToJsonValue(Source: TCteSimpSefazDifSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    Json.ObjAddProp(Result, 'pDif', Self.DoubleToJsonValue(Source.pDif));
-    Json.ObjAddProp(Result, 'vDif', Self.DoubleToJsonValue(Source.vDif));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazDifSimpToJson(Source: TCteSimpSefazDifSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazDifSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazDifSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazDifSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazDifSimp.Create;
-  try
-    if Json.ObjContains(Source, 'pDif', JValue) then
-      Result.pDif := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vDif', JValue) then
-      Result.vDif := Self.DoubleFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazDifSimpFromJson(Source: string): TCteSimpSefazDifSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazDifSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazDevTribSimpToJsonValue(Source: TCteSimpSefazDevTribSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    if Source.pDevTribHasValue then
-      Json.ObjAddProp(Result, 'pDevTrib', Self.DoubleToJsonValue(Source.pDevTrib));
-    Json.ObjAddProp(Result, 'vDevTrib', Self.DoubleToJsonValue(Source.vDevTrib));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazDevTribSimpToJson(Source: TCteSimpSefazDevTribSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazDevTribSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazDevTribSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazDevTribSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazDevTribSimp.Create;
-  try
-    if Json.ObjContains(Source, 'pDevTrib', JValue) then
-      Result.pDevTrib := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vDevTrib', JValue) then
-      Result.vDevTrib := Self.DoubleFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazDevTribSimpFromJson(Source: string): TCteSimpSefazDevTribSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazDevTribSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazRedSimpToJsonValue(Source: TCteSimpSefazRedSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    Json.ObjAddProp(Result, 'pRedAliq', Self.DoubleToJsonValue(Source.pRedAliq));
-    Json.ObjAddProp(Result, 'pAliqEfet', Self.DoubleToJsonValue(Source.pAliqEfet));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazRedSimpToJson(Source: TCteSimpSefazRedSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazRedSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazRedSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazRedSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazRedSimp.Create;
-  try
-    if Json.ObjContains(Source, 'pRedAliq', JValue) then
-      Result.pRedAliq := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'pAliqEfet', JValue) then
-      Result.pAliqEfet := Self.DoubleFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazRedSimpFromJson(Source: string): TCteSimpSefazRedSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazRedSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGIBSUFSimpToJsonValue(Source: TCteSimpSefazGIBSUFSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    Json.ObjAddProp(Result, 'pIBSUF', Self.DoubleToJsonValue(Source.pIBSUF));
-    if Assigned(Source.gDif) then
-      Json.ObjAddProp(Result, 'gDif', Self.TCteSimpSefazDifSimpToJsonValue(Source.gDif));
-    if Assigned(Source.gDevTrib) then
-      Json.ObjAddProp(Result, 'gDevTrib', Self.TCteSimpSefazDevTribSimpToJsonValue(Source.gDevTrib));
-    if Assigned(Source.gRed) then
-      Json.ObjAddProp(Result, 'gRed', Self.TCteSimpSefazRedSimpToJsonValue(Source.gRed));
-    Json.ObjAddProp(Result, 'vIBSUF', Self.DoubleToJsonValue(Source.vIBSUF));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGIBSUFSimpToJson(Source: TCteSimpSefazGIBSUFSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazGIBSUFSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGIBSUFSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSUFSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazGIBSUFSimp.Create;
-  try
-    if Json.ObjContains(Source, 'pIBSUF', JValue) then
-      Result.pIBSUF := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gDif', JValue) then
-      Result.gDif := Self.TCteSimpSefazDifSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gDevTrib', JValue) then
-      Result.gDevTrib := Self.TCteSimpSefazDevTribSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gRed', JValue) then
-      Result.gRed := Self.TCteSimpSefazRedSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vIBSUF', JValue) then
-      Result.vIBSUF := Self.DoubleFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGIBSUFSimpFromJson(Source: string): TCteSimpSefazGIBSUFSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazGIBSUFSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGIBSMunSimpToJsonValue(Source: TCteSimpSefazGIBSMunSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    Json.ObjAddProp(Result, 'pIBSMun', Self.DoubleToJsonValue(Source.pIBSMun));
-    if Assigned(Source.gDif) then
-      Json.ObjAddProp(Result, 'gDif', Self.TCteSimpSefazDifSimpToJsonValue(Source.gDif));
-    if Assigned(Source.gDevTrib) then
-      Json.ObjAddProp(Result, 'gDevTrib', Self.TCteSimpSefazDevTribSimpToJsonValue(Source.gDevTrib));
-    if Assigned(Source.gRed) then
-      Json.ObjAddProp(Result, 'gRed', Self.TCteSimpSefazRedSimpToJsonValue(Source.gRed));
-    Json.ObjAddProp(Result, 'vIBSMun', Self.DoubleToJsonValue(Source.vIBSMun));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGIBSMunSimpToJson(Source: TCteSimpSefazGIBSMunSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazGIBSMunSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGIBSMunSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSMunSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazGIBSMunSimp.Create;
-  try
-    if Json.ObjContains(Source, 'pIBSMun', JValue) then
-      Result.pIBSMun := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gDif', JValue) then
-      Result.gDif := Self.TCteSimpSefazDifSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gDevTrib', JValue) then
-      Result.gDevTrib := Self.TCteSimpSefazDevTribSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gRed', JValue) then
-      Result.gRed := Self.TCteSimpSefazRedSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vIBSMun', JValue) then
-      Result.vIBSMun := Self.DoubleFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGIBSMunSimpFromJson(Source: string): TCteSimpSefazGIBSMunSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazGIBSMunSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazALCZFMCBSSimpToJsonValue(Source: TCteSimpSefazALCZFMCBSSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    Json.ObjAddProp(Result, 'pAliqEfetRegCBS', Self.DoubleToJsonValue(Source.pAliqEfetRegCBS));
-    Json.ObjAddProp(Result, 'vTribRegCBS', Self.DoubleToJsonValue(Source.vTribRegCBS));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazALCZFMCBSSimpToJson(Source: TCteSimpSefazALCZFMCBSSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazALCZFMCBSSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazALCZFMCBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazALCZFMCBSSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazALCZFMCBSSimp.Create;
-  try
-    if Json.ObjContains(Source, 'pAliqEfetRegCBS', JValue) then
-      Result.pAliqEfetRegCBS := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vTribRegCBS', JValue) then
-      Result.vTribRegCBS := Self.DoubleFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazALCZFMCBSSimpFromJson(Source: string): TCteSimpSefazALCZFMCBSSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazALCZFMCBSSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGCBSSimpToJsonValue(Source: TCteSimpSefazGCBSSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    Json.ObjAddProp(Result, 'pCBS', Self.DoubleToJsonValue(Source.pCBS));
-    if Assigned(Source.gDif) then
-      Json.ObjAddProp(Result, 'gDif', Self.TCteSimpSefazDifSimpToJsonValue(Source.gDif));
-    if Assigned(Source.gDevTrib) then
-      Json.ObjAddProp(Result, 'gDevTrib', Self.TCteSimpSefazDevTribSimpToJsonValue(Source.gDevTrib));
-    if Assigned(Source.gRed) then
-      Json.ObjAddProp(Result, 'gRed', Self.TCteSimpSefazRedSimpToJsonValue(Source.gRed));
-    if Assigned(Source.gALCZFMCBS) then
-      Json.ObjAddProp(Result, 'gALCZFMCBS', Self.TCteSimpSefazALCZFMCBSSimpToJsonValue(Source.gALCZFMCBS));
-    Json.ObjAddProp(Result, 'vCBS', Self.DoubleToJsonValue(Source.vCBS));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGCBSSimpToJson(Source: TCteSimpSefazGCBSSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazGCBSSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGCBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGCBSSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazGCBSSimp.Create;
-  try
-    if Json.ObjContains(Source, 'pCBS', JValue) then
-      Result.pCBS := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gDif', JValue) then
-      Result.gDif := Self.TCteSimpSefazDifSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gDevTrib', JValue) then
-      Result.gDevTrib := Self.TCteSimpSefazDevTribSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gRed', JValue) then
-      Result.gRed := Self.TCteSimpSefazRedSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gALCZFMCBS', JValue) then
-      Result.gALCZFMCBS := Self.TCteSimpSefazALCZFMCBSSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vCBS', JValue) then
-      Result.vCBS := Self.DoubleFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazGCBSSimpFromJson(Source: string): TCteSimpSefazGCBSSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazGCBSSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribRegularSimpToJsonValue(Source: TCteSimpSefazTribRegularSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    Json.ObjAddProp(Result, 'CSTReg', Self.stringToJsonValue(Source.CSTReg));
-    Json.ObjAddProp(Result, 'cClassTribReg', Self.stringToJsonValue(Source.cClassTribReg));
-    Json.ObjAddProp(Result, 'pAliqEfetRegIBSUF', Self.DoubleToJsonValue(Source.pAliqEfetRegIBSUF));
-    Json.ObjAddProp(Result, 'vTribRegIBSUF', Self.DoubleToJsonValue(Source.vTribRegIBSUF));
-    Json.ObjAddProp(Result, 'pAliqEfetRegIBSMun', Self.DoubleToJsonValue(Source.pAliqEfetRegIBSMun));
-    Json.ObjAddProp(Result, 'vTribRegIBSMun', Self.DoubleToJsonValue(Source.vTribRegIBSMun));
-    Json.ObjAddProp(Result, 'pAliqEfetRegCBS', Self.DoubleToJsonValue(Source.pAliqEfetRegCBS));
-    Json.ObjAddProp(Result, 'vTribRegCBS', Self.DoubleToJsonValue(Source.vTribRegCBS));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribRegularSimpToJson(Source: TCteSimpSefazTribRegularSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazTribRegularSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribRegularSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribRegularSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazTribRegularSimp.Create;
-  try
-    if Json.ObjContains(Source, 'CSTReg', JValue) then
-      Result.CSTReg := Self.stringFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'cClassTribReg', JValue) then
-      Result.cClassTribReg := Self.stringFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'pAliqEfetRegIBSUF', JValue) then
-      Result.pAliqEfetRegIBSUF := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vTribRegIBSUF', JValue) then
-      Result.vTribRegIBSUF := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'pAliqEfetRegIBSMun', JValue) then
-      Result.pAliqEfetRegIBSMun := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vTribRegIBSMun', JValue) then
-      Result.vTribRegIBSMun := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'pAliqEfetRegCBS', JValue) then
-      Result.pAliqEfetRegCBS := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vTribRegCBS', JValue) then
-      Result.vTribRegCBS := Self.DoubleFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribRegularSimpFromJson(Source: string): TCteSimpSefazTribRegularSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazTribRegularSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribCompraGovSimpToJsonValue(Source: TCteSimpSefazTribCompraGovSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    if Source.pAliqIBSUFHasValue then
-      Json.ObjAddProp(Result, 'pAliqIBSUF', Self.DoubleToJsonValue(Source.pAliqIBSUF));
-    Json.ObjAddProp(Result, 'vTribIBSUF', Self.DoubleToJsonValue(Source.vTribIBSUF));
-    if Source.pAliqIBSMunHasValue then
-      Json.ObjAddProp(Result, 'pAliqIBSMun', Self.DoubleToJsonValue(Source.pAliqIBSMun));
-    Json.ObjAddProp(Result, 'vTribIBSMun', Self.DoubleToJsonValue(Source.vTribIBSMun));
-    if Source.pAliqCBSHasValue then
-      Json.ObjAddProp(Result, 'pAliqCBS', Self.DoubleToJsonValue(Source.pAliqCBS));
-    Json.ObjAddProp(Result, 'vTribCBS', Self.DoubleToJsonValue(Source.vTribCBS));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribCompraGovSimpToJson(Source: TCteSimpSefazTribCompraGovSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazTribCompraGovSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribCompraGovSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribCompraGovSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazTribCompraGovSimp.Create;
-  try
-    if Json.ObjContains(Source, 'pAliqIBSUF', JValue) then
-      Result.pAliqIBSUF := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vTribIBSUF', JValue) then
-      Result.vTribIBSUF := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'pAliqIBSMun', JValue) then
-      Result.pAliqIBSMun := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vTribIBSMun', JValue) then
-      Result.vTribIBSMun := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'pAliqCBS', JValue) then
-      Result.pAliqCBS := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vTribCBS', JValue) then
-      Result.vTribCBS := Self.DoubleFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribCompraGovSimpFromJson(Source: string): TCteSimpSefazTribCompraGovSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazTribCompraGovSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazCIBSSimpToJsonValue(Source: TCteSimpSefazCIBSSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    Json.ObjAddProp(Result, 'vBC', Self.DoubleToJsonValue(Source.vBC));
-    Json.ObjAddProp(Result, 'gIBSUF', Self.TCteSimpSefazGIBSUFSimpToJsonValue(Source.gIBSUF));
-    Json.ObjAddProp(Result, 'gIBSMun', Self.TCteSimpSefazGIBSMunSimpToJsonValue(Source.gIBSMun));
-    Json.ObjAddProp(Result, 'vIBS', Self.DoubleToJsonValue(Source.vIBS));
-    Json.ObjAddProp(Result, 'gCBS', Self.TCteSimpSefazGCBSSimpToJsonValue(Source.gCBS));
-    if Assigned(Source.gTribRegular) then
-      Json.ObjAddProp(Result, 'gTribRegular', Self.TCteSimpSefazTribRegularSimpToJsonValue(Source.gTribRegular));
-    if Assigned(Source.gTribCompraGov) then
-      Json.ObjAddProp(Result, 'gTribCompraGov', Self.TCteSimpSefazTribCompraGovSimpToJsonValue(Source.gTribCompraGov));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazCIBSSimpToJson(Source: TCteSimpSefazCIBSSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazCIBSSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazCIBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazCIBSSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazCIBSSimp.Create;
-  try
-    if Json.ObjContains(Source, 'vBC', JValue) then
-      Result.vBC := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gIBSUF', JValue) then
-      Result.gIBSUF := Self.TCteSimpSefazGIBSUFSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gIBSMun', JValue) then
-      Result.gIBSMun := Self.TCteSimpSefazGIBSMunSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vIBS', JValue) then
-      Result.vIBS := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gCBS', JValue) then
-      Result.gCBS := Self.TCteSimpSefazGCBSSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gTribRegular', JValue) then
-      Result.gTribRegular := Self.TCteSimpSefazTribRegularSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gTribCompraGov', JValue) then
-      Result.gTribCompraGov := Self.TCteSimpSefazTribCompraGovSimpFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazCIBSSimpFromJson(Source: string): TCteSimpSefazCIBSSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazCIBSSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazEstornoCredSimpToJsonValue(Source: TCteSimpSefazEstornoCredSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    Json.ObjAddProp(Result, 'vIBSEstCred', Self.DoubleToJsonValue(Source.vIBSEstCred));
-    Json.ObjAddProp(Result, 'vCBSEstCred', Self.DoubleToJsonValue(Source.vCBSEstCred));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazEstornoCredSimpToJson(Source: TCteSimpSefazEstornoCredSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazEstornoCredSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazEstornoCredSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazEstornoCredSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazEstornoCredSimp.Create;
-  try
-    if Json.ObjContains(Source, 'vIBSEstCred', JValue) then
-      Result.vIBSEstCred := Self.DoubleFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'vCBSEstCred', JValue) then
-      Result.vCBSEstCred := Self.DoubleFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazEstornoCredSimpFromJson(Source: string): TCteSimpSefazEstornoCredSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazEstornoCredSimpFromJsonValue(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribCTeSimpToJsonValue(Source: TCteSimpSefazTribCTeSimp): TJSONValue;
-begin
-  if not Assigned(Source) then
-  begin
-    Result := Json.CreateNull;
-    Exit;
-  end;
-  Result := Json.CreateObject;
-  try
-    Json.ObjAddProp(Result, 'CST', Self.stringToJsonValue(Source.CST));
-    if Source.cClassTribHasValue then
-      Json.ObjAddProp(Result, 'cClassTrib', Self.stringToJsonValue(Source.cClassTrib));
-    if Source.indDoacaoHasValue then
-      Json.ObjAddProp(Result, 'indDoacao', Self.IntegerToJsonValue(Source.indDoacao));
-    if Assigned(Source.gIBSCBS) then
-      Json.ObjAddProp(Result, 'gIBSCBS', Self.TCteSimpSefazCIBSSimpToJsonValue(Source.gIBSCBS));
-    if Assigned(Source.gEstornoCred) then
-      Json.ObjAddProp(Result, 'gEstornoCred', Self.TCteSimpSefazEstornoCredSimpToJsonValue(Source.gEstornoCred));
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribCTeSimpToJson(Source: TCteSimpSefazTribCTeSimp): string;
-var
-  JValue: TJSONValue;
-begin
-  JValue := TCteSimpSefazTribCTeSimpToJsonValue(Source);
-  try
-    Result := JsonValueToJson(JValue);
-  finally
-    JValue.Free;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribCTeSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazTribCTeSimp;
-var
-  JValue: TJSONValue;
-begin
-  if not Json.IsObject(Source) then
-  begin
-    Result := nil;
-    Exit;
-  end;
-  Result := TCteSimpSefazTribCTeSimp.Create;
-  try
-    if Json.ObjContains(Source, 'CST', JValue) then
-      Result.CST := Self.stringFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'cClassTrib', JValue) then
-      Result.cClassTrib := Self.stringFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'indDoacao', JValue) then
-      Result.indDoacao := Self.IntegerFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gIBSCBS', JValue) then
-      Result.gIBSCBS := Self.TCteSimpSefazCIBSSimpFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'gEstornoCred', JValue) then
-      Result.gEstornoCred := Self.TCteSimpSefazEstornoCredSimpFromJsonValue(JValue);
-  except
-    Result.Free;
-    raise;
-  end;
-end;
-
-function TJsonConverter.TCteSimpSefazTribCTeSimpFromJson(Source: string): TCteSimpSefazTribCTeSimp;
-var
-  JValue: TJSONValue;
-begin
-  JValue := JsonToJsonValue(Source);
-  try
-    Result := TCteSimpSefazTribCTeSimpFromJsonValue(JValue);
   finally
     JValue.Free;
   end;
@@ -45103,6 +48621,463 @@ begin
   end;
 end;
 
+function TJsonConverter.TCteSimpSefazGIBSGIBSUFSimpToJsonValue(Source: TCteSimpSefazGIBSGIBSUFSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vDif', Self.DoubleToJsonValue(Source.vDif));
+    Json.ObjAddProp(Result, 'vDevTrib', Self.DoubleToJsonValue(Source.vDevTrib));
+    Json.ObjAddProp(Result, 'vIBSUF', Self.DoubleToJsonValue(Source.vIBSUF));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSGIBSUFSimpToJson(Source: TCteSimpSefazGIBSGIBSUFSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGIBSGIBSUFSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSGIBSUFSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSGIBSUFSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGIBSGIBSUFSimp.Create;
+  try
+    if Json.ObjContains(Source, 'vDif', JValue) then
+      Result.vDif := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vDevTrib', JValue) then
+      Result.vDevTrib := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBSUF', JValue) then
+      Result.vIBSUF := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSGIBSUFSimpFromJson(Source: string): TCteSimpSefazGIBSGIBSUFSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGIBSGIBSUFSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSGIBSMunSimpToJsonValue(Source: TCteSimpSefazGIBSGIBSMunSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vDif', Self.DoubleToJsonValue(Source.vDif));
+    Json.ObjAddProp(Result, 'vDevTrib', Self.DoubleToJsonValue(Source.vDevTrib));
+    Json.ObjAddProp(Result, 'vIBSMun', Self.DoubleToJsonValue(Source.vIBSMun));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSGIBSMunSimpToJson(Source: TCteSimpSefazGIBSGIBSMunSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGIBSGIBSMunSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSGIBSMunSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSGIBSMunSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGIBSGIBSMunSimp.Create;
+  try
+    if Json.ObjContains(Source, 'vDif', JValue) then
+      Result.vDif := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vDevTrib', JValue) then
+      Result.vDevTrib := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBSMun', JValue) then
+      Result.vIBSMun := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSGIBSMunSimpFromJson(Source: string): TCteSimpSefazGIBSGIBSMunSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGIBSGIBSMunSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSSimpToJsonValue(Source: TCteSimpSefazGIBSSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'gIBSUF', Self.TCteSimpSefazGIBSGIBSUFSimpToJsonValue(Source.gIBSUF));
+    Json.ObjAddProp(Result, 'gIBSMun', Self.TCteSimpSefazGIBSGIBSMunSimpToJsonValue(Source.gIBSMun));
+    Json.ObjAddProp(Result, 'vIBS', Self.DoubleToJsonValue(Source.vIBS));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSSimpToJson(Source: TCteSimpSefazGIBSSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGIBSSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGIBSSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGIBSSimp.Create;
+  try
+    if Json.ObjContains(Source, 'gIBSUF', JValue) then
+      Result.gIBSUF := Self.TCteSimpSefazGIBSGIBSUFSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gIBSMun', JValue) then
+      Result.gIBSMun := Self.TCteSimpSefazGIBSGIBSMunSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBS', JValue) then
+      Result.vIBS := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGIBSSimpFromJson(Source: string): TCteSimpSefazGIBSSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGIBSSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazIBSCBSTotGCBSSimpToJsonValue(Source: TCteSimpSefazIBSCBSTotGCBSSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vDif', Self.DoubleToJsonValue(Source.vDif));
+    Json.ObjAddProp(Result, 'vDevTrib', Self.DoubleToJsonValue(Source.vDevTrib));
+    Json.ObjAddProp(Result, 'vCBS', Self.DoubleToJsonValue(Source.vCBS));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazIBSCBSTotGCBSSimpToJson(Source: TCteSimpSefazIBSCBSTotGCBSSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazIBSCBSTotGCBSSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazIBSCBSTotGCBSSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazIBSCBSTotGCBSSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazIBSCBSTotGCBSSimp.Create;
+  try
+    if Json.ObjContains(Source, 'vDif', JValue) then
+      Result.vDif := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vDevTrib', JValue) then
+      Result.vDevTrib := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBS', JValue) then
+      Result.vCBS := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazIBSCBSTotGCBSSimpFromJson(Source: string): TCteSimpSefazIBSCBSTotGCBSSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazIBSCBSTotGCBSSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGTribSNSimpToJsonValue(Source: TCteSimpSefazGTribSNSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vIBSSN', Self.DoubleToJsonValue(Source.vIBSSN));
+    Json.ObjAddProp(Result, 'vCBSSN', Self.DoubleToJsonValue(Source.vCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGTribSNSimpToJson(Source: TCteSimpSefazGTribSNSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGTribSNSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGTribSNSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGTribSNSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGTribSNSimp.Create;
+  try
+    if Json.ObjContains(Source, 'vIBSSN', JValue) then
+      Result.vIBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBSSN', JValue) then
+      Result.vCBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGTribSNSimpFromJson(Source: string): TCteSimpSefazGTribSNSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGTribSNSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGEstornoCredSimpToJsonValue(Source: TCteSimpSefazGEstornoCredSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vIBSEstCred', Self.DoubleToJsonValue(Source.vIBSEstCred));
+    Json.ObjAddProp(Result, 'vCBSEstCred', Self.DoubleToJsonValue(Source.vCBSEstCred));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGEstornoCredSimpToJson(Source: TCteSimpSefazGEstornoCredSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazGEstornoCredSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGEstornoCredSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazGEstornoCredSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazGEstornoCredSimp.Create;
+  try
+    if Json.ObjContains(Source, 'vIBSEstCred', JValue) then
+      Result.vIBSEstCred := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBSEstCred', JValue) then
+      Result.vCBSEstCred := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazGEstornoCredSimpFromJson(Source: string): TCteSimpSefazGEstornoCredSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazGEstornoCredSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazIBSCBSTotSimpToJsonValue(Source: TCteSimpSefazIBSCBSTotSimp): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vBCIBSCBS', Self.DoubleToJsonValue(Source.vBCIBSCBS));
+    Json.ObjAddProp(Result, 'gIBS', Self.TCteSimpSefazGIBSSimpToJsonValue(Source.gIBS));
+    Json.ObjAddProp(Result, 'gCBS', Self.TCteSimpSefazIBSCBSTotGCBSSimpToJsonValue(Source.gCBS));
+    if Assigned(Source.gTribSN) then
+      Json.ObjAddProp(Result, 'gTribSN', Self.TCteSimpSefazGTribSNSimpToJsonValue(Source.gTribSN));
+    if Assigned(Source.gEstornoCred) then
+      Json.ObjAddProp(Result, 'gEstornoCred', Self.TCteSimpSefazGEstornoCredSimpToJsonValue(Source.gEstornoCred));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazIBSCBSTotSimpToJson(Source: TCteSimpSefazIBSCBSTotSimp): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteSimpSefazIBSCBSTotSimpToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazIBSCBSTotSimpFromJsonValue(Source: TJSONValue): TCteSimpSefazIBSCBSTotSimp;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteSimpSefazIBSCBSTotSimp.Create;
+  try
+    if Json.ObjContains(Source, 'vBCIBSCBS', JValue) then
+      Result.vBCIBSCBS := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gIBS', JValue) then
+      Result.gIBS := Self.TCteSimpSefazGIBSSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gCBS', JValue) then
+      Result.gCBS := Self.TCteSimpSefazIBSCBSTotGCBSSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gTribSN', JValue) then
+      Result.gTribSN := Self.TCteSimpSefazGTribSNSimpFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gEstornoCred', JValue) then
+      Result.gEstornoCred := Self.TCteSimpSefazGEstornoCredSimpFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteSimpSefazIBSCBSTotSimpFromJson(Source: string): TCteSimpSefazIBSCBSTotSimp;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteSimpSefazIBSCBSTotSimpFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TCteSimpSefazTotalSimpToJsonValue(Source: TCteSimpSefazTotalSimp): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -45113,7 +49088,11 @@ begin
   Result := Json.CreateObject;
   try
     Json.ObjAddProp(Result, 'vTPrest', Self.DoubleToJsonValue(Source.vTPrest));
+    if Source.vTPrestLiqHasValue then
+      Json.ObjAddProp(Result, 'vTPrestLiq', Self.DoubleToJsonValue(Source.vTPrestLiq));
     Json.ObjAddProp(Result, 'vTRec', Self.DoubleToJsonValue(Source.vTRec));
+    if Assigned(Source.IBSCBSTot) then
+      Json.ObjAddProp(Result, 'IBSCBSTot', Self.TCteSimpSefazIBSCBSTotSimpToJsonValue(Source.IBSCBSTot));
     if Source.vTotDFeHasValue then
       Json.ObjAddProp(Result, 'vTotDFe', Self.DoubleToJsonValue(Source.vTotDFe));
   except
@@ -45147,8 +49126,12 @@ begin
   try
     if Json.ObjContains(Source, 'vTPrest', JValue) then
       Result.vTPrest := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vTPrestLiq', JValue) then
+      Result.vTPrestLiq := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'vTRec', JValue) then
       Result.vTRec := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'IBSCBSTot', JValue) then
+      Result.IBSCBSTot := Self.TCteSimpSefazIBSCBSTotSimpFromJsonValue(JValue);
     if Json.ObjContains(Source, 'vTotDFe', JValue) then
       Result.vTotDFe := Self.DoubleFromJsonValue(JValue);
   except
@@ -46039,6 +50022,386 @@ begin
   JValue := JsonToJsonValue(Source);
   try
     Result := TCteCartaCorrecaoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteEventoCancelamentoToJsonValue(Source: TCteEventoCancelamento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'evento_id', Self.stringToJsonValue(Source.evento_id));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteEventoCancelamentoToJson(Source: TCteEventoCancelamento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteEventoCancelamentoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteEventoCancelamentoFromJsonValue(Source: TJSONValue): TCteEventoCancelamento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteEventoCancelamento.Create;
+  try
+    if Json.ObjContains(Source, 'evento_id', JValue) then
+      Result.evento_id := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteEventoCancelamentoFromJson(Source: string): TCteEventoCancelamento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteEventoCancelamentoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteEventoInsucessoEntregaToJsonValue(Source: TCteEventoInsucessoEntrega): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'data_tentativa', Self.TDateTimeToJsonValue(Source.data_tentativa));
+    if Source.numero_tentativaHasValue then
+      Json.ObjAddProp(Result, 'numero_tentativa', Self.IntegerToJsonValue(Source.numero_tentativa));
+    Json.ObjAddProp(Result, 'motivo', Self.IntegerToJsonValue(Source.motivo));
+    if Source.justificativaHasValue then
+      Json.ObjAddProp(Result, 'justificativa', Self.stringToJsonValue(Source.justificativa));
+    if Source.latitudeHasValue then
+      Json.ObjAddProp(Result, 'latitude', Self.DoubleToJsonValue(Source.latitude));
+    if Source.longitudeHasValue then
+      Json.ObjAddProp(Result, 'longitude', Self.DoubleToJsonValue(Source.longitude));
+    if Source.imagemHasValue then
+      Json.ObjAddProp(Result, 'imagem', Self.stringToJsonValue(Source.imagem));
+    if Source.hashHasValue then
+      Json.ObjAddProp(Result, 'hash', Self.stringToJsonValue(Source.hash));
+    if Source.data_hashHasValue then
+      Json.ObjAddProp(Result, 'data_hash', Self.TDateTimeToJsonValue(Source.data_hash));
+    if Assigned(Source.chaves_nfe) then
+      Json.ObjAddProp(Result, 'chaves_nfe', Self.stringListToJsonValue(Source.chaves_nfe));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteEventoInsucessoEntregaToJson(Source: TCteEventoInsucessoEntrega): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteEventoInsucessoEntregaToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteEventoInsucessoEntregaFromJsonValue(Source: TJSONValue): TCteEventoInsucessoEntrega;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteEventoInsucessoEntrega.Create;
+  try
+    if Json.ObjContains(Source, 'data_tentativa', JValue) then
+      Result.data_tentativa := Self.TDateTimeFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'numero_tentativa', JValue) then
+      Result.numero_tentativa := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'motivo', JValue) then
+      Result.motivo := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'justificativa', JValue) then
+      Result.justificativa := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'latitude', JValue) then
+      Result.latitude := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'longitude', JValue) then
+      Result.longitude := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'imagem', JValue) then
+      Result.imagem := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'hash', JValue) then
+      Result.hash := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'data_hash', JValue) then
+      Result.data_hash := Self.TDateTimeFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'chaves_nfe', JValue) then
+      Result.chaves_nfe := Self.stringListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteEventoInsucessoEntregaFromJson(Source: string): TCteEventoInsucessoEntrega;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteEventoInsucessoEntregaFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteEventoComprovanteEntregaToJsonValue(Source: TCteEventoComprovanteEntrega): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'data_entrega', Self.TDateTimeToJsonValue(Source.data_entrega));
+    Json.ObjAddProp(Result, 'documento_recebedor', Self.stringToJsonValue(Source.documento_recebedor));
+    Json.ObjAddProp(Result, 'nome_recebedor', Self.stringToJsonValue(Source.nome_recebedor));
+    if Source.latitudeHasValue then
+      Json.ObjAddProp(Result, 'latitude', Self.DoubleToJsonValue(Source.latitude));
+    if Source.longitudeHasValue then
+      Json.ObjAddProp(Result, 'longitude', Self.DoubleToJsonValue(Source.longitude));
+    if Source.imagemHasValue then
+      Json.ObjAddProp(Result, 'imagem', Self.stringToJsonValue(Source.imagem));
+    if Source.hashHasValue then
+      Json.ObjAddProp(Result, 'hash', Self.stringToJsonValue(Source.hash));
+    if Source.data_hashHasValue then
+      Json.ObjAddProp(Result, 'data_hash', Self.TDateTimeToJsonValue(Source.data_hash));
+    if Assigned(Source.chaves_nfe) then
+      Json.ObjAddProp(Result, 'chaves_nfe', Self.stringListToJsonValue(Source.chaves_nfe));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteEventoComprovanteEntregaToJson(Source: TCteEventoComprovanteEntrega): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteEventoComprovanteEntregaToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteEventoComprovanteEntregaFromJsonValue(Source: TJSONValue): TCteEventoComprovanteEntrega;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteEventoComprovanteEntrega.Create;
+  try
+    if Json.ObjContains(Source, 'data_entrega', JValue) then
+      Result.data_entrega := Self.TDateTimeFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'documento_recebedor', JValue) then
+      Result.documento_recebedor := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'nome_recebedor', JValue) then
+      Result.nome_recebedor := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'latitude', JValue) then
+      Result.latitude := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'longitude', JValue) then
+      Result.longitude := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'imagem', JValue) then
+      Result.imagem := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'hash', JValue) then
+      Result.hash := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'data_hash', JValue) then
+      Result.data_hash := Self.TDateTimeFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'chaves_nfe', JValue) then
+      Result.chaves_nfe := Self.stringListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteEventoComprovanteEntregaFromJson(Source: string): TCteEventoComprovanteEntrega;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteEventoComprovanteEntregaFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteEventoRegistroMultimodalToJsonValue(Source: TCteEventoRegistroMultimodal): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'registro', Self.stringToJsonValue(Source.registro));
+    if Source.numero_documentoHasValue then
+      Json.ObjAddProp(Result, 'numero_documento', Self.stringToJsonValue(Source.numero_documento));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteEventoRegistroMultimodalToJson(Source: TCteEventoRegistroMultimodal): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCteEventoRegistroMultimodalToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCteEventoRegistroMultimodalFromJsonValue(Source: TJSONValue): TCteEventoRegistroMultimodal;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCteEventoRegistroMultimodal.Create;
+  try
+    if Json.ObjContains(Source, 'registro', JValue) then
+      Result.registro := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'numero_documento', JValue) then
+      Result.numero_documento := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCteEventoRegistroMultimodalFromJson(Source: string): TCteEventoRegistroMultimodal;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCteEventoRegistroMultimodalFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCtePedidoEventoToJsonValue(Source: TCtePedidoEvento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'tipo_evento', Self.stringToJsonValue(Source.tipo_evento));
+    if Assigned(Source.cancelamento_evento) then
+      Json.ObjAddProp(Result, 'cancelamento_evento', Self.TCteEventoCancelamentoToJsonValue(Source.cancelamento_evento));
+    if Assigned(Source.insucesso_entrega) then
+      Json.ObjAddProp(Result, 'insucesso_entrega', Self.TCteEventoInsucessoEntregaToJsonValue(Source.insucesso_entrega));
+    if Assigned(Source.comprovante_entrega) then
+      Json.ObjAddProp(Result, 'comprovante_entrega', Self.TCteEventoComprovanteEntregaToJsonValue(Source.comprovante_entrega));
+    if Assigned(Source.registro_multimodal) then
+      Json.ObjAddProp(Result, 'registro_multimodal', Self.TCteEventoRegistroMultimodalToJsonValue(Source.registro_multimodal));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCtePedidoEventoToJson(Source: TCtePedidoEvento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TCtePedidoEventoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TCtePedidoEventoFromJsonValue(Source: TJSONValue): TCtePedidoEvento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TCtePedidoEvento.Create;
+  try
+    if Json.ObjContains(Source, 'tipo_evento', JValue) then
+      Result.tipo_evento := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cancelamento_evento', JValue) then
+      Result.cancelamento_evento := Self.TCteEventoCancelamentoFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'insucesso_entrega', JValue) then
+      Result.insucesso_entrega := Self.TCteEventoInsucessoEntregaFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'comprovante_entrega', JValue) then
+      Result.comprovante_entrega := Self.TCteEventoComprovanteEntregaFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'registro_multimodal', JValue) then
+      Result.registro_multimodal := Self.TCteEventoRegistroMultimodalFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TCtePedidoEventoFromJson(Source: string): TCtePedidoEvento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TCtePedidoEventoFromJsonValue(JValue);
   finally
     JValue.Free;
   end;
@@ -53986,6 +58349,197 @@ begin
   end;
 end;
 
+function TJsonConverter.TMdfeEventoPagamentoOperacaoToJsonValue(Source: TMdfeEventoPagamentoOperacao): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'qtd_viagens', Self.IntegerToJsonValue(Source.qtd_viagens));
+    Json.ObjAddProp(Result, 'nro_viagem', Self.IntegerToJsonValue(Source.nro_viagem));
+    Json.ObjAddProp(Result, 'pagamentos', Self.TMdfeSefazInfPagListToJsonValue(Source.pagamentos));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TMdfeEventoPagamentoOperacaoToJson(Source: TMdfeEventoPagamentoOperacao): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TMdfeEventoPagamentoOperacaoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TMdfeEventoPagamentoOperacaoFromJsonValue(Source: TJSONValue): TMdfeEventoPagamentoOperacao;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TMdfeEventoPagamentoOperacao.Create;
+  try
+    if Json.ObjContains(Source, 'qtd_viagens', JValue) then
+      Result.qtd_viagens := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'nro_viagem', JValue) then
+      Result.nro_viagem := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'pagamentos', JValue) then
+      Result.pagamentos := Self.TMdfeSefazInfPagListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TMdfeEventoPagamentoOperacaoFromJson(Source: string): TMdfeEventoPagamentoOperacao;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TMdfeEventoPagamentoOperacaoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TMdfeEventoAlteracaoPagamentoToJsonValue(Source: TMdfeEventoAlteracaoPagamento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pagamentos', Self.TMdfeSefazInfPagListToJsonValue(Source.pagamentos));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TMdfeEventoAlteracaoPagamentoToJson(Source: TMdfeEventoAlteracaoPagamento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TMdfeEventoAlteracaoPagamentoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TMdfeEventoAlteracaoPagamentoFromJsonValue(Source: TJSONValue): TMdfeEventoAlteracaoPagamento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TMdfeEventoAlteracaoPagamento.Create;
+  try
+    if Json.ObjContains(Source, 'pagamentos', JValue) then
+      Result.pagamentos := Self.TMdfeSefazInfPagListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TMdfeEventoAlteracaoPagamentoFromJson(Source: string): TMdfeEventoAlteracaoPagamento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TMdfeEventoAlteracaoPagamentoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TMdfePedidoEventoToJsonValue(Source: TMdfePedidoEvento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'tipo_evento', Self.stringToJsonValue(Source.tipo_evento));
+    if Assigned(Source.pagamento_operacao) then
+      Json.ObjAddProp(Result, 'pagamento_operacao', Self.TMdfeEventoPagamentoOperacaoToJsonValue(Source.pagamento_operacao));
+    if Assigned(Source.alteracao_pagamento) then
+      Json.ObjAddProp(Result, 'alteracao_pagamento', Self.TMdfeEventoAlteracaoPagamentoToJsonValue(Source.alteracao_pagamento));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TMdfePedidoEventoToJson(Source: TMdfePedidoEvento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TMdfePedidoEventoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TMdfePedidoEventoFromJsonValue(Source: TJSONValue): TMdfePedidoEvento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TMdfePedidoEvento.Create;
+  try
+    if Json.ObjContains(Source, 'tipo_evento', JValue) then
+      Result.tipo_evento := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'pagamento_operacao', JValue) then
+      Result.pagamento_operacao := Self.TMdfeEventoPagamentoOperacaoFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'alteracao_pagamento', JValue) then
+      Result.alteracao_pagamento := Self.TMdfeEventoAlteracaoPagamentoFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TMdfePedidoEventoFromJson(Source: string): TMdfePedidoEvento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TMdfePedidoEventoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TDfeContribuinteEnderecoToJsonValue(Source: TDfeContribuinteEndereco): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -55132,6 +59686,8 @@ begin
       Json.ObjAddProp(Result, 'CNAE', Self.stringToJsonValue(Source.CNAE));
     if Source.CRTHasValue then
       Json.ObjAddProp(Result, 'CRT', Self.IntegerToJsonValue(Source.CRT));
+    if Source.tpRegimeIBSCBSHasValue then
+      Json.ObjAddProp(Result, 'tpRegimeIBSCBS', Self.IntegerToJsonValue(Source.tpRegimeIBSCBS));
     if Source.ISUFEmitHasValue then
       Json.ObjAddProp(Result, 'ISUFEmit', Self.stringToJsonValue(Source.ISUFEmit));
   except
@@ -55183,6 +59739,8 @@ begin
       Result.CNAE := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'CRT', JValue) then
       Result.CRT := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'tpRegimeIBSCBS', JValue) then
+      Result.tpRegimeIBSCBS := Self.IntegerFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ISUFEmit', JValue) then
       Result.ISUFEmit := Self.stringFromJsonValue(JValue);
   except
@@ -57331,6 +61889,10 @@ begin
     Json.ObjAddProp(Result, 'qCom', Self.DoubleToJsonValue(Source.qCom));
     Json.ObjAddProp(Result, 'vUnCom', Self.DoubleToJsonValue(Source.vUnCom));
     Json.ObjAddProp(Result, 'vProd', Self.DoubleToJsonValue(Source.vProd));
+    if Source.vUnComLiqHasValue then
+      Json.ObjAddProp(Result, 'vUnComLiq', Self.DoubleToJsonValue(Source.vUnComLiq));
+    if Source.vProdLiqHasValue then
+      Json.ObjAddProp(Result, 'vProdLiq', Self.DoubleToJsonValue(Source.vProdLiq));
     Json.ObjAddProp(Result, 'cEANTrib', Self.stringToJsonValue(Source.cEANTrib));
     if Source.cBarraTribHasValue then
       Json.ObjAddProp(Result, 'cBarraTrib', Self.stringToJsonValue(Source.cBarraTrib));
@@ -57348,6 +61910,8 @@ begin
     Json.ObjAddProp(Result, 'indTot', Self.IntegerToJsonValue(Source.indTot));
     if Source.indBemMovelUsadoHasValue then
       Json.ObjAddProp(Result, 'indBemMovelUsado', Self.IntegerToJsonValue(Source.indBemMovelUsado));
+    if Source.cAtivSNHasValue then
+      Json.ObjAddProp(Result, 'cAtivSN', Self.stringToJsonValue(Source.cAtivSN));
     if Assigned(Source.DI) then
       Json.ObjAddProp(Result, 'DI', Self.TNfeSefazDIListToJsonValue(Source.DI));
     if Assigned(Source.detExport) then
@@ -57439,6 +62003,10 @@ begin
       Result.vUnCom := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'vProd', JValue) then
       Result.vProd := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vUnComLiq', JValue) then
+      Result.vUnComLiq := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vProdLiq', JValue) then
+      Result.vProdLiq := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'cEANTrib', JValue) then
       Result.cEANTrib := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'cBarraTrib', JValue) then
@@ -57461,6 +62029,8 @@ begin
       Result.indTot := Self.IntegerFromJsonValue(JValue);
     if Json.ObjContains(Source, 'indBemMovelUsado', JValue) then
       Result.indBemMovelUsado := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cAtivSN', JValue) then
+      Result.cAtivSN := Self.stringFromJsonValue(JValue);
     if Json.ObjContains(Source, 'DI', JValue) then
       Result.DI := Self.TNfeSefazDIListFromJsonValue(JValue);
     if Json.ObjContains(Source, 'detExport', JValue) then
@@ -59663,6 +64233,65 @@ begin
   end;
 end;
 
+function TJsonConverter.TNfeSefazICMSPrevistoPagtoAntecipToJsonValue(Source: TNfeSefazICMSPrevistoPagtoAntecip): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vICMSPrevisto', Self.DoubleToJsonValue(Source.vICMSPrevisto));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazICMSPrevistoPagtoAntecipToJson(Source: TNfeSefazICMSPrevistoPagtoAntecip): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeSefazICMSPrevistoPagtoAntecipToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazICMSPrevistoPagtoAntecipFromJsonValue(Source: TJSONValue): TNfeSefazICMSPrevistoPagtoAntecip;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeSefazICMSPrevistoPagtoAntecip.Create;
+  try
+    if Json.ObjContains(Source, 'vICMSPrevisto', JValue) then
+      Result.vICMSPrevisto := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazICMSPrevistoPagtoAntecipFromJson(Source: string): TNfeSefazICMSPrevistoPagtoAntecip;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeSefazICMSPrevistoPagtoAntecipFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TNfeSefazICMSToJsonValue(Source: TNfeSefazICMS): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -59714,6 +64343,8 @@ begin
       Json.ObjAddProp(Result, 'ICMSSN500', Self.TNfeSefazICMSSN500ToJsonValue(Source.ICMSSN500));
     if Assigned(Source.ICMSSN900) then
       Json.ObjAddProp(Result, 'ICMSSN900', Self.TNfeSefazICMSSN900ToJsonValue(Source.ICMSSN900));
+    if Assigned(Source.ICMSPrevistoPagtoAntecip) then
+      Json.ObjAddProp(Result, 'ICMSPrevistoPagtoAntecip', Self.TNfeSefazICMSPrevistoPagtoAntecipToJsonValue(Source.ICMSPrevistoPagtoAntecip));
   except
     Result.Free;
     raise;
@@ -59785,6 +64416,8 @@ begin
       Result.ICMSSN500 := Self.TNfeSefazICMSSN500FromJsonValue(JValue);
     if Json.ObjContains(Source, 'ICMSSN900', JValue) then
       Result.ICMSSN900 := Self.TNfeSefazICMSSN900FromJsonValue(JValue);
+    if Json.ObjContains(Source, 'ICMSPrevistoPagtoAntecip', JValue) then
+      Result.ICMSPrevistoPagtoAntecip := Self.TNfeSefazICMSPrevistoPagtoAntecipFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -63449,6 +68082,193 @@ begin
   end;
 end;
 
+function TJsonConverter.TNfeSefazGIBSSNToJsonValue(Source: TNfeSefazGIBSSN): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pIBSSN', Self.DoubleToJsonValue(Source.pIBSSN));
+    Json.ObjAddProp(Result, 'vIBSSN', Self.DoubleToJsonValue(Source.vIBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGIBSSNToJson(Source: TNfeSefazGIBSSN): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeSefazGIBSSNToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGIBSSNFromJsonValue(Source: TJSONValue): TNfeSefazGIBSSN;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeSefazGIBSSN.Create;
+  try
+    if Json.ObjContains(Source, 'pIBSSN', JValue) then
+      Result.pIBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vIBSSN', JValue) then
+      Result.vIBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGIBSSNFromJson(Source: string): TNfeSefazGIBSSN;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeSefazGIBSSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGCBSSNToJsonValue(Source: TNfeSefazGCBSSN): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pCBSSN', Self.DoubleToJsonValue(Source.pCBSSN));
+    Json.ObjAddProp(Result, 'vCBSSN', Self.DoubleToJsonValue(Source.vCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGCBSSNToJson(Source: TNfeSefazGCBSSN): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeSefazGCBSSNToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGCBSSNFromJsonValue(Source: TJSONValue): TNfeSefazGCBSSN;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeSefazGCBSSN.Create;
+  try
+    if Json.ObjContains(Source, 'pCBSSN', JValue) then
+      Result.pCBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBSSN', JValue) then
+      Result.vCBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGCBSSNFromJson(Source: string): TNfeSefazGCBSSN;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeSefazGCBSSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazTribSNToJsonValue(Source: TNfeSefazTribSN): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Assigned(Source.gIBSSN) then
+      Json.ObjAddProp(Result, 'gIBSSN', Self.TNfeSefazGIBSSNToJsonValue(Source.gIBSSN));
+    Json.ObjAddProp(Result, 'gCBSSN', Self.TNfeSefazGCBSSNToJsonValue(Source.gCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazTribSNToJson(Source: TNfeSefazTribSN): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeSefazTribSNToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazTribSNFromJsonValue(Source: TJSONValue): TNfeSefazTribSN;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeSefazTribSN.Create;
+  try
+    if Json.ObjContains(Source, 'gIBSSN', JValue) then
+      Result.gIBSSN := Self.TNfeSefazGIBSSNFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gCBSSN', JValue) then
+      Result.gCBSSN := Self.TNfeSefazGCBSSNFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazTribSNFromJson(Source: string): TNfeSefazTribSN;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeSefazTribSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TNfeSefazEstornoCredToJsonValue(Source: TNfeSefazEstornoCred): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -63735,6 +68555,8 @@ begin
       Json.ObjAddProp(Result, 'gTransfCred', Self.TNfeSefazTransfCredToJsonValue(Source.gTransfCred));
     if Assigned(Source.gAjusteCompet) then
       Json.ObjAddProp(Result, 'gAjusteCompet', Self.TNfeSefazAjusteCompetToJsonValue(Source.gAjusteCompet));
+    if Assigned(Source.gTribSN) then
+      Json.ObjAddProp(Result, 'gTribSN', Self.TNfeSefazTribSNToJsonValue(Source.gTribSN));
     if Assigned(Source.gEstornoCred) then
       Json.ObjAddProp(Result, 'gEstornoCred', Self.TNfeSefazEstornoCredToJsonValue(Source.gEstornoCred));
     if Assigned(Source.gCredPresOper) then
@@ -63784,6 +68606,8 @@ begin
       Result.gTransfCred := Self.TNfeSefazTransfCredFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gAjusteCompet', JValue) then
       Result.gAjusteCompet := Self.TNfeSefazAjusteCompetFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gTribSN', JValue) then
+      Result.gTribSN := Self.TNfeSefazTribSNFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gEstornoCred', JValue) then
       Result.gEstornoCred := Self.TNfeSefazEstornoCredFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gCredPresOper', JValue) then
@@ -65242,6 +70066,68 @@ begin
   end;
 end;
 
+function TJsonConverter.TNfeSefazGTribSNToJsonValue(Source: TNfeSefazGTribSN): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'vIBSSN', Self.DoubleToJsonValue(Source.vIBSSN));
+    Json.ObjAddProp(Result, 'vCBSSN', Self.DoubleToJsonValue(Source.vCBSSN));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGTribSNToJson(Source: TNfeSefazGTribSN): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeSefazGTribSNToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGTribSNFromJsonValue(Source: TJSONValue): TNfeSefazGTribSN;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeSefazGTribSN.Create;
+  try
+    if Json.ObjContains(Source, 'vIBSSN', JValue) then
+      Result.vIBSSN := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vCBSSN', JValue) then
+      Result.vCBSSN := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGTribSNFromJson(Source: string): TNfeSefazGTribSN;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeSefazGTribSNFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
 function TJsonConverter.TNfeSefazIBSCBSMonoTotToJsonValue(Source: TNfeSefazIBSCBSMonoTot): TJSONValue;
 begin
   if not Assigned(Source) then
@@ -65260,6 +70146,8 @@ begin
       Json.ObjAddProp(Result, 'gMono', Self.TNfeSefazGMonoToJsonValue(Source.gMono));
     if Assigned(Source.gEstornoCred) then
       Json.ObjAddProp(Result, 'gEstornoCred', Self.TNfeSefazGEstornoCredToJsonValue(Source.gEstornoCred));
+    if Assigned(Source.gTribSN) then
+      Json.ObjAddProp(Result, 'gTribSN', Self.TNfeSefazGTribSNToJsonValue(Source.gTribSN));
   except
     Result.Free;
     raise;
@@ -65299,6 +70187,8 @@ begin
       Result.gMono := Self.TNfeSefazGMonoFromJsonValue(JValue);
     if Json.ObjContains(Source, 'gEstornoCred', JValue) then
       Result.gEstornoCred := Self.TNfeSefazGEstornoCredFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gTribSN', JValue) then
+      Result.gTribSN := Self.TNfeSefazGTribSNFromJsonValue(JValue);
   except
     Result.Free;
     raise;
@@ -65326,6 +70216,8 @@ begin
   end;
   Result := Json.CreateObject;
   try
+    if Source.vProdLiqTotHasValue then
+      Json.ObjAddProp(Result, 'vProdLiqTot', Self.DoubleToJsonValue(Source.vProdLiqTot));
     Json.ObjAddProp(Result, 'ICMSTot', Self.TNfeSefazICMSTotToJsonValue(Source.ICMSTot));
     if Assigned(Source.ISSQNtot) then
       Json.ObjAddProp(Result, 'ISSQNtot', Self.TNfeSefazISSQNtotToJsonValue(Source.ISSQNtot));
@@ -65366,6 +70258,8 @@ begin
   end;
   Result := TNfeSefazTotal.Create;
   try
+    if Json.ObjContains(Source, 'vProdLiqTot', JValue) then
+      Result.vProdLiqTot := Self.DoubleFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ICMSTot', JValue) then
       Result.ICMSTot := Self.TNfeSefazICMSTotFromJsonValue(JValue);
     if Json.ObjContains(Source, 'ISSQNtot', JValue) then
@@ -66649,6 +71543,199 @@ begin
   JValue := JsonToJsonValue(Source);
   try
     Result := TNfeSefazInfIntermedFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGPgtoToJsonValue(Source: TNfeSefazGPgto): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'nPag', Self.stringToJsonValue(Source.nPag));
+    Json.ObjAddProp(Result, 'idTransacao', Self.stringToJsonValue(Source.idTransacao));
+    Json.ObjAddProp(Result, 'tpMeioPgto', Self.stringToJsonValue(Source.tpMeioPgto));
+    Json.ObjAddProp(Result, 'CNPJReceb', Self.stringToJsonValue(Source.CNPJReceb));
+    Json.ObjAddProp(Result, 'CNPJBasePSP', Self.stringToJsonValue(Source.CNPJBasePSP));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGPgtoToJson(Source: TNfeSefazGPgto): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeSefazGPgtoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGPgtoFromJsonValue(Source: TJSONValue): TNfeSefazGPgto;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeSefazGPgto.Create;
+  try
+    if Json.ObjContains(Source, 'nPag', JValue) then
+      Result.nPag := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'idTransacao', JValue) then
+      Result.idTransacao := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'tpMeioPgto', JValue) then
+      Result.tpMeioPgto := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'CNPJReceb', JValue) then
+      Result.CNPJReceb := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'CNPJBasePSP', JValue) then
+      Result.CNPJBasePSP := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGPgtoFromJson(Source: string): TNfeSefazGPgto;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeSefazGPgtoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGPgtoListToJsonValue(Source: TNfeSefazGPgtoList): TJSONValue;
+var
+  Index: Integer;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateArray;
+  try
+    for Index := 0 to Source.Count - 1 do
+      Json.ArrayAdd(Result, Self.TNfeSefazGPgtoToJsonValue(Source[Index]));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGPgtoListToJson(Source: TNfeSefazGPgtoList): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeSefazGPgtoListToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGPgtoListFromJsonValue(Source: TJSONValue): TNfeSefazGPgtoList;
+var
+  Index: Integer;
+begin
+  if not Json.IsArray(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeSefazGPgtoList.Create;
+  try
+    for Index := 0 to Json.ArrayLength(Source) - 1 do
+      Result.Add(Self.TNfeSefazGPgtoFromJsonValue(Json.ArrayGet(Source, Index)));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazGPgtoListFromJson(Source: string): TNfeSefazGPgtoList;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeSefazGPgtoListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazPgtoVincToJsonValue(Source: TNfeSefazPgtoVinc): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Assigned(Source.gPgto) then
+      Json.ObjAddProp(Result, 'gPgto', Self.TNfeSefazGPgtoListToJsonValue(Source.gPgto));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazPgtoVincToJson(Source: TNfeSefazPgtoVinc): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeSefazPgtoVincToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazPgtoVincFromJsonValue(Source: TJSONValue): TNfeSefazPgtoVinc;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeSefazPgtoVinc.Create;
+  try
+    if Json.ObjContains(Source, 'gPgto', JValue) then
+      Result.gPgto := Self.TNfeSefazGPgtoListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeSefazPgtoVincFromJson(Source: string): TNfeSefazPgtoVinc;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeSefazPgtoVincFromJsonValue(JValue);
   finally
     JValue.Free;
   end;
@@ -68196,6 +73283,8 @@ begin
     Json.ObjAddProp(Result, 'pag', Self.TNfeSefazPagToJsonValue(Source.pag));
     if Assigned(Source.infIntermed) then
       Json.ObjAddProp(Result, 'infIntermed', Self.TNfeSefazInfIntermedToJsonValue(Source.infIntermed));
+    if Assigned(Source.gPgtoVinc) then
+      Json.ObjAddProp(Result, 'gPgtoVinc', Self.TNfeSefazPgtoVincToJsonValue(Source.gPgtoVinc));
     if Assigned(Source.infAdic) then
       Json.ObjAddProp(Result, 'infAdic', Self.TNfeSefazInfAdicToJsonValue(Source.infAdic));
     if Assigned(Source.exporta) then
@@ -68271,6 +73360,8 @@ begin
       Result.pag := Self.TNfeSefazPagFromJsonValue(JValue);
     if Json.ObjContains(Source, 'infIntermed', JValue) then
       Result.infIntermed := Self.TNfeSefazInfIntermedFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'gPgtoVinc', JValue) then
+      Result.gPgtoVinc := Self.TNfeSefazPgtoVincFromJsonValue(JValue);
     if Json.ObjContains(Source, 'infAdic', JValue) then
       Result.infAdic := Self.TNfeSefazInfAdicFromJsonValue(JValue);
     if Json.ObjContains(Source, 'exporta', JValue) then
@@ -69023,7 +74114,145 @@ begin
   end;
 end;
 
-function TJsonConverter.TDfeEventoListToJsonValue(Source: TDfeEventoList): TJSONValue;
+function TJsonConverter.TNfeEventoCancelamentoToJsonValue(Source: TNfeEventoCancelamento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'evento_id', Self.stringToJsonValue(Source.evento_id));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoCancelamentoToJson(Source: TNfeEventoCancelamento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoCancelamentoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoCancelamentoFromJsonValue(Source: TJSONValue): TNfeEventoCancelamento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoCancelamento.Create;
+  try
+    if Json.ObjContains(Source, 'evento_id', JValue) then
+      Result.evento_id := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoCancelamentoFromJson(Source: string): TNfeEventoCancelamento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoCancelamentoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoItemToJsonValue(Source: TNfeEventoItem): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'numero_item', Self.IntegerToJsonValue(Source.numero_item));
+    Json.ObjAddProp(Result, 'valor_ibs', Self.DoubleToJsonValue(Source.valor_ibs));
+    Json.ObjAddProp(Result, 'valor_cbs', Self.DoubleToJsonValue(Source.valor_cbs));
+    Json.ObjAddProp(Result, 'quantidade', Self.DoubleToJsonValue(Source.quantidade));
+    Json.ObjAddProp(Result, 'unidade', Self.stringToJsonValue(Source.unidade));
+    if Source.valor_credito_ibsHasValue then
+      Json.ObjAddProp(Result, 'valor_credito_ibs', Self.DoubleToJsonValue(Source.valor_credito_ibs));
+    if Source.valor_credito_cbsHasValue then
+      Json.ObjAddProp(Result, 'valor_credito_cbs', Self.DoubleToJsonValue(Source.valor_credito_cbs));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoItemToJson(Source: TNfeEventoItem): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoItemToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoItemFromJsonValue(Source: TJSONValue): TNfeEventoItem;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoItem.Create;
+  try
+    if Json.ObjContains(Source, 'numero_item', JValue) then
+      Result.numero_item := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'valor_ibs', JValue) then
+      Result.valor_ibs := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'valor_cbs', JValue) then
+      Result.valor_cbs := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'quantidade', JValue) then
+      Result.quantidade := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'unidade', JValue) then
+      Result.unidade := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'valor_credito_ibs', JValue) then
+      Result.valor_credito_ibs := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'valor_credito_cbs', JValue) then
+      Result.valor_credito_cbs := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoItemFromJson(Source: string): TNfeEventoItem;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoItemFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoItemListToJsonValue(Source: TNfeEventoItemList): TJSONValue;
 var
   Index: Integer;
 begin
@@ -69035,18 +74264,18 @@ begin
   Result := Json.CreateArray;
   try
     for Index := 0 to Source.Count - 1 do
-      Json.ArrayAdd(Result, Self.TDfeEventoToJsonValue(Source[Index]));
+      Json.ArrayAdd(Result, Self.TNfeEventoItemToJsonValue(Source[Index]));
   except
     Result.Free;
     raise;
   end;
 end;
 
-function TJsonConverter.TDfeEventoListToJson(Source: TDfeEventoList): string;
+function TJsonConverter.TNfeEventoItemListToJson(Source: TNfeEventoItemList): string;
 var
   JValue: TJSONValue;
 begin
-  JValue := TDfeEventoListToJsonValue(Source);
+  JValue := TNfeEventoItemListToJsonValue(Source);
   try
     Result := JsonValueToJson(JValue);
   finally
@@ -69054,7 +74283,7 @@ begin
   end;
 end;
 
-function TJsonConverter.TDfeEventoListFromJsonValue(Source: TJSONValue): TDfeEventoList;
+function TJsonConverter.TNfeEventoItemListFromJsonValue(Source: TJSONValue): TNfeEventoItemList;
 var
   Index: Integer;
 begin
@@ -69063,29 +74292,29 @@ begin
     Result := nil;
     Exit;
   end;
-  Result := TDfeEventoList.Create;
+  Result := TNfeEventoItemList.Create;
   try
     for Index := 0 to Json.ArrayLength(Source) - 1 do
-      Result.Add(Self.TDfeEventoFromJsonValue(Json.ArrayGet(Source, Index)));
+      Result.Add(Self.TNfeEventoItemFromJsonValue(Json.ArrayGet(Source, Index)));
   except
     Result.Free;
     raise;
   end;
 end;
 
-function TJsonConverter.TDfeEventoListFromJson(Source: string): TDfeEventoList;
+function TJsonConverter.TNfeEventoItemListFromJson(Source: string): TNfeEventoItemList;
 var
   JValue: TJSONValue;
 begin
   JValue := JsonToJsonValue(Source);
   try
-    Result := TDfeEventoListFromJsonValue(JValue);
+    Result := TNfeEventoItemListFromJsonValue(JValue);
   finally
     JValue.Free;
   end;
 end;
 
-function TJsonConverter.TDfeEventoListagemToJsonValue(Source: TDfeEventoListagem): TJSONValue;
+function TJsonConverter.TNfeEventoItensToJsonValue(Source: TNfeEventoItens): TJSONValue;
 begin
   if not Assigned(Source) then
   begin
@@ -69094,21 +74323,18 @@ begin
   end;
   Result := Json.CreateObject;
   try
-    if Source._countHasValue then
-      Json.ObjAddProp(Result, '@count', Self.IntegerToJsonValue(Source._count));
-    if Assigned(Source.data) then
-      Json.ObjAddProp(Result, 'data', Self.TDfeEventoListToJsonValue(Source.data));
+    Json.ObjAddProp(Result, 'itens', Self.TNfeEventoItemListToJsonValue(Source.itens));
   except
     Result.Free;
     raise;
   end;
 end;
 
-function TJsonConverter.TDfeEventoListagemToJson(Source: TDfeEventoListagem): string;
+function TJsonConverter.TNfeEventoItensToJson(Source: TNfeEventoItens): string;
 var
   JValue: TJSONValue;
 begin
-  JValue := TDfeEventoListagemToJsonValue(Source);
+  JValue := TNfeEventoItensToJsonValue(Source);
   try
     Result := JsonValueToJson(JValue);
   finally
@@ -69116,7 +74342,7 @@ begin
   end;
 end;
 
-function TJsonConverter.TDfeEventoListagemFromJsonValue(Source: TJSONValue): TDfeEventoListagem;
+function TJsonConverter.TNfeEventoItensFromJsonValue(Source: TJSONValue): TNfeEventoItens;
 var
   JValue: TJSONValue;
 begin
@@ -69125,25 +74351,896 @@ begin
     Result := nil;
     Exit;
   end;
-  Result := TDfeEventoListagem.Create;
+  Result := TNfeEventoItens.Create;
   try
-    if Json.ObjContains(Source, '@count', JValue) then
-      Result._count := Self.IntegerFromJsonValue(JValue);
-    if Json.ObjContains(Source, 'data', JValue) then
-      Result.data := Self.TDfeEventoListFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'itens', JValue) then
+      Result.itens := Self.TNfeEventoItemListFromJsonValue(JValue);
   except
     Result.Free;
     raise;
   end;
 end;
 
-function TJsonConverter.TDfeEventoListagemFromJson(Source: string): TDfeEventoListagem;
+function TJsonConverter.TNfeEventoItensFromJson(Source: string): TNfeEventoItens;
 var
   JValue: TJSONValue;
 begin
   JValue := JsonToJsonValue(Source);
   try
-    Result := TDfeEventoListagemFromJsonValue(JValue);
+    Result := TNfeEventoItensFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoPrevisaoEntregaToJsonValue(Source: TNfeEventoPrevisaoEntrega): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'data_previsao_entrega', Self.TDateToJsonValue(Source.data_previsao_entrega));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoPrevisaoEntregaToJson(Source: TNfeEventoPrevisaoEntrega): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoPrevisaoEntregaToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoPrevisaoEntregaFromJsonValue(Source: TJSONValue): TNfeEventoPrevisaoEntrega;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoPrevisaoEntrega.Create;
+  try
+    if Json.ObjContains(Source, 'data_previsao_entrega', JValue) then
+      Result.data_previsao_entrega := Self.TDateFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoPrevisaoEntregaFromJson(Source: string): TNfeEventoPrevisaoEntrega;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoPrevisaoEntregaFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoInsucessoEntregaToJsonValue(Source: TNfeEventoInsucessoEntrega): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'data_tentativa', Self.TDateTimeToJsonValue(Source.data_tentativa));
+    if Source.numero_tentativaHasValue then
+      Json.ObjAddProp(Result, 'numero_tentativa', Self.IntegerToJsonValue(Source.numero_tentativa));
+    Json.ObjAddProp(Result, 'motivo', Self.IntegerToJsonValue(Source.motivo));
+    if Source.justificativaHasValue then
+      Json.ObjAddProp(Result, 'justificativa', Self.stringToJsonValue(Source.justificativa));
+    if Source.latitudeHasValue then
+      Json.ObjAddProp(Result, 'latitude', Self.DoubleToJsonValue(Source.latitude));
+    if Source.longitudeHasValue then
+      Json.ObjAddProp(Result, 'longitude', Self.DoubleToJsonValue(Source.longitude));
+    if Source.imagemHasValue then
+      Json.ObjAddProp(Result, 'imagem', Self.stringToJsonValue(Source.imagem));
+    if Source.hashHasValue then
+      Json.ObjAddProp(Result, 'hash', Self.stringToJsonValue(Source.hash));
+    if Source.data_hashHasValue then
+      Json.ObjAddProp(Result, 'data_hash', Self.TDateTimeToJsonValue(Source.data_hash));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoInsucessoEntregaToJson(Source: TNfeEventoInsucessoEntrega): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoInsucessoEntregaToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoInsucessoEntregaFromJsonValue(Source: TJSONValue): TNfeEventoInsucessoEntrega;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoInsucessoEntrega.Create;
+  try
+    if Json.ObjContains(Source, 'data_tentativa', JValue) then
+      Result.data_tentativa := Self.TDateTimeFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'numero_tentativa', JValue) then
+      Result.numero_tentativa := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'motivo', JValue) then
+      Result.motivo := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'justificativa', JValue) then
+      Result.justificativa := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'latitude', JValue) then
+      Result.latitude := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'longitude', JValue) then
+      Result.longitude := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'imagem', JValue) then
+      Result.imagem := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'hash', JValue) then
+      Result.hash := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'data_hash', JValue) then
+      Result.data_hash := Self.TDateTimeFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoInsucessoEntregaFromJson(Source: string): TNfeEventoInsucessoEntrega;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoInsucessoEntregaFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoItemToJsonValue(Source: TNfeEventoProrrogacaoItem): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'numero_item', Self.IntegerToJsonValue(Source.numero_item));
+    Json.ObjAddProp(Result, 'quantidade', Self.DoubleToJsonValue(Source.quantidade));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoItemToJson(Source: TNfeEventoProrrogacaoItem): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoProrrogacaoItemToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoItemFromJsonValue(Source: TJSONValue): TNfeEventoProrrogacaoItem;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoProrrogacaoItem.Create;
+  try
+    if Json.ObjContains(Source, 'numero_item', JValue) then
+      Result.numero_item := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'quantidade', JValue) then
+      Result.quantidade := Self.DoubleFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoItemFromJson(Source: string): TNfeEventoProrrogacaoItem;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoProrrogacaoItemFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoItemListToJsonValue(Source: TNfeEventoProrrogacaoItemList): TJSONValue;
+var
+  Index: Integer;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateArray;
+  try
+    for Index := 0 to Source.Count - 1 do
+      Json.ArrayAdd(Result, Self.TNfeEventoProrrogacaoItemToJsonValue(Source[Index]));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoItemListToJson(Source: TNfeEventoProrrogacaoItemList): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoProrrogacaoItemListToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoItemListFromJsonValue(Source: TJSONValue): TNfeEventoProrrogacaoItemList;
+var
+  Index: Integer;
+begin
+  if not Json.IsArray(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoProrrogacaoItemList.Create;
+  try
+    for Index := 0 to Json.ArrayLength(Source) - 1 do
+      Result.Add(Self.TNfeEventoProrrogacaoItemFromJsonValue(Json.ArrayGet(Source, Index)));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoItemListFromJson(Source: string): TNfeEventoProrrogacaoItemList;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoProrrogacaoItemListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoToJsonValue(Source: TNfeEventoProrrogacao): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'itens', Self.TNfeEventoProrrogacaoItemListToJsonValue(Source.itens));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoToJson(Source: TNfeEventoProrrogacao): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoProrrogacaoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoFromJsonValue(Source: TJSONValue): TNfeEventoProrrogacao;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoProrrogacao.Create;
+  try
+    if Json.ObjContains(Source, 'itens', JValue) then
+      Result.itens := Self.TNfeEventoProrrogacaoItemListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoProrrogacaoFromJson(Source: string): TNfeEventoProrrogacao;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoProrrogacaoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoComprovanteEntregaToJsonValue(Source: TNfeEventoComprovanteEntrega): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'data_entrega', Self.TDateTimeToJsonValue(Source.data_entrega));
+    Json.ObjAddProp(Result, 'documento', Self.stringToJsonValue(Source.documento));
+    Json.ObjAddProp(Result, 'nome', Self.stringToJsonValue(Source.nome));
+    if Source.latitudeHasValue then
+      Json.ObjAddProp(Result, 'latitude', Self.DoubleToJsonValue(Source.latitude));
+    if Source.longitudeHasValue then
+      Json.ObjAddProp(Result, 'longitude', Self.DoubleToJsonValue(Source.longitude));
+    if Source.imagemHasValue then
+      Json.ObjAddProp(Result, 'imagem', Self.stringToJsonValue(Source.imagem));
+    if Source.hashHasValue then
+      Json.ObjAddProp(Result, 'hash', Self.stringToJsonValue(Source.hash));
+    if Source.data_hashHasValue then
+      Json.ObjAddProp(Result, 'data_hash', Self.TDateTimeToJsonValue(Source.data_hash));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoComprovanteEntregaToJson(Source: TNfeEventoComprovanteEntrega): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoComprovanteEntregaToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoComprovanteEntregaFromJsonValue(Source: TJSONValue): TNfeEventoComprovanteEntrega;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoComprovanteEntrega.Create;
+  try
+    if Json.ObjContains(Source, 'data_entrega', JValue) then
+      Result.data_entrega := Self.TDateTimeFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'documento', JValue) then
+      Result.documento := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'nome', JValue) then
+      Result.nome := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'latitude', JValue) then
+      Result.latitude := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'longitude', JValue) then
+      Result.longitude := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'imagem', JValue) then
+      Result.imagem := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'hash', JValue) then
+      Result.hash := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'data_hash', JValue) then
+      Result.data_hash := Self.TDateTimeFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoComprovanteEntregaFromJson(Source: string): TNfeEventoComprovanteEntrega;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoComprovanteEntregaFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoAtorInteressadoToJsonValue(Source: TNfeEventoAtorInteressado): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'cpf_cnpj', Self.stringToJsonValue(Source.cpf_cnpj));
+    if Source.permite_autorizar_terceirosHasValue then
+      Json.ObjAddProp(Result, 'permite_autorizar_terceiros', Self.BooleanToJsonValue(Source.permite_autorizar_terceiros));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoAtorInteressadoToJson(Source: TNfeEventoAtorInteressado): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoAtorInteressadoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoAtorInteressadoFromJsonValue(Source: TJSONValue): TNfeEventoAtorInteressado;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoAtorInteressado.Create;
+  try
+    if Json.ObjContains(Source, 'cpf_cnpj', JValue) then
+      Result.cpf_cnpj := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'permite_autorizar_terceiros', JValue) then
+      Result.permite_autorizar_terceiros := Self.BooleanFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoAtorInteressadoFromJson(Source: string): TNfeEventoAtorInteressado;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoAtorInteressadoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoVinculacaoPagamentoToJsonValue(Source: TNfeEventoVinculacaoPagamento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'id_transacao', Self.stringToJsonValue(Source.id_transacao));
+    Json.ObjAddProp(Result, 'meio_pagamento', Self.stringToJsonValue(Source.meio_pagamento));
+    Json.ObjAddProp(Result, 'cnpj_recebedor', Self.stringToJsonValue(Source.cnpj_recebedor));
+    Json.ObjAddProp(Result, 'cnpj_base_psp', Self.stringToJsonValue(Source.cnpj_base_psp));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoVinculacaoPagamentoToJson(Source: TNfeEventoVinculacaoPagamento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoVinculacaoPagamentoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoVinculacaoPagamentoFromJsonValue(Source: TJSONValue): TNfeEventoVinculacaoPagamento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoVinculacaoPagamento.Create;
+  try
+    if Json.ObjContains(Source, 'id_transacao', JValue) then
+      Result.id_transacao := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'meio_pagamento', JValue) then
+      Result.meio_pagamento := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cnpj_recebedor', JValue) then
+      Result.cnpj_recebedor := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cnpj_base_psp', JValue) then
+      Result.cnpj_base_psp := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoVinculacaoPagamentoFromJson(Source: string): TNfeEventoVinculacaoPagamento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoVinculacaoPagamentoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoPagamentoToJsonValue(Source: TNfeEventoConciliacaoPagamento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    if Source.indicadorHasValue then
+      Json.ObjAddProp(Result, 'indicador', Self.IntegerToJsonValue(Source.indicador));
+    Json.ObjAddProp(Result, 'meio', Self.stringToJsonValue(Source.meio));
+    if Source.descricaoHasValue then
+      Json.ObjAddProp(Result, 'descricao', Self.stringToJsonValue(Source.descricao));
+    Json.ObjAddProp(Result, 'valor', Self.DoubleToJsonValue(Source.valor));
+    Json.ObjAddProp(Result, 'data', Self.TDateToJsonValue(Source.data));
+    if Source.cnpj_transacionalHasValue then
+      Json.ObjAddProp(Result, 'cnpj_transacional', Self.stringToJsonValue(Source.cnpj_transacional));
+    if Source.uf_transacionalHasValue then
+      Json.ObjAddProp(Result, 'uf_transacional', Self.stringToJsonValue(Source.uf_transacional));
+    if Source.cnpj_instituicaoHasValue then
+      Json.ObjAddProp(Result, 'cnpj_instituicao', Self.stringToJsonValue(Source.cnpj_instituicao));
+    if Source.bandeiraHasValue then
+      Json.ObjAddProp(Result, 'bandeira', Self.stringToJsonValue(Source.bandeira));
+    if Source.autorizacaoHasValue then
+      Json.ObjAddProp(Result, 'autorizacao', Self.stringToJsonValue(Source.autorizacao));
+    if Source.cnpj_recebedorHasValue then
+      Json.ObjAddProp(Result, 'cnpj_recebedor', Self.stringToJsonValue(Source.cnpj_recebedor));
+    if Source.uf_recebedorHasValue then
+      Json.ObjAddProp(Result, 'uf_recebedor', Self.stringToJsonValue(Source.uf_recebedor));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoPagamentoToJson(Source: TNfeEventoConciliacaoPagamento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoConciliacaoPagamentoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoPagamentoFromJsonValue(Source: TJSONValue): TNfeEventoConciliacaoPagamento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoConciliacaoPagamento.Create;
+  try
+    if Json.ObjContains(Source, 'indicador', JValue) then
+      Result.indicador := Self.IntegerFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'meio', JValue) then
+      Result.meio := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'descricao', JValue) then
+      Result.descricao := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'valor', JValue) then
+      Result.valor := Self.DoubleFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'data', JValue) then
+      Result.data := Self.TDateFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cnpj_transacional', JValue) then
+      Result.cnpj_transacional := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'uf_transacional', JValue) then
+      Result.uf_transacional := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cnpj_instituicao', JValue) then
+      Result.cnpj_instituicao := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'bandeira', JValue) then
+      Result.bandeira := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'autorizacao', JValue) then
+      Result.autorizacao := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cnpj_recebedor', JValue) then
+      Result.cnpj_recebedor := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'uf_recebedor', JValue) then
+      Result.uf_recebedor := Self.stringFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoPagamentoFromJson(Source: string): TNfeEventoConciliacaoPagamento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoConciliacaoPagamentoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoPagamentoListToJsonValue(Source: TNfeEventoConciliacaoPagamentoList): TJSONValue;
+var
+  Index: Integer;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateArray;
+  try
+    for Index := 0 to Source.Count - 1 do
+      Json.ArrayAdd(Result, Self.TNfeEventoConciliacaoPagamentoToJsonValue(Source[Index]));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoPagamentoListToJson(Source: TNfeEventoConciliacaoPagamentoList): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoConciliacaoPagamentoListToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoPagamentoListFromJsonValue(Source: TJSONValue): TNfeEventoConciliacaoPagamentoList;
+var
+  Index: Integer;
+begin
+  if not Json.IsArray(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoConciliacaoPagamentoList.Create;
+  try
+    for Index := 0 to Json.ArrayLength(Source) - 1 do
+      Result.Add(Self.TNfeEventoConciliacaoPagamentoFromJsonValue(Json.ArrayGet(Source, Index)));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoPagamentoListFromJson(Source: string): TNfeEventoConciliacaoPagamentoList;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoConciliacaoPagamentoListFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoToJsonValue(Source: TNfeEventoConciliacao): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'pagamentos', Self.TNfeEventoConciliacaoPagamentoListToJsonValue(Source.pagamentos));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoToJson(Source: TNfeEventoConciliacao): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfeEventoConciliacaoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoFromJsonValue(Source: TJSONValue): TNfeEventoConciliacao;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfeEventoConciliacao.Create;
+  try
+    if Json.ObjContains(Source, 'pagamentos', JValue) then
+      Result.pagamentos := Self.TNfeEventoConciliacaoPagamentoListFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfeEventoConciliacaoFromJson(Source: string): TNfeEventoConciliacao;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfeEventoConciliacaoFromJsonValue(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfePedidoEventoToJsonValue(Source: TNfePedidoEvento): TJSONValue;
+begin
+  if not Assigned(Source) then
+  begin
+    Result := Json.CreateNull;
+    Exit;
+  end;
+  Result := Json.CreateObject;
+  try
+    Json.ObjAddProp(Result, 'tipo_evento', Self.stringToJsonValue(Source.tipo_evento));
+    if Assigned(Source.cancelamento_evento) then
+      Json.ObjAddProp(Result, 'cancelamento_evento', Self.TNfeEventoCancelamentoToJsonValue(Source.cancelamento_evento));
+    if Assigned(Source.importacao_zfm_nao_convertida) then
+      Json.ObjAddProp(Result, 'importacao_zfm_nao_convertida', Self.TNfeEventoItensToJsonValue(Source.importacao_zfm_nao_convertida));
+    if Assigned(Source.perecimento_fornecedor) then
+      Json.ObjAddProp(Result, 'perecimento_fornecedor', Self.TNfeEventoItensToJsonValue(Source.perecimento_fornecedor));
+    if Assigned(Source.fornecimento_nao_realizado) then
+      Json.ObjAddProp(Result, 'fornecimento_nao_realizado', Self.TNfeEventoItensToJsonValue(Source.fornecimento_nao_realizado));
+    if Assigned(Source.atualizacao_previsao_entrega) then
+      Json.ObjAddProp(Result, 'atualizacao_previsao_entrega', Self.TNfeEventoPrevisaoEntregaToJsonValue(Source.atualizacao_previsao_entrega));
+    if Assigned(Source.insucesso_entrega) then
+      Json.ObjAddProp(Result, 'insucesso_entrega', Self.TNfeEventoInsucessoEntregaToJsonValue(Source.insucesso_entrega));
+    if Assigned(Source.prorrogacao_icms) then
+      Json.ObjAddProp(Result, 'prorrogacao_icms', Self.TNfeEventoProrrogacaoToJsonValue(Source.prorrogacao_icms));
+    if Assigned(Source.comprovante_entrega) then
+      Json.ObjAddProp(Result, 'comprovante_entrega', Self.TNfeEventoComprovanteEntregaToJsonValue(Source.comprovante_entrega));
+    if Assigned(Source.ator_interessado) then
+      Json.ObjAddProp(Result, 'ator_interessado', Self.TNfeEventoAtorInteressadoToJsonValue(Source.ator_interessado));
+    if Assigned(Source.vinculacao_pagamento) then
+      Json.ObjAddProp(Result, 'vinculacao_pagamento', Self.TNfeEventoVinculacaoPagamentoToJsonValue(Source.vinculacao_pagamento));
+    if Assigned(Source.conciliacao_financeira) then
+      Json.ObjAddProp(Result, 'conciliacao_financeira', Self.TNfeEventoConciliacaoToJsonValue(Source.conciliacao_financeira));
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfePedidoEventoToJson(Source: TNfePedidoEvento): string;
+var
+  JValue: TJSONValue;
+begin
+  JValue := TNfePedidoEventoToJsonValue(Source);
+  try
+    Result := JsonValueToJson(JValue);
+  finally
+    JValue.Free;
+  end;
+end;
+
+function TJsonConverter.TNfePedidoEventoFromJsonValue(Source: TJSONValue): TNfePedidoEvento;
+var
+  JValue: TJSONValue;
+begin
+  if not Json.IsObject(Source) then
+  begin
+    Result := nil;
+    Exit;
+  end;
+  Result := TNfePedidoEvento.Create;
+  try
+    if Json.ObjContains(Source, 'tipo_evento', JValue) then
+      Result.tipo_evento := Self.stringFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'cancelamento_evento', JValue) then
+      Result.cancelamento_evento := Self.TNfeEventoCancelamentoFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'importacao_zfm_nao_convertida', JValue) then
+      Result.importacao_zfm_nao_convertida := Self.TNfeEventoItensFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'perecimento_fornecedor', JValue) then
+      Result.perecimento_fornecedor := Self.TNfeEventoItensFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'fornecimento_nao_realizado', JValue) then
+      Result.fornecimento_nao_realizado := Self.TNfeEventoItensFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'atualizacao_previsao_entrega', JValue) then
+      Result.atualizacao_previsao_entrega := Self.TNfeEventoPrevisaoEntregaFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'insucesso_entrega', JValue) then
+      Result.insucesso_entrega := Self.TNfeEventoInsucessoEntregaFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'prorrogacao_icms', JValue) then
+      Result.prorrogacao_icms := Self.TNfeEventoProrrogacaoFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'comprovante_entrega', JValue) then
+      Result.comprovante_entrega := Self.TNfeEventoComprovanteEntregaFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'ator_interessado', JValue) then
+      Result.ator_interessado := Self.TNfeEventoAtorInteressadoFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'vinculacao_pagamento', JValue) then
+      Result.vinculacao_pagamento := Self.TNfeEventoVinculacaoPagamentoFromJsonValue(JValue);
+    if Json.ObjContains(Source, 'conciliacao_financeira', JValue) then
+      Result.conciliacao_financeira := Self.TNfeEventoConciliacaoFromJsonValue(JValue);
+  except
+    Result.Free;
+    raise;
+  end;
+end;
+
+function TJsonConverter.TNfePedidoEventoFromJson(Source: string): TNfePedidoEvento;
+var
+  JValue: TJSONValue;
+begin
+  JValue := JsonToJsonValue(Source);
+  try
+    Result := TNfePedidoEventoFromJsonValue(JValue);
   finally
     JValue.Free;
   end;

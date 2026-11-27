@@ -35,6 +35,8 @@ type
   TCteOsSefazInfPercursoOSList = class;
   stringList = class;
   TCteOsSefazCompraGovReduzidoOS = class;
+  TCteOsSefazGPagAntecipadoOS = class;
+  TCteOsSefazGMultaJurosOS = class;
   TCteOsSefazIdeOS = class;
   TCteOsSefazObsContOS = class;
   TCteOsSefazObsContOSList = class;
@@ -54,6 +56,7 @@ type
   TCteOsSefazICMS90OS = class;
   TCteOsSefazICMSOutraUFOS = class;
   TCteOsSefazICMSSNOS = class;
+  TCteOsSefazGICMSPrevistoPagtoAntecipOS = class;
   TCteOsSefazImpOS = class;
   TCteOsSefazICMSUFFimOS = class;
   TCteOsSefazInfTribFedOS = class;
@@ -67,6 +70,9 @@ type
   TCteOsSefazTribRegularOS = class;
   TCteOsSefazTribCompraGovOS = class;
   TCteOsSefazCIBSOS = class;
+  TCteOsSefazGIBSSNOS = class;
+  TCteOsSefazGCBSSNOS = class;
+  TCteOsSefazTribSNOS = class;
   TCteOsSefazEstornoCredOS = class;
   TCteOsSefazTribCTeOS = class;
   TCteOsSefazInfCteImpOS = class;
@@ -99,10 +105,11 @@ type
   TCteOsSefazAutXMLOS = class;
   TCteOsSefazAutXMLOSList = class;
   TCteOsSefazRespTecOS = class;
-  TCteOsSefazGPagAntecipadoOS = class;
   TCteOsSefazInfCteOS = class;
   TCteOsSefazInfCTeSuplOS = class;
   TCteOsPedidoEmissao = class;
+  TDfeAlerta = class;
+  TDfeAlertaList = class;
   TDfeAutorEvento = class;
   TDfeAutorizacao = class;
   TDfe = class;
@@ -114,6 +121,13 @@ type
   TCteOsInfCorrecaoList = class;
   TCteOsPedidoCartaCorrecao = class;
   TCteOsCartaCorrecao = class;
+  TCteOsEventoGtvEspecie = class;
+  TCteOsEventoGtvEspecieList = class;
+  TCteOsEventoGtvParticipante = class;
+  TCteOsEventoGtvDocumento = class;
+  TCteOsEventoGtvDocumentoList = class;
+  TCteOsEventoGtv = class;
+  TCteOsPedidoEvento = class;
   TDfeEvento = class;
   TDfeSincronizacao = class;
   TNfseCidadesAtendidas = class;
@@ -125,6 +139,7 @@ type
   TEnderExt = class;
   TEndereco = class;
   TInfoTomador = class;
+  TRTCInfoDest = class;
   TInfoIntermediario = class;
   TLocPrest = class;
   TCServ = class;
@@ -164,7 +179,6 @@ type
   TInfoTributacao = class;
   TInfoValores = class;
   TInfoRefNFSe = class;
-  TRTCInfoDest = class;
   TRTCLocacaoImovel = class;
   TEnderImovel = class;
   TRTCValoresBCImoveis = class;
@@ -174,6 +188,13 @@ type
   TRTCInfoImovel = class;
   TRTCInfoBensMoveis = class;
   TRTCInfoBensMoveisList = class;
+  TRTCDetCobrancaCondominio = class;
+  TRTCDetCobrancaCondominioList = class;
+  TRTCCobrancaCondominio = class;
+  TRTCCobrancaCondominioList = class;
+  TRTCDescontoCondominio = class;
+  TRTCDescontoCondominioList = class;
+  TRTCInfoCondominios = class;
   TRTCListaDocFornec = class;
   TRTCListaDoc = class;
   TRTCListaDocList = class;
@@ -218,6 +239,11 @@ type
   TDfePedidoEnvioEmail = class;
   TEmailStatusResponse = class;
   TNfsePedidoCancelamento = class;
+  TNfsePedidoAnaliseFiscal = class;
+  TNfseAnaliseFiscal = class;
+  TNfseEvento = class;
+  TNfseEventoList = class;
+  TNfseEventoListagem = class;
   TNfsePedidoSincronizacao = class;
   TNfseSincronizacao = class;
   THttpRequestDebug = class;
@@ -295,6 +321,7 @@ type
   TNfcomSefazICMS51 = class;
   TNfcomSefazICMS90 = class;
   TNfcomSefazICMSSN = class;
+  TNfcomSefazGICMSPrevistoPagtoAntecip = class;
   TNfcomSefazICMSUFDest = class;
   TNfcomSefazICMSUFDestList = class;
   TNfcomSefazPIS = class;
@@ -312,9 +339,13 @@ type
   TNfcomSefazTribRegular = class;
   TNfcomSefazTribCompraGov = class;
   TNfcomSefazCIBS = class;
+  TNfcomSefazGIBSSN = class;
+  TNfcomSefazGCBSSN = class;
+  TNfcomSefazTribSN = class;
   TNfcomSefazEstornoCred = class;
   TNfcomSefazTribNFCom = class;
   TNfcomSefazImposto = class;
+  TNfcomSefazGIBSCBS = class;
   TNfcomSefazGProc = class;
   TNfcomSefazGProcList = class;
   TNfcomSefazGProcRef = class;
@@ -330,6 +361,7 @@ type
   TNfcomSefazGIBSGIBSMun = class;
   TNfcomSefazGIBS = class;
   TNfcomSefazIBSCBSTotGCBS = class;
+  TNfcomSefazGTribSN = class;
   TNfcomSefazGEstornoCred = class;
   TNfcomSefazIBSCBSTot = class;
   TNfcomSefazTotal = class;
@@ -344,6 +376,11 @@ type
   TNfcomSefazInfNFCom = class;
   TNfcomPedidoEmissao = class;
   TNfcomPedidoCancelamento = class;
+  TDfeEventoList = class;
+  TDfeEventoListagem = class;
+  TNfcomEventoVinculacaoPagamento = class;
+  TNfcomEventoCancelamento = class;
+  TNfcomPedidoEvento = class;
   TContaCota = class;
   TContaCotaList = class;
   TContaCotaListagem = class;
@@ -356,6 +393,7 @@ type
   TCteSefazToma4 = class;
   TCteSefazCompraGovReduzido = class;
   TCteSefazGPagAntecipado = class;
+  TCteSefazGMultaJuros = class;
   TCteSefazIde = class;
   TCteSefazPass = class;
   TCteSefazPassList = class;
@@ -388,6 +426,7 @@ type
   TCteSefazICMS90 = class;
   TCteSefazICMSOutraUF = class;
   TCteSefazICMSSN = class;
+  TCteSefazGICMSPrevistoPagtoAntecip = class;
   TCteSefazImp = class;
   TCteSefazICMSUFFim = class;
   TCteSefazDif = class;
@@ -400,6 +439,9 @@ type
   TCteSefazTribRegular = class;
   TCteSefazTribCompraGov = class;
   TCteSefazCIBS = class;
+  TCteSefazGIBSSN = class;
+  TCteSefazGCBSSN = class;
+  TCteSefazTribSN = class;
   TCteSefazEstornoCred = class;
   TCteSefazTribCTe = class;
   TCteSefazInfCteImp = class;
@@ -490,6 +532,7 @@ type
   TCtePedidoEmissao = class;
   TCteSimpSefazCompraGovReduzidoSimp = class;
   TCteSimpSefazGPagAntecipadoSimp = class;
+  TCteSimpSefazGMultaJurosSimp = class;
   TCteSimpSefazIdeSimp = class;
   TCteSimpSefazPassSimp = class;
   TCteSimpSefazPassSimpList = class;
@@ -508,6 +551,21 @@ type
   TCteSimpSefazInfCargaSimp = class;
   TCteSimpSefazCompSimp = class;
   TCteSimpSefazCompSimpList = class;
+  TCteSimpSefazDifSimp = class;
+  TCteSimpSefazDevTribSimp = class;
+  TCteSimpSefazRedSimp = class;
+  TCteSimpSefazGIBSUFSimp = class;
+  TCteSimpSefazGIBSMunSimp = class;
+  TCteSimpSefazALCZFMCBSSimp = class;
+  TCteSimpSefazGCBSSimp = class;
+  TCteSimpSefazTribRegularSimp = class;
+  TCteSimpSefazTribCompraGovSimp = class;
+  TCteSimpSefazCIBSSimp = class;
+  TCteSimpSefazGIBSSNSimp = class;
+  TCteSimpSefazGCBSSNSimp = class;
+  TCteSimpSefazTribSNSimp = class;
+  TCteSimpSefazEstornoCredSimp = class;
+  TCteSimpSefazTribCTeSimp = class;
   TCteSimpSefazLacUnidCargaSimp = class;
   TCteSimpSefazLacUnidCargaSimpList = class;
   TCteSimpSefazUnidCargaSimp = class;
@@ -568,24 +626,20 @@ type
   TCteSimpSefazICMS90Simp = class;
   TCteSimpSefazICMSOutraUFSimp = class;
   TCteSimpSefazICMSSNSimp = class;
+  TCteSimpSefazGICMSPrevistoPagtoAntecipSimp = class;
   TCteSimpSefazImpSimp = class;
   TCteSimpSefazICMSUFFimSimp = class;
-  TCteSimpSefazDifSimp = class;
-  TCteSimpSefazDevTribSimp = class;
-  TCteSimpSefazRedSimp = class;
-  TCteSimpSefazGIBSUFSimp = class;
-  TCteSimpSefazGIBSMunSimp = class;
-  TCteSimpSefazALCZFMCBSSimp = class;
-  TCteSimpSefazGCBSSimp = class;
-  TCteSimpSefazTribRegularSimp = class;
-  TCteSimpSefazTribCompraGovSimp = class;
-  TCteSimpSefazCIBSSimp = class;
-  TCteSimpSefazEstornoCredSimp = class;
-  TCteSimpSefazTribCTeSimp = class;
   TCteSimpSefazInfCteImpSimp = class;
   TCteSimpSefazPagamentoRTCSimp = class;
   TCteSimpSefazPagamentoRTCSimpList = class;
   TCteSimpSefazPgtoVincSimp = class;
+  TCteSimpSefazGIBSGIBSUFSimp = class;
+  TCteSimpSefazGIBSGIBSMunSimp = class;
+  TCteSimpSefazGIBSSimp = class;
+  TCteSimpSefazIBSCBSTotGCBSSimp = class;
+  TCteSimpSefazGTribSNSimp = class;
+  TCteSimpSefazGEstornoCredSimp = class;
+  TCteSimpSefazIBSCBSTotSimp = class;
   TCteSimpSefazTotalSimp = class;
   TCteSimpSefazAutXMLSimp = class;
   TCteSimpSefazAutXMLSimpList = class;
@@ -599,6 +653,11 @@ type
   TCteInfCorrecaoList = class;
   TCtePedidoCartaCorrecao = class;
   TCteCartaCorrecao = class;
+  TCteEventoCancelamento = class;
+  TCteEventoInsucessoEntrega = class;
+  TCteEventoComprovanteEntrega = class;
+  TCteEventoRegistroMultimodal = class;
+  TCtePedidoEvento = class;
   TMdfeNaoEncerrado = class;
   TMdfeNaoEncerradoList = class;
   TMdfeNaoEncerrados = class;
@@ -712,6 +771,9 @@ type
   TMdfeDocumentoVinculadoList = class;
   TMdfePedidoInclusaoDfe = class;
   TMdfeInclusaoDfe = class;
+  TMdfeEventoPagamentoOperacao = class;
+  TMdfeEventoAlteracaoPagamento = class;
+  TMdfePedidoEvento = class;
   TDfeContribuinteEndereco = class;
   TDfeContribuinteInfCad = class;
   TDfeContribuinteInfCadList = class;
@@ -776,6 +838,7 @@ type
   TNfeSefazICMSSN202 = class;
   TNfeSefazICMSSN500 = class;
   TNfeSefazICMSSN900 = class;
+  TNfeSefazICMSPrevistoPagtoAntecip = class;
   TNfeSefazICMS = class;
   TNfeSefazIPITrib = class;
   TNfeSefazIPINT = class;
@@ -829,6 +892,9 @@ type
   TNfeSefazMonofasia = class;
   TNfeSefazTransfCred = class;
   TNfeSefazAjusteCompet = class;
+  TNfeSefazGIBSSN = class;
+  TNfeSefazGCBSSN = class;
+  TNfeSefazTribSN = class;
   TNfeSefazEstornoCred = class;
   TNfeSefazCredPres = class;
   TNfeSefazCredPresOper = class;
@@ -853,6 +919,7 @@ type
   TNfeSefazIBSCBSMonoTotGCBS = class;
   TNfeSefazGMono = class;
   TNfeSefazGEstornoCred = class;
+  TNfeSefazGTribSN = class;
   TNfeSefazIBSCBSMonoTot = class;
   TNfeSefazTotal = class;
   TNfeSefazTransporta = class;
@@ -873,6 +940,9 @@ type
   TNfeSefazDetPagList = class;
   TNfeSefazPag = class;
   TNfeSefazInfIntermed = class;
+  TNfeSefazGPgto = class;
+  TNfeSefazGPgtoList = class;
+  TNfeSefazPgtoVinc = class;
   TNfeSefazInfAdicObsCont = class;
   TNfeSefazInfAdicObsContList = class;
   TNfeSefazInfAdicObsFisco = class;
@@ -906,8 +976,22 @@ type
   TDfeCartaCorrecao = class;
   TDfePedidoInutilizacao = class;
   TDfeInutilizacao = class;
-  TDfeEventoList = class;
-  TDfeEventoListagem = class;
+  TNfeEventoCancelamento = class;
+  TNfeEventoItem = class;
+  TNfeEventoItemList = class;
+  TNfeEventoItens = class;
+  TNfeEventoPrevisaoEntrega = class;
+  TNfeEventoInsucessoEntrega = class;
+  TNfeEventoProrrogacaoItem = class;
+  TNfeEventoProrrogacaoItemList = class;
+  TNfeEventoProrrogacao = class;
+  TNfeEventoComprovanteEntrega = class;
+  TNfeEventoAtorInteressado = class;
+  TNfeEventoVinculacaoPagamento = class;
+  TNfeEventoConciliacaoPagamento = class;
+  TNfeEventoConciliacaoPagamentoList = class;
+  TNfeEventoConciliacao = class;
+  TNfePedidoEvento = class;
   TNfcePedidoCancelamento = class;
   TCnpjNaturezaJuridica = class;
   TCnpjPorteEmpresa = class;
@@ -1692,10 +1776,54 @@ type
     /// <summary>
     /// Chave de acesso do documento fiscal anterior.
     /// Deverá ser informado para tpOperGov 2 e 3 e vedado para os tipos 1 e 4.
-    /// No caso do toOperGov 2 aceitará apenas uma chave referenciada, no tipo 3 poderá aceitar múltiplas chaves
+    /// No caso do tpOperGov 2 aceitará apenas uma chave referenciada, no tipo 3 poderá aceitar múltiplas chaves
     /// Obs: a chave de acesso deverá ser de um emitente com o mesmo CNPJ base.
     /// </summary>
     property refDFeAnt: stringList read FrefDFeAnt write SetrefDFeAnt;
+  end;
+  
+  /// <summary>
+  /// Grupo de antecipação de pagamento.
+  /// Informado para abater as parcelas de antecipação de
+  /// pagamento, conforme Art. 10. § 4º.
+  /// </summary>
+  TCteOsSefazGPagAntecipadoOS = class
+  private
+    FchDFePagAnt: string;
+    FchDFePagAntHasValue: Boolean;
+    FchCTePagAnt: string;
+    FchCTePagAntHasValue: Boolean;
+    procedure SetchDFePagAnt(const Value: string);
+    procedure SetchCTePagAnt(const Value: string);
+  public
+    /// <summary>
+    /// Chave de acesso do CTe de antecipação de pagamento.
+    /// Referência a CTe emitido anteriormente, referente a pagamento antecipado.
+    /// </summary>
+    property chDFePagAnt: string read FchDFePagAnt write SetchDFePagAnt;
+    property chDFePagAntHasValue: Boolean read FchDFePagAntHasValue write FchDFePagAntHasValue;
+    /// <summary>
+    /// `Deprecated`
+    /// 
+    /// **Campo depreciado**.
+    /// 
+    /// *Utilize `chDFePagAnt`*.
+    /// </summary>
+    property chCTePagAnt: string read FchCTePagAnt write SetchCTePagAnt;
+    property chCTePagAntHasValue: Boolean read FchCTePagAntHasValue write FchCTePagAntHasValue;
+  end;
+  
+  /// <summary>
+  /// Grupo de informações de multa e juros.
+  /// </summary>
+  TCteOsSefazGMultaJurosOS = class
+  private
+    FchCTeRef: string;
+  public
+    /// <summary>
+    /// Chave de acesso do CTe Referenciado para cobrar multa e juros.
+    /// </summary>
+    property chCTeRef: string read FchCTeRef write FchCTeRef;
   end;
   
   /// <summary>
@@ -1746,6 +1874,10 @@ type
     FxJust: string;
     FxJustHasValue: Boolean;
     FgCompraGov: TCteOsSefazCompraGovReduzidoOS;
+    FtpPagAnt: Integer;
+    FtpPagAntHasValue: Boolean;
+    FgPagAntecipado: TCteOsSefazGPagAntecipadoOS;
+    FgMultaJuros: TCteOsSefazGMultaJurosOS;
     procedure SetcCT(const Value: string);
     procedure Setmod(const Value: Integer);
     procedure SetcDV(const Value: Integer);
@@ -1760,6 +1892,9 @@ type
     procedure SetdhCont(const Value: TDateTime);
     procedure SetxJust(const Value: string);
     procedure SetgCompraGov(const Value: TCteOsSefazCompraGovReduzidoOS);
+    procedure SettpPagAnt(const Value: Integer);
+    procedure SetgPagAntecipado(const Value: TCteOsSefazGPagAntecipadoOS);
+    procedure SetgMultaJuros(const Value: TCteOsSefazGMultaJurosOS);
   public
     destructor Destroy; override;
     /// <summary>
@@ -1813,7 +1948,7 @@ type
     /// Forma de emissão do CT-e.
     /// Preencher com:
     /// * 1 - Normal
-    /// * 5 - Contingência FSDA
+    /// * 2 - Contingência Offline
     /// * 7 - Autorização pela SVC-RS
     /// * 8 - Autorização pela SVC-SP
     /// </summary>
@@ -1940,6 +2075,17 @@ type
     property xJust: string read FxJust write SetxJust;
     property xJustHasValue: Boolean read FxJustHasValue write FxJustHasValue;
     property gCompraGov: TCteOsSefazCompraGovReduzidoOS read FgCompraGov write SetgCompraGov;
+    /// <summary>
+    /// Tipo Pagamento ou Pagamento Antecipado.
+    /// Informar:
+    /// * 1 - Pagamento Antecipado
+    /// * 3 - Fornecimento com pagamento realizado anteriormente
+    /// Este campo é opcional e apenas deve ser informado quando pagamento que ocorre antes da prestação do serviço e na DFe de fornecimento associada a esses pagamentos, demais hipóteses de prestação de serviço sem antecipação não devem preencher.
+    /// </summary>
+    property tpPagAnt: Integer read FtpPagAnt write SettpPagAnt;
+    property tpPagAntHasValue: Boolean read FtpPagAntHasValue write FtpPagAntHasValue;
+    property gPagAntecipado: TCteOsSefazGPagAntecipadoOS read FgPagAntecipado write SetgPagAntecipado;
+    property gMultaJuros: TCteOsSefazGMultaJurosOS read FgMultaJuros write SetgMultaJuros;
   end;
   
   /// <summary>
@@ -2165,6 +2311,8 @@ type
     FCRTHasValue: Boolean;
     FISUFEmit: string;
     FISUFEmitHasValue: Boolean;
+    FtpRegimeIBSCBS: Integer;
+    FtpRegimeIBSCBSHasValue: Boolean;
     procedure SetCNPJ(const Value: string);
     procedure SetIE(const Value: string);
     procedure SetIEST(const Value: string);
@@ -2173,6 +2321,7 @@ type
     procedure SetenderEmit(const Value: TCteOsSefazEndeEmiOS);
     procedure SetCRT(const Value: Integer);
     procedure SetISUFEmit(const Value: string);
+    procedure SettpRegimeIBSCBS(const Value: Integer);
   public
     destructor Destroy; override;
     /// <summary>
@@ -2227,6 +2376,15 @@ type
     /// </summary>
     property ISUFEmit: string read FISUFEmit write SetISUFEmit;
     property ISUFEmitHasValue: Boolean read FISUFEmitHasValue write FISUFEmitHasValue;
+    /// <summary>
+    /// Tipo de Regime de Apuração do IBS e da CBS.
+    /// * 1 - Contribuinte do Simples Nacional (CRT=1 ou 2) com opção pelo regime regular do IBS e da CBS
+    /// * 2 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”1 - Simples Nacional” sem regime regular do IBS e da CBS
+    /// * 3 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”2-Simples Nacional, excesso sublimite de receita bruta” sem regime regular do IBS e da CBS
+    /// * 4 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo Simples Nacional (CRT=1 ou 2), com regime regular do IBS e da CBS
+    /// </summary>
+    property tpRegimeIBSCBS: Integer read FtpRegimeIBSCBS write SettpRegimeIBSCBS;
+    property tpRegimeIBSCBSHasValue: Boolean read FtpRegimeIBSCBSHasValue write FtpRegimeIBSCBSHasValue;
   end;
   
   /// <summary>
@@ -2403,16 +2561,23 @@ type
   TCteOsSefazVPrestOS = class
   private
     FvTPrest: Double;
+    FvTPrestLiq: Double;
+    FvTPrestLiqHasValue: Boolean;
     FvRec: Double;
     FComp: TCteOsSefazCompOSList;
+    procedure SetvTPrestLiq(const Value: Double);
     procedure SetComp(const Value: TCteOsSefazCompOSList);
   public
     destructor Destroy; override;
     /// <summary>
     /// Valor Total da Prestação do Serviço.
-    /// Pode conter zeros quando o CT-e for de complemento de ICMS.
     /// </summary>
     property vTPrest: Double read FvTPrest write FvTPrest;
+    /// <summary>
+    /// Valor Líquido da Prestação SEM tributos.
+    /// </summary>
+    property vTPrestLiq: Double read FvTPrestLiq write SetvTPrestLiq;
+    property vTPrestLiqHasValue: Boolean read FvTPrestLiqHasValue write FvTPrestLiqHasValue;
     /// <summary>
     /// Valor a Receber.
     /// </summary>
@@ -2670,6 +2835,22 @@ type
   end;
   
   /// <summary>
+  /// Grupo utilizado exclusivamente na determinação da BC de IBS e CBS em cenários específicos de pagamento antecipado.
+  /// informar nas hipóteses:
+  /// * tpPagAnt = 1 - Pagamento Antecipado.
+  /// </summary>
+  TCteOsSefazGICMSPrevistoPagtoAntecipOS = class
+  private
+    FvICMSPrevisto: Double;
+  public
+    /// <summary>
+    /// Valor do ICMS a incidir no momento do fornecimento futuro.
+    /// Observação: Em cenários onde não há valor de ICMS devido, informar 0.
+    /// </summary>
+    property vICMSPrevisto: Double read FvICMSPrevisto write FvICMSPrevisto;
+  end;
+  
+  /// <summary>
   /// Informações relativas ao ICMS.
   /// </summary>
   TCteOsSefazImpOS = class
@@ -2680,12 +2861,14 @@ type
     FICMS90: TCteOsSefazICMS90OS;
     FICMSOutraUF: TCteOsSefazICMSOutraUFOS;
     FICMSSN: TCteOsSefazICMSSNOS;
+    FgICMSPrevistoPagtoAntecip: TCteOsSefazGICMSPrevistoPagtoAntecipOS;
     procedure SetICMS00(const Value: TCteOsSefazICMS00OS);
     procedure SetICMS20(const Value: TCteOsSefazICMS20OS);
     procedure SetICMS45(const Value: TCteOsSefazICMS45OS);
     procedure SetICMS90(const Value: TCteOsSefazICMS90OS);
     procedure SetICMSOutraUF(const Value: TCteOsSefazICMSOutraUFOS);
     procedure SetICMSSN(const Value: TCteOsSefazICMSSNOS);
+    procedure SetgICMSPrevistoPagtoAntecip(const Value: TCteOsSefazGICMSPrevistoPagtoAntecipOS);
   public
     destructor Destroy; override;
     property ICMS00: TCteOsSefazICMS00OS read FICMS00 write SetICMS00;
@@ -2694,6 +2877,7 @@ type
     property ICMS90: TCteOsSefazICMS90OS read FICMS90 write SetICMS90;
     property ICMSOutraUF: TCteOsSefazICMSOutraUFOS read FICMSOutraUF write SetICMSOutraUF;
     property ICMSSN: TCteOsSefazICMSSNOS read FICMSSN write SetICMSSN;
+    property gICMSPrevistoPagtoAntecip: TCteOsSefazGICMSPrevistoPagtoAntecipOS read FgICMSPrevistoPagtoAntecip write SetgICMSPrevistoPagtoAntecip;
   end;
   
   /// <summary>
@@ -2826,7 +3010,7 @@ type
     property pDevTrib: Double read FpDevTrib write SetpDevTrib;
     property pDevTribHasValue: Boolean read FpDevTribHasValue write FpDevTribHasValue;
     /// <summary>
-    /// Valor do tributo devolvido. (“cashback” de desconto na própria Nota Fiscal / Fatura).
+    /// Valor do tributo devolvido ("cashback" de desconto na própria Nota Fiscal / Fatura).
     /// </summary>
     property vDevTrib: Double read FvDevTrib write FvDevTrib;
   end;
@@ -3083,6 +3267,54 @@ type
   end;
   
   /// <summary>
+  /// Tributação SN do IBS.
+  /// </summary>
+  TCteOsSefazGIBSSNOS = class
+  private
+    FpIBSSN: Double;
+    FvIBSSN: Double;
+  public
+    /// <summary>
+    /// Aliquota do IBS SN.
+    /// </summary>
+    property pIBSSN: Double read FpIBSSN write FpIBSSN;
+    /// <summary>
+    /// Valor do IBS SN.
+    /// </summary>
+    property vIBSSN: Double read FvIBSSN write FvIBSSN;
+  end;
+  
+  /// <summary>
+  /// Tributação SN do CBS.
+  /// </summary>
+  TCteOsSefazGCBSSNOS = class
+  private
+    FpCBSSN: Double;
+    FvCBSSN: Double;
+  public
+    /// <summary>
+    /// Aliquota do CBS SN.
+    /// </summary>
+    property pCBSSN: Double read FpCBSSN write FpCBSSN;
+    /// <summary>
+    /// Valor do CBS SN.
+    /// </summary>
+    property vCBSSN: Double read FvCBSSN write FvCBSSN;
+  end;
+  
+  TCteOsSefazTribSNOS = class
+  private
+    FgIBSSN: TCteOsSefazGIBSSNOS;
+    FgCBSSN: TCteOsSefazGCBSSNOS;
+    procedure SetgIBSSN(const Value: TCteOsSefazGIBSSNOS);
+    procedure SetgCBSSN(const Value: TCteOsSefazGCBSSNOS);
+  public
+    destructor Destroy; override;
+    property gIBSSN: TCteOsSefazGIBSSNOS read FgIBSSN write SetgIBSSN;
+    property gCBSSN: TCteOsSefazGCBSSNOS read FgCBSSN write SetgCBSSN;
+  end;
+  
+  /// <summary>
   /// Informado conforme indicador no cClassTrib.
   /// </summary>
   TCteOsSefazEstornoCredOS = class
@@ -3111,10 +3343,12 @@ type
     FindDoacao: Integer;
     FindDoacaoHasValue: Boolean;
     FgIBSCBS: TCteOsSefazCIBSOS;
+    FgTribSN: TCteOsSefazTribSNOS;
     FgEstornoCred: TCteOsSefazEstornoCredOS;
     procedure SetcClassTrib(const Value: string);
     procedure SetindDoacao(const Value: Integer);
     procedure SetgIBSCBS(const Value: TCteOsSefazCIBSOS);
+    procedure SetgTribSN(const Value: TCteOsSefazTribSNOS);
     procedure SetgEstornoCred(const Value: TCteOsSefazEstornoCredOS);
   public
     destructor Destroy; override;
@@ -3127,6 +3361,7 @@ type
     property indDoacao: Integer read FindDoacao write SetindDoacao;
     property indDoacaoHasValue: Boolean read FindDoacaoHasValue write FindDoacaoHasValue;
     property gIBSCBS: TCteOsSefazCIBSOS read FgIBSCBS write SetgIBSCBS;
+    property gTribSN: TCteOsSefazTribSNOS read FgTribSN write SetgTribSN;
     property gEstornoCred: TCteOsSefazEstornoCredOS read FgEstornoCred write SetgEstornoCred;
   end;
   
@@ -3171,8 +3406,7 @@ type
     property infTribFed: TCteOsSefazInfTribFedOS read FinfTribFed write SetinfTribFed;
     property IBSCBS: TCteOsSefazTribCTeOS read FIBSCBS write SetIBSCBS;
     /// <summary>
-    /// Valor total do documento fiscal
-    /// (vTPrest + total do IBS + total da CBS).
+    /// Valor total do documento fiscal (vTPrest + IBS + CBS).
     /// </summary>
     property vTotDFe: Double read FvTotDFe write SetvTotDFe;
     property vTotDFeHasValue: Boolean read FvTotDFeHasValue write FvTotDFeHasValue;
@@ -3198,7 +3432,7 @@ type
     /// </summary>
     property idTransacao: string read FidTransacao write FidTransacao;
     /// <summary>
-    /// (Meio de pagamento utilizado (ver IT DFe 2026.001).
+    /// Código do meio de pagamento (ver IT DFe 2026.001).
     /// </summary>
     property tpMeioPgto: string read FtpMeioPgto write FtpMeioPgto;
     /// <summary>
@@ -3207,7 +3441,7 @@ type
     /// </summary>
     property CNPJReceb: string read FCNPJReceb write FCNPJReceb;
     /// <summary>
-    /// CNPJ base da instituição financeira.
+    /// CNPJ base da instituição financeira ou de pagamento.
     /// Informar zeros não significativos.
     /// </summary>
     property CNPJBasePSP: string read FCNPJBasePSP write FCNPJBasePSP;
@@ -3848,22 +4082,6 @@ type
   end;
   
   /// <summary>
-  /// Grupo de antecipação de pagamento.
-  /// Informado para abater as parcelas de antecipação de
-  /// pagamento, conforme Art. 10. § 4º.
-  /// </summary>
-  TCteOsSefazGPagAntecipadoOS = class
-  private
-    FchCTePagAnt: string;
-  public
-    /// <summary>
-    /// Chave de acesso do CTe de antecipação de pagamento.
-    /// Referência a CTe emitido anteriormente, referente a pagamento antecipado.
-    /// </summary>
-    property chCTePagAnt: string read FchCTePagAnt write FchCTePagAnt;
-  end;
-  
-  /// <summary>
   /// Informações do CT-e Outros Serviços.
   /// </summary>
   TCteOsSefazInfCteOS = class
@@ -3927,11 +4145,11 @@ type
     property autXML: TCteOsSefazAutXMLOSList read FautXML write SetautXML;
     property infRespTec: TCteOsSefazRespTecOS read FinfRespTec write SetinfRespTec;
     /// <summary>
-    /// Tipo Pagamento ou Pagamento Antecipado.
-    /// Informar:
-    /// * 1 - Pagamento Antecipado
-    /// * 3 - Fornecimento com pagamento realizado anteriormente
-    /// Este campo é opcional e apenas deve ser informado quando pagamento que ocorre antes da prestação do serviço e na DFe de fornecimento associada a esses pagamentos, demais hipóteses de prestação de serviço sem antecipação não devem preencher.
+    /// `Deprecated`
+    /// 
+    /// **Propriedade depreciada**.
+    /// 
+    /// *Utilize `ide.tpPagAnt`*.
     /// </summary>
     property tpPagAnt: Integer read FtpPagAnt write SettpPagAnt;
     property tpPagAntHasValue: Boolean read FtpPagAntHasValue write FtpPagAntHasValue;
@@ -3982,6 +4200,33 @@ type
     property referenciaHasValue: Boolean read FreferenciaHasValue write FreferenciaHasValue;
   end;
   
+  /// <summary>
+  /// Mensagem (alerta) da SEFAZ retornada no protocolo de autorização (par cMsg/xMsg).
+  /// </summary>
+  TDfeAlerta = class
+  private
+    Fcodigo: Integer;
+    FcodigoHasValue: Boolean;
+    Fmensagem: string;
+    FmensagemHasValue: Boolean;
+    procedure Setcodigo(const Value: Integer);
+    procedure Setmensagem(const Value: string);
+  public
+    /// <summary>
+    /// Código da mensagem (cMsg).
+    /// </summary>
+    property codigo: Integer read Fcodigo write Setcodigo;
+    property codigoHasValue: Boolean read FcodigoHasValue write FcodigoHasValue;
+    /// <summary>
+    /// Mensagem da SEFAZ para o emissor (xMsg).
+    /// </summary>
+    property mensagem: string read Fmensagem write Setmensagem;
+    property mensagemHasValue: Boolean read FmensagemHasValue write FmensagemHasValue;
+  end;
+  
+  TDfeAlertaList = class(TObjectList<TDfeAlerta>)
+  end;
+  
   TDfeAutorEvento = class
   private
     Fcpf_cnpj: string;
@@ -3999,6 +4244,7 @@ type
   private
     Fdigest_value: string;
     Fdigest_valueHasValue: Boolean;
+    Falertas: TDfeAlertaList;
     Fid: string;
     FidHasValue: Boolean;
     Fambiente: string;
@@ -4027,6 +4273,7 @@ type
     Ftipo_evento: string;
     Ftipo_eventoHasValue: Boolean;
     procedure Setdigest_value(const Value: string);
+    procedure Setalertas(const Value: TDfeAlertaList);
     procedure Setid(const Value: string);
     procedure Setambiente(const Value: string);
     procedure Setstatus(const Value: string);
@@ -4048,6 +4295,16 @@ type
     /// </summary>
     property digest_value: string read Fdigest_value write Setdigest_value;
     property digest_valueHasValue: Boolean read Fdigest_valueHasValue write Fdigest_valueHasValue;
+    /// <summary>
+    /// Lista de mensagens (alertas) da SEFAZ retornadas no protocolo de autorização.
+    /// 
+    /// A partir da NT 2026.002 o protocolo da NF-e/NFC-e pode trazer até 5 pares
+    /// cMsg/xMsg, por exemplo quando o uso é autorizado com alerta (`codigo_status` 120).
+    /// Os campos `codigo_mensagem` e `mensagem` continuam trazendo apenas o primeiro par.
+    /// 
+    /// Omitido quando o protocolo não traz mensagens.
+    /// </summary>
+    property alertas: TDfeAlertaList read Falertas write Setalertas;
     /// <summary>
     /// ID único gerado pela API para este evento.
     /// </summary>
@@ -4108,7 +4365,8 @@ type
     property codigo_mensagem: Integer read Fcodigo_mensagem write Setcodigo_mensagem;
     property codigo_mensagemHasValue: Boolean read Fcodigo_mensagemHasValue write Fcodigo_mensagemHasValue;
     /// <summary>
-    /// Mensagem da SEFAZ para o emissor.
+    /// Mensagem da SEFAZ para o emissor ou, na inutilização, aviso da API (ex.: serviço
+    /// de inutilização desativado pela SEFAZ na UF do emitente).
     /// </summary>
     property mensagem: string read Fmensagem write Setmensagem;
     property mensagemHasValue: Boolean read FmensagemHasValue write FmensagemHasValue;
@@ -4359,7 +4617,8 @@ type
     property codigo_mensagem: Integer read Fcodigo_mensagem write Setcodigo_mensagem;
     property codigo_mensagemHasValue: Boolean read Fcodigo_mensagemHasValue write Fcodigo_mensagemHasValue;
     /// <summary>
-    /// Mensagem da SEFAZ para o emissor.
+    /// Mensagem da SEFAZ para o emissor ou, na inutilização, aviso da API (ex.: serviço
+    /// de inutilização desativado pela SEFAZ na UF do emitente).
     /// </summary>
     property mensagem: string read Fmensagem write Setmensagem;
     property mensagemHasValue: Boolean read FmensagemHasValue write FmensagemHasValue;
@@ -4524,12 +4783,195 @@ type
     property codigo_mensagem: Integer read Fcodigo_mensagem write Setcodigo_mensagem;
     property codigo_mensagemHasValue: Boolean read Fcodigo_mensagemHasValue write Fcodigo_mensagemHasValue;
     /// <summary>
-    /// Mensagem da SEFAZ para o emissor.
+    /// Mensagem da SEFAZ para o emissor ou, na inutilização, aviso da API (ex.: serviço
+    /// de inutilização desativado pela SEFAZ na UF do emitente).
     /// </summary>
     property mensagem: string read Fmensagem write Setmensagem;
     property mensagemHasValue: Boolean read FmensagemHasValue write FmensagemHasValue;
     property tipo_evento: string read Ftipo_evento write Settipo_evento;
     property tipo_eventoHasValue: Boolean read Ftipo_eventoHasValue write Ftipo_eventoHasValue;
+  end;
+  
+  TCteOsEventoGtvEspecie = class
+  private
+    Ftipo: Integer;
+    Fvalor: Double;
+    FvalorHasValue: Boolean;
+    procedure Setvalor(const Value: Double);
+  public
+    /// <summary>
+    /// Tipo da espécie transportada (tag `tpEspecie`):
+    /// * `1` - Numerário
+    /// * `2` - Cheque
+    /// * `3` - Moeda
+    /// * `4` - Outros
+    /// </summary>
+    property tipo: Integer read Ftipo write Ftipo;
+    /// <summary>
+    /// Valor transportado na espécie indicada (tag `vEspecie`).
+    /// </summary>
+    property valor: Double read Fvalor write Setvalor;
+    property valorHasValue: Boolean read FvalorHasValue write FvalorHasValue;
+  end;
+  
+  TCteOsEventoGtvEspecieList = class(TObjectList<TCteOsEventoGtvEspecie>)
+  end;
+  
+  TCteOsEventoGtvParticipante = class
+  private
+    Fcpf_cnpj: string;
+    Finscricao_estadual: string;
+    Finscricao_estadualHasValue: Boolean;
+    Fuf: string;
+    Fnome: string;
+    procedure Setinscricao_estadual(const Value: string);
+  public
+    /// <summary>
+    /// CPF ou CNPJ (somente números). Para empresa não estabelecida no Brasil, informe o CNPJ com zeros.
+    /// </summary>
+    property cpf_cnpj: string read Fcpf_cnpj write Fcpf_cnpj;
+    /// <summary>
+    /// Inscrição estadual, ou `ISENTO`. Não informe se não for contribuinte do ICMS.
+    /// </summary>
+    property inscricao_estadual: string read Finscricao_estadual write Setinscricao_estadual;
+    property inscricao_estadualHasValue: Boolean read Finscricao_estadualHasValue write Finscricao_estadualHasValue;
+    /// <summary>
+    /// Sigla da UF. Informe `EX` para operações com o exterior.
+    /// </summary>
+    property uf: string read Fuf write Fuf;
+    /// <summary>
+    /// Razão social ou nome.
+    /// </summary>
+    property nome: string read Fnome write Fnome;
+  end;
+  
+  TCteOsEventoGtvDocumento = class
+  private
+    Fnumero: string;
+    Fid: string;
+    Fserie: string;
+    FserieHasValue: Boolean;
+    Fsubserie: string;
+    FsubserieHasValue: Boolean;
+    Fdata_emissao: TDate;
+    Fdigito_verificador: string;
+    Fquantidade_volumes: Double;
+    Fespecies: TCteOsEventoGtvEspecieList;
+    Fremetente: TCteOsEventoGtvParticipante;
+    Fdestinatario: TCteOsEventoGtvParticipante;
+    Fplaca: string;
+    FplacaHasValue: Boolean;
+    Fuf_veiculo: string;
+    Fuf_veiculoHasValue: Boolean;
+    Frntrc: string;
+    FrntrcHasValue: Boolean;
+    procedure Setserie(const Value: string);
+    procedure Setsubserie(const Value: string);
+    procedure Setespecies(const Value: TCteOsEventoGtvEspecieList);
+    procedure Setremetente(const Value: TCteOsEventoGtvParticipante);
+    procedure Setdestinatario(const Value: TCteOsEventoGtvParticipante);
+    procedure Setplaca(const Value: string);
+    procedure Setuf_veiculo(const Value: string);
+    procedure Setrntrc(const Value: string);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    /// <summary>
+    /// Número da GTV (tag `nDoc`).
+    /// </summary>
+    property numero: string read Fnumero write Fnumero;
+    /// <summary>
+    /// Identificador para diferenciar GTV de mesmo número: número da AIDF ou identificador interno da empresa (tag `id`).
+    /// </summary>
+    property id: string read Fid write Fid;
+    /// <summary>
+    /// Série (tag `serie`).
+    /// </summary>
+    property serie: string read Fserie write Setserie;
+    property serieHasValue: Boolean read FserieHasValue write FserieHasValue;
+    /// <summary>
+    /// Subsérie (tag `subserie`).
+    /// </summary>
+    property subserie: string read Fsubserie write Setsubserie;
+    property subserieHasValue: Boolean read FsubserieHasValue write FsubserieHasValue;
+    /// <summary>
+    /// Data de emissão (tag `dEmi`).
+    /// </summary>
+    property data_emissao: TDate read Fdata_emissao write Fdata_emissao;
+    /// <summary>
+    /// Dígito verificador (tag `nDV`).
+    /// </summary>
+    property digito_verificador: string read Fdigito_verificador write Fdigito_verificador;
+    /// <summary>
+    /// Quantidade de volumes ou malotes (tag `qCarga`).
+    /// </summary>
+    property quantidade_volumes: Double read Fquantidade_volumes write Fquantidade_volumes;
+    /// <summary>
+    /// Espécies transportadas (grupo `infEspecie`).
+    /// </summary>
+    property especies: TCteOsEventoGtvEspecieList read Fespecies write Setespecies;
+    /// <summary>
+    /// Remetente da GTV (grupo `rem`).
+    /// </summary>
+    property remetente: TCteOsEventoGtvParticipante read Fremetente write Setremetente;
+    /// <summary>
+    /// Destinatário da GTV (grupo `dest`).
+    /// </summary>
+    property destinatario: TCteOsEventoGtvParticipante read Fdestinatario write Setdestinatario;
+    /// <summary>
+    /// Placa do veículo (tag `placa`).
+    /// </summary>
+    property placa: string read Fplaca write Setplaca;
+    property placaHasValue: Boolean read FplacaHasValue write FplacaHasValue;
+    /// <summary>
+    /// UF em que o veículo está licenciado (tag `UF`).
+    /// </summary>
+    property uf_veiculo: string read Fuf_veiculo write Setuf_veiculo;
+    property uf_veiculoHasValue: Boolean read Fuf_veiculoHasValue write Fuf_veiculoHasValue;
+    /// <summary>
+    /// RNTRC do transportador: 8 dígitos ou `ISENTO` (tag `RNTRC`).
+    /// </summary>
+    property rntrc: string read Frntrc write Setrntrc;
+    property rntrcHasValue: Boolean read FrntrcHasValue write FrntrcHasValue;
+  end;
+  
+  TCteOsEventoGtvDocumentoList = class(TObjectList<TCteOsEventoGtvDocumento>)
+  end;
+  
+  TCteOsEventoGtv = class
+  private
+    Fdocumentos: TCteOsEventoGtvDocumentoList;
+    procedure Setdocumentos(const Value: TCteOsEventoGtvDocumentoList);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    /// <summary>
+    /// GTV vinculadas ao CT-e OS (grupo `infGTV`).
+    /// </summary>
+    property documentos: TCteOsEventoGtvDocumentoList read Fdocumentos write Setdocumentos;
+  end;
+  
+  /// <summary>
+  /// Pedido de registro de evento do CT-e OS.
+  /// 
+  /// Informe o código do evento em `tipo_evento` e preencha **somente** o grupo correspondente a ele.
+  /// </summary>
+  TCteOsPedidoEvento = class
+  private
+    Ftipo_evento: string;
+    Fgtv: TCteOsEventoGtv;
+    procedure Setgtv(const Value: TCteOsEventoGtv);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Código do evento (tag `tpEvento`):
+    /// * `110170` - Informações da GTV (grupo `gtv`)
+    /// </summary>
+    property tipo_evento: string read Ftipo_evento write Ftipo_evento;
+    /// <summary>
+    /// Informações das GTV. Utilizado no evento `110170`.
+    /// </summary>
+    property gtv: TCteOsEventoGtv read Fgtv write Setgtv;
   end;
   
   TDfeEvento = class
@@ -4637,7 +5079,8 @@ type
     property codigo_mensagem: Integer read Fcodigo_mensagem write Setcodigo_mensagem;
     property codigo_mensagemHasValue: Boolean read Fcodigo_mensagemHasValue write Fcodigo_mensagemHasValue;
     /// <summary>
-    /// Mensagem da SEFAZ para o emissor.
+    /// Mensagem da SEFAZ para o emissor ou, na inutilização, aviso da API (ex.: serviço
+    /// de inutilização desativado pela SEFAZ na UF do emitente).
     /// </summary>
     property mensagem: string read Fmensagem write Setmensagem;
     property mensagemHasValue: Boolean read FmensagemHasValue write FmensagemHasValue;
@@ -5078,6 +5521,76 @@ type
   end;
   
   /// <summary>
+  /// Grupo de informações relativas ao Destinatário.
+  /// </summary>
+  TRTCInfoDest = class
+  private
+    FCNPJ: string;
+    FCNPJHasValue: Boolean;
+    FCPF: string;
+    FCPFHasValue: Boolean;
+    FNIF: string;
+    FNIFHasValue: Boolean;
+    FcNaoNIF: Integer;
+    FcNaoNIFHasValue: Boolean;
+    FxNome: string;
+    Fend: TEndereco;
+    Ffone: string;
+    FfoneHasValue: Boolean;
+    Femail: string;
+    FemailHasValue: Boolean;
+    procedure SetCNPJ(const Value: string);
+    procedure SetCPF(const Value: string);
+    procedure SetNIF(const Value: string);
+    procedure SetcNaoNIF(const Value: Integer);
+    procedure Setend(const Value: TEndereco);
+    procedure Setfone(const Value: string);
+    procedure Setemail(const Value: string);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Número da inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ) do Destinatário do serviço.
+    /// </summary>
+    property CNPJ: string read FCNPJ write SetCNPJ;
+    property CNPJHasValue: Boolean read FCNPJHasValue write FCNPJHasValue;
+    /// <summary>
+    /// Número da inscrição no Cadastro de Pessoa Física (CPF) do Destinatário do serviço.
+    /// </summary>
+    property CPF: string read FCPF write SetCPF;
+    property CPFHasValue: Boolean read FCPFHasValue write FCPFHasValue;
+    /// <summary>
+    /// Número de Identificação Fiscal fornecido por órgão de administração tributária no exterior.
+    /// </summary>
+    property NIF: string read FNIF write SetNIF;
+    property NIFHasValue: Boolean read FNIFHasValue write FNIFHasValue;
+    /// <summary>
+    /// Motivo para não informação do NIF:
+    /// * 0 - Não informado na nota de origem
+    /// * 1 - Dispensado do NIF
+    /// * 2 - Não exigência do NIF
+    /// </summary>
+    property cNaoNIF: Integer read FcNaoNIF write SetcNaoNIF;
+    property cNaoNIFHasValue: Boolean read FcNaoNIFHasValue write FcNaoNIFHasValue;
+    /// <summary>
+    /// Nome / Nome Empresarial do do Destinatário do serviço.
+    /// </summary>
+    property xNome: string read FxNome write FxNome;
+    property &end: TEndereco read Fend write Setend;
+    /// <summary>
+    /// Número do telefone do Destinatário do serviço
+    /// (Preencher com o Código DDD + número do telefone. Nas operações com exterior é permitido informar o
+    /// código do país + código da localidade + número do telefone).
+    /// </summary>
+    property fone: string read Ffone write Setfone;
+    property foneHasValue: Boolean read FfoneHasValue write FfoneHasValue;
+    /// <summary>
+    /// * E-mail do Destinatário do serviço
+    /// </summary>
+    property email: string read Femail write Setemail;
+    property emailHasValue: Boolean read FemailHasValue write FemailHasValue;
+  end;
+  
+  /// <summary>
   /// Grupo de informações do DPS relativas ao Intermediário de Serviços.
   /// </summary>
   TInfoIntermediario = class
@@ -5284,17 +5797,34 @@ type
     FmdPrestacao: Integer;
     FvincPrest: Integer;
     FtpMoeda: string;
+    FnFatura: string;
+    FnFaturaHasValue: Boolean;
+    FvFatura: Double;
+    FvFaturaHasValue: Boolean;
     FvServMoeda: Double;
+    FvServMoedaHasValue: Boolean;
     FmecAFComexP: string;
     FmecAFComexT: string;
     FmovTempBens: Integer;
+    FnDUIMP: string;
+    FnDUIMPHasValue: Boolean;
+    FnDUE: string;
+    FnDUEHasValue: Boolean;
     FnDI: string;
     FnDIHasValue: Boolean;
     FnRE: string;
     FnREHasValue: Boolean;
     Fmdic: Integer;
+    FnContCambio: string;
+    FnContCambioHasValue: Boolean;
+    procedure SetnFatura(const Value: string);
+    procedure SetvFatura(const Value: Double);
+    procedure SetvServMoeda(const Value: Double);
+    procedure SetnDUIMP(const Value: string);
+    procedure SetnDUE(const Value: string);
     procedure SetnDI(const Value: string);
     procedure SetnRE(const Value: string);
+    procedure SetnContCambio(const Value: string);
   public
     /// <summary>
     /// Modo de Prestação:
@@ -5322,9 +5852,27 @@ type
     /// </summary>
     property tpMoeda: string read FtpMoeda write FtpMoeda;
     /// <summary>
+    /// Número da identificação da fatura de serviços ou do documento que comprove a transação (DECRETO Nº 12.955, DE 29 DE ABRIL DE 2026, Art. 74 § 1º ).
+    /// *Disponível a partir da NT 009 (leiaute 009.1.01).*
+    /// </summary>
+    property nFatura: string read FnFatura write SetnFatura;
+    property nFaturaHasValue: Boolean read FnFaturaHasValue write FnFaturaHasValue;
+    /// <summary>
+    /// Valor total da fatura de serviços ou do documento que comprove a transação, expresso na moeda identificada em tpMoeda (DECRETO Nº 12.955, DE 29 DE ABRIL DE 2026, Art. 74, §1º).
+    /// *Disponível a partir da NT 009 (leiaute 009.1.01).*
+    /// </summary>
+    property vFatura: Double read FvFatura write SetvFatura;
+    property vFaturaHasValue: Boolean read FvFaturaHasValue write FvFaturaHasValue;
+    /// <summary>
+    /// `Deprecated`
+    /// 
+    /// **Propriedade depreciada** a partir da NT 009 (leiaute 009.1.01).
+    /// 
+    /// *Utilize `serv.comExt.vFatura`*.
     /// Valor do serviço prestado expresso em moeda estrangeira especificada em tpmoeda.
     /// </summary>
-    property vServMoeda: Double read FvServMoeda write FvServMoeda;
+    property vServMoeda: Double read FvServMoeda write SetvServMoeda;
+    property vServMoedaHasValue: Boolean read FvServMoedaHasValue write FvServMoedaHasValue;
     /// <summary>
     /// Mecanismo de apoio/fomento ao Comércio Exterior utilizado pelo prestador do serviço:
     /// * 00 - Desconhecido (tipo não informado na nota de origem)
@@ -5378,11 +5926,33 @@ type
     /// </summary>
     property movTempBens: Integer read FmovTempBens write FmovTempBens;
     /// <summary>
+    /// Número da Declaração Única de Importação (DUIMP).
+    /// *Disponível a partir da NT 009 (leiaute 009.1.01).*
+    /// </summary>
+    property nDUIMP: string read FnDUIMP write SetnDUIMP;
+    property nDUIMPHasValue: Boolean read FnDUIMPHasValue write FnDUIMPHasValue;
+    /// <summary>
+    /// Número da Declaração Única de Exportação (DU-E).
+    /// *Disponível a partir da NT 009 (leiaute 009.1.01).*
+    /// </summary>
+    property nDUE: string read FnDUE write SetnDUE;
+    property nDUEHasValue: Boolean read FnDUEHasValue write FnDUEHasValue;
+    /// <summary>
+    /// `Deprecated`
+    /// 
+    /// **Propriedade depreciada** a partir da NT 009 (leiaute 009.1.01).
+    /// 
+    /// *Utilize `serv.comExt.nDUIMP` (Declaração Única de Importação)*.
     /// Número da Declaração de Importação (DI/DSI/DA/DRI-E) averbado.
     /// </summary>
     property nDI: string read FnDI write SetnDI;
     property nDIHasValue: Boolean read FnDIHasValue write FnDIHasValue;
     /// <summary>
+    /// `Deprecated`
+    /// 
+    /// **Propriedade depreciada** a partir da NT 009 (leiaute 009.1.01).
+    /// 
+    /// *Utilize `serv.comExt.nDUE` (Declaração Única de Exportação)*.
     /// Número do Registro de Exportação (RE) averbado.
     /// </summary>
     property nRE: string read FnRE write SetnRE;
@@ -5393,6 +5963,12 @@ type
     /// * 1 - Enviar para o MDIC
     /// </summary>
     property mdic: Integer read Fmdic write Fmdic;
+    /// <summary>
+    /// Número da identificação do contrato de câmbio ou do documento que comprove o pagamento (Art. 74, § 1º, do DECRETO Nº 12.955, DE 29 DE ABRIL DE 2026, que Regulamenta a Contribuição Social sobre Bens e Serviços - CBS e dá outras providências.).
+    /// *Disponível a partir da NT 009 (leiaute 009.1.01).*
+    /// </summary>
+    property nContCambio: string read FnContCambio write SetnContCambio;
+    property nContCambioHasValue: Boolean read FnContCambioHasValue write FnContCambioHasValue;
   end;
   
   /// <summary>
@@ -5572,6 +6148,8 @@ type
     FdescHasValue: Boolean;
     FdtIni: TDate;
     FdtFim: TDate;
+    FcMun: string;
+    FcMunHasValue: Boolean;
     FidAtvEvt: string;
     FidAtvEvtHasValue: Boolean;
     Fid: string;
@@ -5579,6 +6157,7 @@ type
     Fend: TEnderecoSimples;
     procedure SetxNome(const Value: string);
     procedure Setdesc(const Value: string);
+    procedure SetcMun(const Value: string);
     procedure SetidAtvEvt(const Value: string);
     procedure Setid(const Value: string);
     procedure Setend(const Value: TEnderecoSimples);
@@ -5606,6 +6185,12 @@ type
     /// Data de fim da atividade de evento. Ano, Mês e Dia (AAAA-MM-DD).
     /// </summary>
     property dtFim: TDate read FdtFim write FdtFim;
+    /// <summary>
+    /// Código do município da localidade do evento. (Tabela do IBGE).
+    /// *Disponível a partir da NT 009 (leiaute 009.1.01).*
+    /// </summary>
+    property cMun: string read FcMun write SetcMun;
+    property cMunHasValue: Boolean read FcMunHasValue write FcMunHasValue;
     /// <summary>
     /// Identificação da Atividade de Evento (código identificador de evento determinado pela Administração Tributária Municipal).
     /// </summary>
@@ -6010,9 +6595,12 @@ type
     FvAjusteBCISSQN: Double;
     FvAjusteBCISSQNHasValue: Boolean;
     Fdocumentos: TListaDocAjusteBC;
+    FvAjusteBCIBSCBSComExt: Double;
+    FvAjusteBCIBSCBSComExtHasValue: Boolean;
     procedure SetpAjusteBCISSQN(const Value: Double);
     procedure SetvAjusteBCISSQN(const Value: Double);
     procedure Setdocumentos(const Value: TListaDocAjusteBC);
+    procedure SetvAjusteBCIBSCBSComExt(const Value: Double);
   public
     destructor Destroy; override;
     /// <summary>
@@ -6026,6 +6614,11 @@ type
     property vAjusteBCISSQN: Double read FvAjusteBCISSQN write SetvAjusteBCISSQN;
     property vAjusteBCISSQNHasValue: Boolean read FvAjusteBCISSQNHasValue write FvAjusteBCISSQNHasValue;
     property documentos: TListaDocAjusteBC read Fdocumentos write Setdocumentos;
+    /// <summary>
+    /// Valor monetário padrão para ajuste dos valores de base de cálculo do IBS/CBS nos casos de Comércio Exterior.
+    /// </summary>
+    property vAjusteBCIBSCBSComExt: Double read FvAjusteBCIBSCBSComExt write SetvAjusteBCIBSCBSComExt;
+    property vAjusteBCIBSCBSComExtHasValue: Boolean read FvAjusteBCIBSCBSComExtHasValue write FvAjusteBCIBSCBSComExtHasValue;
   end;
   
   /// <summary>
@@ -6677,76 +7270,6 @@ type
   end;
   
   /// <summary>
-  /// Grupo de informações relativas ao Destinatário.
-  /// </summary>
-  TRTCInfoDest = class
-  private
-    FCNPJ: string;
-    FCNPJHasValue: Boolean;
-    FCPF: string;
-    FCPFHasValue: Boolean;
-    FNIF: string;
-    FNIFHasValue: Boolean;
-    FcNaoNIF: Integer;
-    FcNaoNIFHasValue: Boolean;
-    FxNome: string;
-    Fend: TEndereco;
-    Ffone: string;
-    FfoneHasValue: Boolean;
-    Femail: string;
-    FemailHasValue: Boolean;
-    procedure SetCNPJ(const Value: string);
-    procedure SetCPF(const Value: string);
-    procedure SetNIF(const Value: string);
-    procedure SetcNaoNIF(const Value: Integer);
-    procedure Setend(const Value: TEndereco);
-    procedure Setfone(const Value: string);
-    procedure Setemail(const Value: string);
-  public
-    destructor Destroy; override;
-    /// <summary>
-    /// Número da inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ) do Destinatário do serviço.
-    /// </summary>
-    property CNPJ: string read FCNPJ write SetCNPJ;
-    property CNPJHasValue: Boolean read FCNPJHasValue write FCNPJHasValue;
-    /// <summary>
-    /// Número da inscrição no Cadastro de Pessoa Física (CPF) do Destinatário do serviço.
-    /// </summary>
-    property CPF: string read FCPF write SetCPF;
-    property CPFHasValue: Boolean read FCPFHasValue write FCPFHasValue;
-    /// <summary>
-    /// Número de Identificação Fiscal fornecido por órgão de administração tributária no exterior.
-    /// </summary>
-    property NIF: string read FNIF write SetNIF;
-    property NIFHasValue: Boolean read FNIFHasValue write FNIFHasValue;
-    /// <summary>
-    /// Motivo para não informação do NIF:
-    /// * 0 - Não informado na nota de origem
-    /// * 1 - Dispensado do NIF
-    /// * 2 - Não exigência do NIF
-    /// </summary>
-    property cNaoNIF: Integer read FcNaoNIF write SetcNaoNIF;
-    property cNaoNIFHasValue: Boolean read FcNaoNIFHasValue write FcNaoNIFHasValue;
-    /// <summary>
-    /// Nome / Nome Empresarial do do Destinatário do serviço.
-    /// </summary>
-    property xNome: string read FxNome write FxNome;
-    property &end: TEndereco read Fend write Setend;
-    /// <summary>
-    /// Número do telefone do Destinatário do serviço
-    /// (Preencher com o Código DDD + número do telefone. Nas operações com exterior é permitido informar o
-    /// código do país + código da localidade + número do telefone).
-    /// </summary>
-    property fone: string read Ffone write Setfone;
-    property foneHasValue: Boolean read FfoneHasValue write FfoneHasValue;
-    /// <summary>
-    /// * E-mail do Destinatário do serviço
-    /// </summary>
-    property email: string read Femail write Setemail;
-    property emailHasValue: Boolean read FemailHasValue write FemailHasValue;
-  end;
-  
-  /// <summary>
   /// Grupo de informações relativas às operações de locação, cessão onerosa ou arrendamento de bens imóveis.
   /// *Disponível a partir da NT 009 (leiaute 009.1.01).*
   /// </summary>
@@ -6985,6 +7508,133 @@ type
   end;
   
   TRTCInfoBensMoveisList = class(TObjectList<TRTCInfoBensMoveis>)
+  end;
+  
+  /// <summary>
+  /// Grupo de informações relativas ao detalhamento das cobranças.
+  /// </summary>
+  TRTCDetCobrancaCondominio = class
+  private
+    FtpDetCobranca: string;
+    FxTpDetCobranca: string;
+    FxTpDetCobrancaHasValue: Boolean;
+    FvDetCobranca: Double;
+    procedure SetxTpDetCobranca(const Value: string);
+  public
+    /// <summary>
+    /// o valor de tpDetCobranca deve ter correlação com o valor informado em tpCobranca:
+    /// * Se tpCobranca = 01 então tpDetCobranca = (001, 002, 003, 004, 005, 006, 018, 035, 036 ou 999).
+    /// </summary>
+    property tpDetCobranca: string read FtpDetCobranca write FtpDetCobranca;
+    /// <summary>
+    /// Descrição do tipo de detalhamento da cobrança.
+    /// Somente deve ser informado quando tpDetCobranca = 999.
+    /// </summary>
+    property xTpDetCobranca: string read FxTpDetCobranca write SetxTpDetCobranca;
+    property xTpDetCobrancaHasValue: Boolean read FxTpDetCobrancaHasValue write FxTpDetCobrancaHasValue;
+    /// <summary>
+    /// Valor detalhado da cobrança em R$ que irá compor vCobranca.
+    /// </summary>
+    property vDetCobranca: Double read FvDetCobranca write FvDetCobranca;
+  end;
+  
+  TRTCDetCobrancaCondominioList = class(TObjectList<TRTCDetCobrancaCondominio>)
+  end;
+  
+  /// <summary>
+  /// Grupo de informações das cobranças das taxas e demais valores condominiais cobrados do condômino.
+  /// </summary>
+  TRTCCobrancaCondominio = class
+  private
+    FtpCobranca: string;
+    FxTpCobranca: string;
+    FxTpCobrancaHasValue: Boolean;
+    FvCobranca: Double;
+    FgDetCobranca: TRTCDetCobrancaCondominioList;
+    procedure SetxTpCobranca(const Value: string);
+    procedure SetgDetCobranca(const Value: TRTCDetCobrancaCondominioList);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Tipo da cobrança:
+    /// * 01 - Condomínio Ordinário
+    /// * 02 - Condomínio Privativo
+    /// * 03 - Fundo De Promoção E Propaganda (FPP)
+    /// * 04 - Impostos e Taxas
+    /// * 05 - Fundo de Reserva
+    /// * 99 - Outra Cobrança
+    /// </summary>
+    property tpCobranca: string read FtpCobranca write FtpCobranca;
+    /// <summary>
+    /// Descrição do tipo da cobrança.
+    /// Somente deve ser informado quando tpCobranca = 99 (Outra Cobrança).
+    /// </summary>
+    property xTpCobranca: string read FxTpCobranca write SetxTpCobranca;
+    property xTpCobrancaHasValue: Boolean read FxTpCobrancaHasValue write FxTpCobrancaHasValue;
+    /// <summary>
+    /// Valor da cobrança em R$.
+    /// O somatório dos valores informados em vCobranca resultará no valor da operação (vServ).
+    /// vCobranca = ? vDetCobranca (quando informado).
+    /// </summary>
+    property vCobranca: Double read FvCobranca write FvCobranca;
+    property gDetCobranca: TRTCDetCobrancaCondominioList read FgDetCobranca write SetgDetCobranca;
+  end;
+  
+  TRTCCobrancaCondominioList = class(TObjectList<TRTCCobrancaCondominio>)
+  end;
+  
+  /// <summary>
+  /// Grupo de informações dos descontos concedidos nas taxas e demais valores condominiais cobrados do condômino.
+  /// </summary>
+  TRTCDescontoCondominio = class
+  private
+    FtpDesconto: Integer;
+    FvDesconto: Double;
+    FxTpDesconto: string;
+  public
+    /// <summary>
+    /// Tipo do desconto:
+    /// * 1 - Desconto Incondicionado
+    /// * 2 - Desconto Condicionado
+    /// </summary>
+    property tpDesconto: Integer read FtpDesconto write FtpDesconto;
+    /// <summary>
+    /// Valor do desconto em R$.
+    /// Os valores informados em vDesconto devem corresponder aos valores de vDescIncond e vDescCond, conforme o tipo de desconto (tpDesconto) informado.
+    /// </summary>
+    property vDesconto: Double read FvDesconto write FvDesconto;
+    /// <summary>
+    /// Descrição do tipo do desconto aplicado pelo Condomínio.
+    /// </summary>
+    property xTpDesconto: string read FxTpDesconto write FxTpDesconto;
+  end;
+  
+  TRTCDescontoCondominioList = class(TObjectList<TRTCDescontoCondominio>)
+  end;
+  
+  /// <summary>
+  /// Grupo de informações relativas às operações de condomínios.
+  /// Grupo só é admitido quando se tratar de atividades de condomínio - subitem 99.05 do cTribNac.
+  /// *Disponível a partir da NT 009 (leiaute 009.1.01).*
+  /// </summary>
+  TRTCInfoCondominios = class
+  private
+    FdVencOrig: TDate;
+    FgCobranca: TRTCCobrancaCondominioList;
+    FgDesconto: TRTCDescontoCondominioList;
+    procedure SetgCobranca(const Value: TRTCCobrancaCondominioList);
+    procedure SetgDesconto(const Value: TRTCDescontoCondominioList);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    /// <summary>
+    /// Data de vencimento original
+    /// Ano, Mês e Dia (AAAA-MM-DD)
+    /// (Informar a data de vencimento original das taxas e demais valores condominiais cobrados do condômino).
+    /// </summary>
+    property dVencOrig: TDate read FdVencOrig write FdVencOrig;
+    property gCobranca: TRTCCobrancaCondominioList read FgCobranca write SetgCobranca;
+    property gDesconto: TRTCDescontoCondominioList read FgDesconto write SetgDesconto;
   end;
   
   /// <summary>
@@ -7431,18 +8081,22 @@ type
     FtpEnteGov: Integer;
     FtpEnteGovHasValue: Boolean;
     FindDest: Integer;
+    FindDestHasValue: Boolean;
     Fdest: TRTCInfoDest;
     Fimovel: TRTCInfoImovel;
     FbensMoveis: TRTCInfoBensMoveisList;
+    Fcondominios: TRTCInfoCondominios;
     Fvalores: TRTCInfoValoresIBSCBS;
     procedure SetfinNFSe(const Value: Integer);
     procedure SetcIndOp(const Value: string);
     procedure SettpOper(const Value: Integer);
     procedure SetgRefNFSe(const Value: TInfoRefNFSe);
     procedure SettpEnteGov(const Value: Integer);
+    procedure SetindDest(const Value: Integer);
     procedure Setdest(const Value: TRTCInfoDest);
     procedure Setimovel(const Value: TRTCInfoImovel);
     procedure SetbensMoveis(const Value: TRTCInfoBensMoveisList);
+    procedure Setcondominios(const Value: TRTCInfoCondominios);
     procedure Setvalores(const Value: TRTCInfoValoresIBSCBS);
   public
     constructor Create;
@@ -7491,14 +8145,21 @@ type
     property tpEnteGov: Integer read FtpEnteGov write SettpEnteGov;
     property tpEnteGovHasValue: Boolean read FtpEnteGovHasValue write FtpEnteGovHasValue;
     /// <summary>
+    /// `Deprecated`
+    /// 
+    /// **Propriedade depreciada** a partir da NT 009 (leiaute 009.1.01).
+    /// 
+    /// *Utilize `infDPS.indDest`*.
     /// A respeito do Destinatário dos serviços:
     /// * 0 - O destinatário - o próprio tomador/adquirente identificado na NFS-e (tomador = adquirente = destinatário);
     /// * 1 - O destinatário não - o próprio adquirente, podendo ser outra pessoa, física ou jurídica (ou equiparada), ou um estabelecimento diferente do indicado como tomador (tomador = adquirente != destinatário).
     /// </summary>
-    property indDest: Integer read FindDest write FindDest;
+    property indDest: Integer read FindDest write SetindDest;
+    property indDestHasValue: Boolean read FindDestHasValue write FindDestHasValue;
     property dest: TRTCInfoDest read Fdest write Setdest;
     property imovel: TRTCInfoImovel read Fimovel write Setimovel;
     property bensMoveis: TRTCInfoBensMoveisList read FbensMoveis write SetbensMoveis;
+    property condominios: TRTCInfoCondominios read Fcondominios write Setcondominios;
     property valores: TRTCInfoValoresIBSCBS read Fvalores write Setvalores;
   end;
   
@@ -7527,6 +8188,9 @@ type
     Fsubst: TSubstituicao;
     Fprest: TInfoPrestador;
     Ftoma: TInfoTomador;
+    FindDest: Integer;
+    FindDestHasValue: Boolean;
+    Fdest: TRTCInfoDest;
     Finterm: TInfoIntermediario;
     Fserv: TServ;
     Fvalores: TInfoValores;
@@ -7542,6 +8206,8 @@ type
     procedure Setsubst(const Value: TSubstituicao);
     procedure Setprest(const Value: TInfoPrestador);
     procedure Settoma(const Value: TInfoTomador);
+    procedure SetindDest(const Value: Integer);
+    procedure Setdest(const Value: TRTCInfoDest);
     procedure Setinterm(const Value: TInfoIntermediario);
     procedure Setserv(const Value: TServ);
     procedure Setvalores(const Value: TInfoValores);
@@ -7613,6 +8279,13 @@ type
     property subst: TSubstituicao read Fsubst write Setsubst;
     property prest: TInfoPrestador read Fprest write Setprest;
     property toma: TInfoTomador read Ftoma write Settoma;
+    /// <summary>
+    /// A respeito do Destinatário dos serviços.
+    /// *Disponível a partir da NT 009 (leiaute 009.1.01).*
+    /// </summary>
+    property indDest: Integer read FindDest write SetindDest;
+    property indDestHasValue: Boolean read FindDestHasValue write FindDestHasValue;
+    property dest: TRTCInfoDest read Fdest write Setdest;
     property interm: TInfoIntermediario read Finterm write Setinterm;
     property serv: TServ read Fserv write Setserv;
     property valores: TInfoValores read Fvalores write Setvalores;
@@ -8576,6 +9249,154 @@ type
     /// </summary>
     property motivo: string read Fmotivo write Setmotivo;
     property motivoHasValue: Boolean read FmotivoHasValue write FmotivoHasValue;
+  end;
+  
+  TNfsePedidoAnaliseFiscal = class
+  private
+    Fcodigo: Integer;
+    FcodigoHasValue: Boolean;
+    Fmotivo: string;
+    FmotivoHasValue: Boolean;
+    procedure Setcodigo(const Value: Integer);
+    procedure Setmotivo(const Value: string);
+  public
+    /// <summary>
+    /// Código do motivo da solicitação:
+    /// * `1` - Erro na emissão
+    /// * `2` - Serviço não prestado
+    /// * `9` - Outros
+    /// </summary>
+    property codigo: Integer read Fcodigo write Setcodigo;
+    property codigoHasValue: Boolean read FcodigoHasValue write FcodigoHasValue;
+    /// <summary>
+    /// Descrição do motivo da solicitação, com 15 a 255 caracteres.
+    /// </summary>
+    property motivo: string read Fmotivo write Setmotivo;
+    property motivoHasValue: Boolean read FmotivoHasValue write FmotivoHasValue;
+  end;
+  
+  TNfseAnaliseFiscal = class
+  private
+    Fstatus: string;
+    FstatusHasValue: Boolean;
+    Fcodigo: Integer;
+    FcodigoHasValue: Boolean;
+    Fmotivo: string;
+    FmotivoHasValue: Boolean;
+    Fdata_hora: TDateTime;
+    Fdata_horaHasValue: Boolean;
+    Fmensagens: TNfseMensagemRetornoList;
+    procedure Setstatus(const Value: string);
+    procedure Setcodigo(const Value: Integer);
+    procedure Setmotivo(const Value: string);
+    procedure Setdata_hora(const Value: TDateTime);
+    procedure Setmensagens(const Value: TNfseMensagemRetornoList);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Situação da solicitação:
+    /// * `em_analise` - evento registrado; o cancelamento aguarda a análise fiscal
+    ///   do município
+    /// * `rejeitado` - o Sistema Nacional NFS-e recusou o evento (veja as mensagens)
+    /// </summary>
+    property status: string read Fstatus write Setstatus;
+    property statusHasValue: Boolean read FstatusHasValue write FstatusHasValue;
+    /// <summary>
+    /// Código do motivo informado na solicitação.
+    /// </summary>
+    property codigo: Integer read Fcodigo write Setcodigo;
+    property codigoHasValue: Boolean read FcodigoHasValue write FcodigoHasValue;
+    /// <summary>
+    /// Motivo informado na solicitação.
+    /// </summary>
+    property motivo: string read Fmotivo write Setmotivo;
+    property motivoHasValue: Boolean read FmotivoHasValue write FmotivoHasValue;
+    /// <summary>
+    /// Data e hora do processamento da solicitação.
+    /// </summary>
+    property data_hora: TDateTime read Fdata_hora write Setdata_hora;
+    property data_horaHasValue: Boolean read Fdata_horaHasValue write Fdata_horaHasValue;
+    property mensagens: TNfseMensagemRetornoList read Fmensagens write Setmensagens;
+  end;
+  
+  /// <summary>
+  /// Evento registrado no Sistema Nacional NFS-e para a nota.
+  /// </summary>
+  TNfseEvento = class
+  private
+    Ftipo_evento: string;
+    Ftipo_eventoHasValue: Boolean;
+    Fdescricao: string;
+    FdescricaoHasValue: Boolean;
+    Fnumero_pedido: Integer;
+    Fnumero_pedidoHasValue: Boolean;
+    Fdata_hora: TDateTime;
+    Fdata_horaHasValue: Boolean;
+    Fautor_cpf_cnpj: string;
+    Fautor_cpf_cnpjHasValue: Boolean;
+    Fxml: string;
+    FxmlHasValue: Boolean;
+    procedure Settipo_evento(const Value: string);
+    procedure Setdescricao(const Value: string);
+    procedure Setnumero_pedido(const Value: Integer);
+    procedure Setdata_hora(const Value: TDateTime);
+    procedure Setautor_cpf_cnpj(const Value: string);
+    procedure Setxml(const Value: string);
+  public
+    /// <summary>
+    /// Código do tipo de evento. Exemplos:
+    /// * `101101` - Cancelamento de NFS-e
+    /// * `101103` - Solicitação de análise fiscal para cancelamento de NFS-e
+    /// * `105102` - Cancelamento de NFS-e por substituição
+    /// * `105104` - Cancelamento de NFS-e deferido por análise fiscal
+    /// * `105105` - Cancelamento de NFS-e indeferido por análise fiscal
+    /// * `305101` - Cancelamento de NFS-e por ofício
+    /// </summary>
+    property tipo_evento: string read Ftipo_evento write Settipo_evento;
+    property tipo_eventoHasValue: Boolean read Ftipo_eventoHasValue write Ftipo_eventoHasValue;
+    /// <summary>
+    /// Descrição do tipo de evento.
+    /// </summary>
+    property descricao: string read Fdescricao write Setdescricao;
+    property descricaoHasValue: Boolean read FdescricaoHasValue write FdescricaoHasValue;
+    /// <summary>
+    /// Número do pedido de registro do evento.
+    /// </summary>
+    property numero_pedido: Integer read Fnumero_pedido write Setnumero_pedido;
+    property numero_pedidoHasValue: Boolean read Fnumero_pedidoHasValue write Fnumero_pedidoHasValue;
+    /// <summary>
+    /// Data e hora do registro do evento no Sistema Nacional NFS-e.
+    /// </summary>
+    property data_hora: TDateTime read Fdata_hora write Setdata_hora;
+    property data_horaHasValue: Boolean read Fdata_horaHasValue write Fdata_horaHasValue;
+    /// <summary>
+    /// CNPJ ou CPF do autor do evento. Vazio quando o evento é registrado
+    /// pelo Fisco sem identificação de CNPJ ou CPF.
+    /// </summary>
+    property autor_cpf_cnpj: string read Fautor_cpf_cnpj write Setautor_cpf_cnpj;
+    property autor_cpf_cnpjHasValue: Boolean read Fautor_cpf_cnpjHasValue write Fautor_cpf_cnpjHasValue;
+    /// <summary>
+    /// XML do evento.
+    /// </summary>
+    property xml: string read Fxml write Setxml;
+    property xmlHasValue: Boolean read FxmlHasValue write FxmlHasValue;
+  end;
+  
+  TNfseEventoList = class(TObjectList<TNfseEvento>)
+  end;
+  
+  TNfseEventoListagem = class
+  private
+    F_count: Integer;
+    F_countHasValue: Boolean;
+    Fdata: TNfseEventoList;
+    procedure Set_count(const Value: Integer);
+    procedure Setdata(const Value: TNfseEventoList);
+  public
+    destructor Destroy; override;
+    property _count: Integer read F_count write Set_count;
+    property _countHasValue: Boolean read F_countHasValue write F_countHasValue;
+    property data: TNfseEventoList read Fdata write Setdata;
   end;
   
   TNfsePedidoSincronizacao = class
@@ -10483,7 +11304,7 @@ type
     /// <summary>
     /// Chave de acesso do documento fiscal anterior.
     /// Deverá ser informado para tpOperGov 2 e 3 e vedado para os tipos 1 e 4.
-    /// No caso do toOperGov 2 aceitará apenas uma chave referenciada, no tipo 3 poderá aceitar múltiplas chaves
+    /// No caso do tpOperGov 2 aceitará apenas uma chave referenciada, no tipo 3 poderá aceitar múltiplas chaves
     /// Obs: a chave de acesso deverá ser de um emitente com o mesmo CNPJ base.
     /// </summary>
     property refDFeAnt: stringList read FrefDFeAnt write SetrefDFeAnt;
@@ -10795,6 +11616,8 @@ type
     FenderEmit: TNfcomSefazEndeEmi;
     FISUFEmit: string;
     FISUFEmitHasValue: Boolean;
+    FtpRegimeIBSCBS: Integer;
+    FtpRegimeIBSCBSHasValue: Boolean;
     procedure SetIE(const Value: string);
     procedure SetIEUFDest(const Value: string);
     procedure SetCRT(const Value: Integer);
@@ -10802,6 +11625,7 @@ type
     procedure SetxFant(const Value: string);
     procedure SetenderEmit(const Value: TNfcomSefazEndeEmi);
     procedure SetISUFEmit(const Value: string);
+    procedure SettpRegimeIBSCBS(const Value: Integer);
   public
     destructor Destroy; override;
     /// <summary>
@@ -10852,6 +11676,15 @@ type
     /// </summary>
     property ISUFEmit: string read FISUFEmit write SetISUFEmit;
     property ISUFEmitHasValue: Boolean read FISUFEmitHasValue write FISUFEmitHasValue;
+    /// <summary>
+    /// Tipo de Regime de Apuração do IBS e da CBS.
+    /// * 1 - Contribuinte do Simples Nacional (CRT=1 ou 2) com opção pelo regime regular do IBS e da CBS
+    /// * 2 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”1 - Simples Nacional” sem regime regular do IBS e da CBS
+    /// * 3 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”2-Simples Nacional, excesso sublimite de receita bruta” sem regime regular do IBS e da CBS
+    /// * 4 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo Simples Nacional (CRT=1 ou 2), com regime regular do IBS e da CBS
+    /// </summary>
+    property tpRegimeIBSCBS: Integer read FtpRegimeIBSCBS write SettpRegimeIBSCBS;
+    property tpRegimeIBSCBSHasValue: Boolean read FtpRegimeIBSCBSHasValue write FtpRegimeIBSCBSHasValue;
   end;
   
   /// <summary>
@@ -11028,6 +11861,8 @@ type
     FNroTermPrincHasValue: Boolean;
     FcUFPrinc: Integer;
     FcUFPrincHasValue: Boolean;
+    FcMunPrinc: string;
+    FcMunPrincHasValue: Boolean;
     FNroTermAdic: string;
     FNroTermAdicHasValue: Boolean;
     FcUFAdic: Integer;
@@ -11037,6 +11872,7 @@ type
     procedure SetdContratoFim(const Value: TDate);
     procedure SetNroTermPrinc(const Value: string);
     procedure SetcUFPrinc(const Value: Integer);
+    procedure SetcMunPrinc(const Value: string);
     procedure SetNroTermAdic(const Value: string);
     procedure SetcUFAdic(const Value: Integer);
   public
@@ -11098,6 +11934,11 @@ type
     /// </summary>
     property cUFPrinc: Integer read FcUFPrinc write SetcUFPrinc;
     property cUFPrincHasValue: Boolean read FcUFPrincHasValue write FcUFPrincHasValue;
+    /// <summary>
+    /// Código do município do terminal.
+    /// </summary>
+    property cMunPrinc: string read FcMunPrinc write SetcMunPrinc;
+    property cMunPrincHasValue: Boolean read FcMunPrincHasValue write FcMunPrincHasValue;
     /// <summary>
     /// Número dos Terminais adicionais do serviço contratado.
     /// </summary>
@@ -11294,6 +12135,10 @@ type
     FvOutro: Double;
     FvOutroHasValue: Boolean;
     FvProd: Double;
+    FvItemLiq: Double;
+    FvItemLiqHasValue: Boolean;
+    FvProdLiq: Double;
+    FvProdLiqHasValue: Boolean;
     FdExpiracao: TDate;
     FdExpiracaoHasValue: Boolean;
     FindDevolucao: Integer;
@@ -11305,6 +12150,8 @@ type
     procedure SetCNPJLD(const Value: string);
     procedure SetvDesc(const Value: Double);
     procedure SetvOutro(const Value: Double);
+    procedure SetvItemLiq(const Value: Double);
+    procedure SetvProdLiq(const Value: Double);
     procedure SetdExpiracao(const Value: TDate);
     procedure SetindDevolucao(const Value: Integer);
     procedure SetCNPJCobrTerc(const Value: string);
@@ -11367,6 +12214,16 @@ type
     /// Valor total do item.
     /// </summary>
     property vProd: Double read FvProd write FvProd;
+    /// <summary>
+    /// Valor unitário do item sem tributos.
+    /// </summary>
+    property vItemLiq: Double read FvItemLiq write SetvItemLiq;
+    property vItemLiqHasValue: Boolean read FvItemLiqHasValue write FvItemLiqHasValue;
+    /// <summary>
+    /// Valor líquido total do item sem tributos.
+    /// </summary>
+    property vProdLiq: Double read FvProdLiq write SetvProdLiq;
+    property vProdLiqHasValue: Boolean read FvProdLiqHasValue write FvProdLiqHasValue;
     /// <summary>
     /// Data de expiração de crédito.
     /// Formato AAAA-MM-DD.
@@ -11660,6 +12517,22 @@ type
   end;
   
   /// <summary>
+  /// Grupo utilizado exclusivamente na determinação da BC de IBS e CBS em cenários específicos de pagamento antecipado.
+  /// informar nas hipóteses:
+  /// * tpPagAnt = 1 - Pagamento Antecipado.
+  /// </summary>
+  TNfcomSefazGICMSPrevistoPagtoAntecip = class
+  private
+    FvICMSPrevisto: Double;
+  public
+    /// <summary>
+    /// Valor do ICMS a incidir no momento do fornecimento futuro.
+    /// Observação: Em cenários onde não há valor de ICMS devido, informar 0.
+    /// </summary>
+    property vICMSPrevisto: Double read FvICMSPrevisto write FvICMSPrevisto;
+  end;
+  
+  /// <summary>
   /// Informações do ICMS de partilha com a UF destinatária.
   /// </summary>
   TNfcomSefazICMSUFDest = class
@@ -11900,7 +12773,7 @@ type
     property pDevTrib: Double read FpDevTrib write SetpDevTrib;
     property pDevTribHasValue: Boolean read FpDevTribHasValue write FpDevTribHasValue;
     /// <summary>
-    /// Valor do tributo devolvido. (“cashback” de desconto na própria Nota Fiscal / Fatura).
+    /// Valor do tributo devolvido ("cashback" de desconto na própria Nota Fiscal / Fatura).
     /// </summary>
     property vDevTrib: Double read FvDevTrib write FvDevTrib;
   end;
@@ -12157,6 +13030,54 @@ type
   end;
   
   /// <summary>
+  /// Tributação SN do IBS.
+  /// </summary>
+  TNfcomSefazGIBSSN = class
+  private
+    FpIBSSN: Double;
+    FvIBSSN: Double;
+  public
+    /// <summary>
+    /// Aliquota do IBS SN.
+    /// </summary>
+    property pIBSSN: Double read FpIBSSN write FpIBSSN;
+    /// <summary>
+    /// Valor do IBS SN.
+    /// </summary>
+    property vIBSSN: Double read FvIBSSN write FvIBSSN;
+  end;
+  
+  /// <summary>
+  /// Tributação SN do CBS.
+  /// </summary>
+  TNfcomSefazGCBSSN = class
+  private
+    FpCBSSN: Double;
+    FvCBSSN: Double;
+  public
+    /// <summary>
+    /// Aliquota do CBS SN.
+    /// </summary>
+    property pCBSSN: Double read FpCBSSN write FpCBSSN;
+    /// <summary>
+    /// Valor do CBS SN.
+    /// </summary>
+    property vCBSSN: Double read FvCBSSN write FvCBSSN;
+  end;
+  
+  TNfcomSefazTribSN = class
+  private
+    FgIBSSN: TNfcomSefazGIBSSN;
+    FgCBSSN: TNfcomSefazGCBSSN;
+    procedure SetgIBSSN(const Value: TNfcomSefazGIBSSN);
+    procedure SetgCBSSN(const Value: TNfcomSefazGCBSSN);
+  public
+    destructor Destroy; override;
+    property gIBSSN: TNfcomSefazGIBSSN read FgIBSSN write SetgIBSSN;
+    property gCBSSN: TNfcomSefazGCBSSN read FgCBSSN write SetgCBSSN;
+  end;
+  
+  /// <summary>
   /// Informado conforme indicador no cClassTrib.
   /// </summary>
   TNfcomSefazEstornoCred = class
@@ -12185,10 +13106,12 @@ type
     FindDoacao: Integer;
     FindDoacaoHasValue: Boolean;
     FgIBSCBS: TNfcomSefazCIBS;
+    FgTribSN: TNfcomSefazTribSN;
     FgEstornoCred: TNfcomSefazEstornoCred;
     procedure SetcClassTrib(const Value: string);
     procedure SetindDoacao(const Value: Integer);
     procedure SetgIBSCBS(const Value: TNfcomSefazCIBS);
+    procedure SetgTribSN(const Value: TNfcomSefazTribSN);
     procedure SetgEstornoCred(const Value: TNfcomSefazEstornoCred);
   public
     destructor Destroy; override;
@@ -12204,6 +13127,7 @@ type
     property indDoacao: Integer read FindDoacao write SetindDoacao;
     property indDoacaoHasValue: Boolean read FindDoacaoHasValue write FindDoacaoHasValue;
     property gIBSCBS: TNfcomSefazCIBS read FgIBSCBS write SetgIBSCBS;
+    property gTribSN: TNfcomSefazTribSN read FgTribSN write SetgTribSN;
     property gEstornoCred: TNfcomSefazEstornoCred read FgEstornoCred write SetgEstornoCred;
   end;
   
@@ -12218,6 +13142,7 @@ type
     FICMS51: TNfcomSefazICMS51;
     FICMS90: TNfcomSefazICMS90;
     FICMSSN: TNfcomSefazICMSSN;
+    FgICMSPrevistoPagtoAntecip: TNfcomSefazGICMSPrevistoPagtoAntecip;
     FICMSUFDest: TNfcomSefazICMSUFDestList;
     FindSemCST: Integer;
     FindSemCSTHasValue: Boolean;
@@ -12233,6 +13158,7 @@ type
     procedure SetICMS51(const Value: TNfcomSefazICMS51);
     procedure SetICMS90(const Value: TNfcomSefazICMS90);
     procedure SetICMSSN(const Value: TNfcomSefazICMSSN);
+    procedure SetgICMSPrevistoPagtoAntecip(const Value: TNfcomSefazGICMSPrevistoPagtoAntecip);
     procedure SetICMSUFDest(const Value: TNfcomSefazICMSUFDestList);
     procedure SetindSemCST(const Value: Integer);
     procedure SetPIS(const Value: TNfcomSefazPIS);
@@ -12249,6 +13175,7 @@ type
     property ICMS51: TNfcomSefazICMS51 read FICMS51 write SetICMS51;
     property ICMS90: TNfcomSefazICMS90 read FICMS90 write SetICMS90;
     property ICMSSN: TNfcomSefazICMSSN read FICMSSN write SetICMSSN;
+    property gICMSPrevistoPagtoAntecip: TNfcomSefazGICMSPrevistoPagtoAntecip read FgICMSPrevistoPagtoAntecip write SetgICMSPrevistoPagtoAntecip;
     property ICMSUFDest: TNfcomSefazICMSUFDestList read FICMSUFDest write SetICMSUFDest;
     /// <summary>
     /// Sem Situação Tributária para o ICMS.
@@ -12264,6 +13191,34 @@ type
     property FUNTTEL: TNfcomSefazFUNTTEL read FFUNTTEL write SetFUNTTEL;
     property retTrib: TNfcomSefazRetTrib read FretTrib write SetretTrib;
     property IBSCBS: TNfcomSefazTribNFCom read FIBSCBS write SetIBSCBS;
+  end;
+  
+  /// <summary>
+  /// Grupo de informações do IBS e CBS a serem considerados sem a aplicação do processo judicial.
+  /// </summary>
+  TNfcomSefazGIBSCBS = class
+  private
+    FvBC: Double;
+    FvIBSUF: Double;
+    FvIBSMun: Double;
+    FvCBS: Double;
+  public
+    /// <summary>
+    /// Valor do BC.
+    /// </summary>
+    property vBC: Double read FvBC write FvBC;
+    /// <summary>
+    /// Valor do IBS de competência das UF.
+    /// </summary>
+    property vIBSUF: Double read FvIBSUF write FvIBSUF;
+    /// <summary>
+    /// Valor do IBS Municipal.
+    /// </summary>
+    property vIBSMun: Double read FvIBSMun write FvIBSMun;
+    /// <summary>
+    /// Valor da CBS.
+    /// </summary>
+    property vCBS: Double read FvCBS write FvCBS;
   end;
   
   /// <summary>
@@ -12317,6 +13272,7 @@ type
     FvCOFINSHasValue: Boolean;
     FvFCP: Double;
     FvFCPHasValue: Boolean;
+    FgIBSCBS: TNfcomSefazGIBSCBS;
     FgProc: TNfcomSefazGProcList;
     procedure SetvDesc(const Value: Double);
     procedure SetvOutro(const Value: Double);
@@ -12327,6 +13283,7 @@ type
     procedure SetvPIS(const Value: Double);
     procedure SetvCOFINS(const Value: Double);
     procedure SetvFCP(const Value: Double);
+    procedure SetgIBSCBS(const Value: TNfcomSefazGIBSCBS);
     procedure SetgProc(const Value: TNfcomSefazGProcList);
   public
     constructor Create;
@@ -12391,6 +13348,7 @@ type
     /// </summary>
     property vFCP: Double read FvFCP write SetvFCP;
     property vFCPHasValue: Boolean read FvFCPHasValue write FvFCPHasValue;
+    property gIBSCBS: TNfcomSefazGIBSCBS read FgIBSCBS write SetgIBSCBS;
     property gProc: TNfcomSefazGProcList read FgProc write SetgProc;
   end;
   
@@ -12527,7 +13485,7 @@ type
     /// </summary>
     property idTransacao: string read FidTransacao write FidTransacao;
     /// <summary>
-    /// (Meio de pagamento utilizado (ver IT DFe 2026.001).
+    /// Código do meio de pagamento (ver IT DFe 2026.001).
     /// </summary>
     property tpMeioPgto: string read FtpMeioPgto write FtpMeioPgto;
     /// <summary>
@@ -12536,7 +13494,7 @@ type
     /// </summary>
     property CNPJReceb: string read FCNPJReceb write FCNPJReceb;
     /// <summary>
-    /// CNPJ base da instituição financeira.
+    /// CNPJ base da instituição financeira ou de pagamento.
     /// Informar zeros não significativos.
     /// </summary>
     property CNPJBasePSP: string read FCNPJBasePSP write FCNPJBasePSP;
@@ -12705,6 +13663,24 @@ type
   end;
   
   /// <summary>
+  /// Totalização da CBS.
+  /// </summary>
+  TNfcomSefazGTribSN = class
+  private
+    FvIBSSN: Double;
+    FvCBSSN: Double;
+  public
+    /// <summary>
+    /// Valor total de IBS SN.
+    /// </summary>
+    property vIBSSN: Double read FvIBSSN write FvIBSSN;
+    /// <summary>
+    /// Valor total da CBS SN.
+    /// </summary>
+    property vCBSSN: Double read FvCBSSN write FvCBSSN;
+  end;
+  
+  /// <summary>
   /// Totalização do estorno de crédito.
   /// </summary>
   TNfcomSefazGEstornoCred = class
@@ -12730,9 +13706,11 @@ type
     FvBCIBSCBS: Double;
     FgIBS: TNfcomSefazGIBS;
     FgCBS: TNfcomSefazIBSCBSTotGCBS;
+    FgTribSN: TNfcomSefazGTribSN;
     FgEstornoCred: TNfcomSefazGEstornoCred;
     procedure SetgIBS(const Value: TNfcomSefazGIBS);
     procedure SetgCBS(const Value: TNfcomSefazIBSCBSTotGCBS);
+    procedure SetgTribSN(const Value: TNfcomSefazGTribSN);
     procedure SetgEstornoCred(const Value: TNfcomSefazGEstornoCred);
   public
     constructor Create;
@@ -12743,6 +13721,7 @@ type
     property vBCIBSCBS: Double read FvBCIBSCBS write FvBCIBSCBS;
     property gIBS: TNfcomSefazGIBS read FgIBS write SetgIBS;
     property gCBS: TNfcomSefazIBSCBSTotGCBS read FgCBS write SetgCBS;
+    property gTribSN: TNfcomSefazGTribSN read FgTribSN write SetgTribSN;
     property gEstornoCred: TNfcomSefazGEstornoCred read FgEstornoCred write SetgEstornoCred;
   end;
   
@@ -12752,6 +13731,8 @@ type
   TNfcomSefazTotal = class
   private
     FvProd: Double;
+    FvProdLiq: Double;
+    FvProdLiqHasValue: Boolean;
     FICMSTot: TNfcomSefazICMSTot;
     FvCOFINS: Double;
     FvPIS: Double;
@@ -12764,6 +13745,7 @@ type
     FIBSCBSTot: TNfcomSefazIBSCBSTot;
     FvTotDFe: Double;
     FvTotDFeHasValue: Boolean;
+    procedure SetvProdLiq(const Value: Double);
     procedure SetICMSTot(const Value: TNfcomSefazICMSTot);
     procedure SetvRetTribTot(const Value: TNfcomSefazVRetTribTot);
     procedure SetIBSCBSTot(const Value: TNfcomSefazIBSCBSTot);
@@ -12775,6 +13757,11 @@ type
     /// Valor Total dos produtos e serviços.
     /// </summary>
     property vProd: Double read FvProd write FvProd;
+    /// <summary>
+    /// Valor Total Liquido dos produtos e serviços sem tributos.
+    /// </summary>
+    property vProdLiq: Double read FvProdLiq write SetvProdLiq;
+    property vProdLiqHasValue: Boolean read FvProdLiqHasValue write FvProdLiqHasValue;
     property ICMSTot: TNfcomSefazICMSTot read FICMSTot write SetICMSTot;
     /// <summary>
     /// Valor do COFINS.
@@ -12807,8 +13794,7 @@ type
     property vNF: Double read FvNF write FvNF;
     property IBSCBSTot: TNfcomSefazIBSCBSTot read FIBSCBSTot write SetIBSCBSTot;
     /// <summary>
-    /// Valor total do documento fiscal
-    /// (vNF + total do IBS + total da CBS).
+    /// Valor total do documento fiscal  (vNF + IBS + CBS).
     /// </summary>
     property vTotDFe: Double read FvTotDFe write SetvTotDFe;
     property vTotDFeHasValue: Boolean read FvTotDFeHasValue write FvTotDFeHasValue;
@@ -13170,6 +14156,96 @@ type
     /// </summary>
     property justificativa: string read Fjustificativa write Setjustificativa;
     property justificativaHasValue: Boolean read FjustificativaHasValue write FjustificativaHasValue;
+  end;
+  
+  TDfeEventoList = class(TObjectList<TDfeEvento>)
+  end;
+  
+  TDfeEventoListagem = class
+  private
+    F_count: Integer;
+    F_countHasValue: Boolean;
+    Fdata: TDfeEventoList;
+    procedure Set_count(const Value: Integer);
+    procedure Setdata(const Value: TDfeEventoList);
+  public
+    destructor Destroy; override;
+    property _count: Integer read F_count write Set_count;
+    property _countHasValue: Boolean read F_countHasValue write F_countHasValue;
+    property data: TDfeEventoList read Fdata write Setdata;
+  end;
+  
+  /// <summary>
+  /// Transação de pagamento vinculada à NFCom (NT 2026.001).
+  /// </summary>
+  TNfcomEventoVinculacaoPagamento = class
+  private
+    Fid_transacao: string;
+    Fmeio_pagamento: string;
+    Fcnpj_recebedor: string;
+    Fcnpj_base_psp: string;
+  public
+    /// <summary>
+    /// Identificador da transação financeira, conforme o meio de pagamento (tag `idTransacao`).
+    /// </summary>
+    property id_transacao: string read Fid_transacao write Fid_transacao;
+    /// <summary>
+    /// Código do meio de pagamento, com 2 dígitos (tag `tpMeioPgto`), conforme a Tabela Nacional de Códigos de Meios de Pagamento (Informe Técnico 2026.001 dos DF-e).
+    /// </summary>
+    property meio_pagamento: string read Fmeio_pagamento write Fmeio_pagamento;
+    /// <summary>
+    /// CNPJ completo do recebedor do pagamento (tag `CNPJReceb`).
+    /// </summary>
+    property cnpj_recebedor: string read Fcnpj_recebedor write Fcnpj_recebedor;
+    /// <summary>
+    /// CNPJ base (8 primeiras posições) da instituição financeira ou de pagamento (tag `CNPJBasePSP`).
+    /// </summary>
+    property cnpj_base_psp: string read Fcnpj_base_psp write Fcnpj_base_psp;
+  end;
+  
+  /// <summary>
+  /// Referência ao evento que será cancelado.
+  /// </summary>
+  TNfcomEventoCancelamento = class
+  private
+    Fevento_id: string;
+  public
+    /// <summary>
+    /// ID único do evento a ser cancelado, gerado pela API (ex.: `evt_...`).
+    /// 
+    /// O evento precisa pertencer à mesma NFCom e estar com o status `registrado`.
+    /// </summary>
+    property evento_id: string read Fevento_id write Fevento_id;
+  end;
+  
+  /// <summary>
+  /// Pedido de registro de evento da NFCom.
+  /// 
+  /// Informe o código do evento em `tipo_evento` e preencha **somente** o grupo correspondente a ele.
+  /// </summary>
+  TNfcomPedidoEvento = class
+  private
+    Ftipo_evento: string;
+    Fvinculacao_pagamento: TNfcomEventoVinculacaoPagamento;
+    Fcancelamento_evento: TNfcomEventoCancelamento;
+    procedure Setvinculacao_pagamento(const Value: TNfcomEventoVinculacaoPagamento);
+    procedure Setcancelamento_evento(const Value: TNfcomEventoCancelamento);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Código do evento (tag `tpEvento`):
+    /// * `110300` - Vinculação do Pagamento (grupo `vinculacao_pagamento`)
+    /// * `110301` - Cancelamento da Vinculação do Pagamento (grupo `cancelamento_evento`)
+    /// </summary>
+    property tipo_evento: string read Ftipo_evento write Ftipo_evento;
+    /// <summary>
+    /// Transação de pagamento vinculada à NFCom. Utilizado no evento `110300`.
+    /// </summary>
+    property vinculacao_pagamento: TNfcomEventoVinculacaoPagamento read Fvinculacao_pagamento write Setvinculacao_pagamento;
+    /// <summary>
+    /// Vinculação de pagamento (evento `110300`) a ser cancelada. Utilizado no evento `110301`.
+    /// </summary>
+    property cancelamento_evento: TNfcomEventoCancelamento read Fcancelamento_evento write Setcancelamento_evento;
   end;
   
   TContaCota = class
@@ -13540,7 +14616,7 @@ type
     /// <summary>
     /// Chave de acesso do documento fiscal anterior.
     /// Deverá ser informado para tpOperGov 2 e 3 e vedado para os tipos 1 e 4.
-    /// No caso do toOperGov 2 aceitará apenas uma chave referenciada, no tipo 3 poderá aceitar múltiplas chaves
+    /// No caso do tpOperGov 2 aceitará apenas uma chave referenciada, no tipo 3 poderá aceitar múltiplas chaves
     /// Obs: a chave de acesso deverá ser de um emitente com o mesmo CNPJ base.
     /// </summary>
     property refDFeAnt: stringList read FrefDFeAnt write SetrefDFeAnt;
@@ -13553,13 +14629,39 @@ type
   /// </summary>
   TCteSefazGPagAntecipado = class
   private
+    FchDFePagAnt: string;
+    FchDFePagAntHasValue: Boolean;
     FchCTePagAnt: string;
+    FchCTePagAntHasValue: Boolean;
+    procedure SetchDFePagAnt(const Value: string);
+    procedure SetchCTePagAnt(const Value: string);
   public
     /// <summary>
     /// Chave de acesso do CTe de antecipação de pagamento.
     /// Referência a CTe emitido anteriormente, referente a pagamento antecipado.
     /// </summary>
-    property chCTePagAnt: string read FchCTePagAnt write FchCTePagAnt;
+    property chDFePagAnt: string read FchDFePagAnt write SetchDFePagAnt;
+    property chDFePagAntHasValue: Boolean read FchDFePagAntHasValue write FchDFePagAntHasValue;
+    /// <summary>
+    /// `Deprecated`
+    /// **Campo depreciado**.
+    /// *Utilize `chDFePagAnt`*.
+    /// </summary>
+    property chCTePagAnt: string read FchCTePagAnt write SetchCTePagAnt;
+    property chCTePagAntHasValue: Boolean read FchCTePagAntHasValue write FchCTePagAntHasValue;
+  end;
+  
+  /// <summary>
+  /// Grupo de informações de multa e juros.
+  /// </summary>
+  TCteSefazGMultaJuros = class
+  private
+    FchCTeRef: string;
+  public
+    /// <summary>
+    /// Chave de acesso do CTe Referenciado para cobrar multa e juros.
+    /// </summary>
+    property chCTeRef: string read FchCTeRef write FchCTeRef;
   end;
   
   /// <summary>
@@ -13613,6 +14715,7 @@ type
     FtpPagAnt: Integer;
     FtpPagAntHasValue: Boolean;
     FgPagAntecipado: TCteSefazGPagAntecipado;
+    FgMultaJuros: TCteSefazGMultaJuros;
     procedure SetcCT(const Value: string);
     procedure Setmod(const Value: Integer);
     procedure SetcDV(const Value: Integer);
@@ -13626,6 +14729,7 @@ type
     procedure SetgCompraGov(const Value: TCteSefazCompraGovReduzido);
     procedure SettpPagAnt(const Value: Integer);
     procedure SetgPagAntecipado(const Value: TCteSefazGPagAntecipado);
+    procedure SetgMultaJuros(const Value: TCteSefazGMultaJuros);
   public
     destructor Destroy; override;
     /// <summary>
@@ -13679,9 +14783,9 @@ type
     /// Forma de emissão do CT-e.
     /// Preencher com:
     /// * 1 - Normal
+    /// * 2 - Contingencia OffLine
+    /// * 4 - EPEC - Em desativação
     /// * 3 - Regime Especial NFF
-    /// * 4 - EPEC pela SVC
-    /// * 5 - Contingência FSDA
     /// * 7 - Autorização pela SVC-RS
     /// * 8 - Autorização pela SVC-SP
     /// </summary>
@@ -13836,6 +14940,7 @@ type
     property tpPagAnt: Integer read FtpPagAnt write SettpPagAnt;
     property tpPagAntHasValue: Boolean read FtpPagAntHasValue write FtpPagAntHasValue;
     property gPagAntecipado: TCteSefazGPagAntecipado read FgPagAntecipado write SetgPagAntecipado;
+    property gMultaJuros: TCteSefazGMultaJuros read FgMultaJuros write SetgMultaJuros;
   end;
   
   TCteSefazPass = class
@@ -14298,6 +15403,8 @@ type
     FCRTHasValue: Boolean;
     FISUFEmit: string;
     FISUFEmitHasValue: Boolean;
+    FtpRegimeIBSCBS: Integer;
+    FtpRegimeIBSCBSHasValue: Boolean;
     procedure SetCNPJ(const Value: string);
     procedure SetCPF(const Value: string);
     procedure SetIE(const Value: string);
@@ -14307,6 +15414,7 @@ type
     procedure SetenderEmit(const Value: TCteSefazEndeEmi);
     procedure SetCRT(const Value: Integer);
     procedure SetISUFEmit(const Value: string);
+    procedure SettpRegimeIBSCBS(const Value: Integer);
   public
     destructor Destroy; override;
     /// <summary>
@@ -14371,6 +15479,15 @@ type
     /// </summary>
     property ISUFEmit: string read FISUFEmit write SetISUFEmit;
     property ISUFEmitHasValue: Boolean read FISUFEmitHasValue write FISUFEmitHasValue;
+    /// <summary>
+    /// Tipo de Regime de Apuração do IBS e da CBS.
+    /// * 1 - Contribuinte do Simples Nacional (CRT=1 ou 2) com opção pelo regime regular do IBS e da CBS
+    /// * 2 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”1 - Simples Nacional” sem regime regular do IBS e da CBS
+    /// * 3 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”2-Simples Nacional, excesso sublimite de receita bruta” sem regime regular do IBS e da CBS
+    /// * 4 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo Simples Nacional (CRT=1 ou 2), com regime regular do IBS e da CBS
+    /// </summary>
+    property tpRegimeIBSCBS: Integer read FtpRegimeIBSCBS write SettpRegimeIBSCBS;
+    property tpRegimeIBSCBSHasValue: Boolean read FtpRegimeIBSCBSHasValue write FtpRegimeIBSCBSHasValue;
   end;
   
   /// <summary>
@@ -14668,16 +15785,23 @@ type
   TCteSefazVPrest = class
   private
     FvTPrest: Double;
+    FvTPrestLiq: Double;
+    FvTPrestLiqHasValue: Boolean;
     FvRec: Double;
     FComp: TCteSefazCompList;
+    procedure SetvTPrestLiq(const Value: Double);
     procedure SetComp(const Value: TCteSefazCompList);
   public
     destructor Destroy; override;
     /// <summary>
     /// Valor Total da Prestação do Serviço.
-    /// Pode conter zeros quando o CT-e for de complemento de ICMS.
     /// </summary>
     property vTPrest: Double read FvTPrest write FvTPrest;
+    /// <summary>
+    /// Valor Líquido da Prestação SEM tributos.
+    /// </summary>
+    property vTPrestLiq: Double read FvTPrestLiq write SetvTPrestLiq;
+    property vTPrestLiqHasValue: Boolean read FvTPrestLiqHasValue write FvTPrestLiqHasValue;
     /// <summary>
     /// Valor a Receber.
     /// </summary>
@@ -14993,6 +16117,22 @@ type
   end;
   
   /// <summary>
+  /// Grupo utilizado exclusivamente na determinação da BC de IBS e CBS em cenários específicos de pagamento antecipado.
+  /// informar nas hipóteses:
+  /// * tpPagAnt = 1 - Pagamento Antecipado.
+  /// </summary>
+  TCteSefazGICMSPrevistoPagtoAntecip = class
+  private
+    FvICMSPrevisto: Double;
+  public
+    /// <summary>
+    /// Valor do ICMS a incidir no momento do fornecimento futuro.
+    /// Observação: Em cenários onde não há valor de ICMS devido, informar 0.
+    /// </summary>
+    property vICMSPrevisto: Double read FvICMSPrevisto write FvICMSPrevisto;
+  end;
+  
+  /// <summary>
   /// Informações relativas ao ICMS.
   /// </summary>
   TCteSefazImp = class
@@ -15004,6 +16144,7 @@ type
     FICMS90: TCteSefazICMS90;
     FICMSOutraUF: TCteSefazICMSOutraUF;
     FICMSSN: TCteSefazICMSSN;
+    FgICMSPrevistoPagtoAntecip: TCteSefazGICMSPrevistoPagtoAntecip;
     procedure SetICMS00(const Value: TCteSefazICMS00);
     procedure SetICMS20(const Value: TCteSefazICMS20);
     procedure SetICMS45(const Value: TCteSefazICMS45);
@@ -15011,6 +16152,7 @@ type
     procedure SetICMS90(const Value: TCteSefazICMS90);
     procedure SetICMSOutraUF(const Value: TCteSefazICMSOutraUF);
     procedure SetICMSSN(const Value: TCteSefazICMSSN);
+    procedure SetgICMSPrevistoPagtoAntecip(const Value: TCteSefazGICMSPrevistoPagtoAntecip);
   public
     destructor Destroy; override;
     property ICMS00: TCteSefazICMS00 read FICMS00 write SetICMS00;
@@ -15020,6 +16162,7 @@ type
     property ICMS90: TCteSefazICMS90 read FICMS90 write SetICMS90;
     property ICMSOutraUF: TCteSefazICMSOutraUF read FICMSOutraUF write SetICMSOutraUF;
     property ICMSSN: TCteSefazICMSSN read FICMSSN write SetICMSSN;
+    property gICMSPrevistoPagtoAntecip: TCteSefazGICMSPrevistoPagtoAntecip read FgICMSPrevistoPagtoAntecip write SetgICMSPrevistoPagtoAntecip;
   end;
   
   /// <summary>
@@ -15103,7 +16246,7 @@ type
     property pDevTrib: Double read FpDevTrib write SetpDevTrib;
     property pDevTribHasValue: Boolean read FpDevTribHasValue write FpDevTribHasValue;
     /// <summary>
-    /// Valor do tributo devolvido. (“cashback” de desconto na própria Nota Fiscal / Fatura).
+    /// Valor do tributo devolvido ("cashback" de desconto na própria Nota Fiscal / Fatura).
     /// </summary>
     property vDevTrib: Double read FvDevTrib write FvDevTrib;
   end;
@@ -15360,6 +16503,54 @@ type
   end;
   
   /// <summary>
+  /// Tributação SN do IBS.
+  /// </summary>
+  TCteSefazGIBSSN = class
+  private
+    FpIBSSN: Double;
+    FvIBSSN: Double;
+  public
+    /// <summary>
+    /// Aliquota do IBS SN.
+    /// </summary>
+    property pIBSSN: Double read FpIBSSN write FpIBSSN;
+    /// <summary>
+    /// Valor do IBS SN.
+    /// </summary>
+    property vIBSSN: Double read FvIBSSN write FvIBSSN;
+  end;
+  
+  /// <summary>
+  /// Tributação SN do CBS.
+  /// </summary>
+  TCteSefazGCBSSN = class
+  private
+    FpCBSSN: Double;
+    FvCBSSN: Double;
+  public
+    /// <summary>
+    /// Aliquota do CBS SN.
+    /// </summary>
+    property pCBSSN: Double read FpCBSSN write FpCBSSN;
+    /// <summary>
+    /// Valor do CBS SN.
+    /// </summary>
+    property vCBSSN: Double read FvCBSSN write FvCBSSN;
+  end;
+  
+  TCteSefazTribSN = class
+  private
+    FgIBSSN: TCteSefazGIBSSN;
+    FgCBSSN: TCteSefazGCBSSN;
+    procedure SetgIBSSN(const Value: TCteSefazGIBSSN);
+    procedure SetgCBSSN(const Value: TCteSefazGCBSSN);
+  public
+    destructor Destroy; override;
+    property gIBSSN: TCteSefazGIBSSN read FgIBSSN write SetgIBSSN;
+    property gCBSSN: TCteSefazGCBSSN read FgCBSSN write SetgCBSSN;
+  end;
+  
+  /// <summary>
   /// Informado conforme indicador no cClassTrib.
   /// </summary>
   TCteSefazEstornoCred = class
@@ -15388,10 +16579,12 @@ type
     FindDoacao: Integer;
     FindDoacaoHasValue: Boolean;
     FgIBSCBS: TCteSefazCIBS;
+    FgTribSN: TCteSefazTribSN;
     FgEstornoCred: TCteSefazEstornoCred;
     procedure SetcClassTrib(const Value: string);
     procedure SetindDoacao(const Value: Integer);
     procedure SetgIBSCBS(const Value: TCteSefazCIBS);
+    procedure SetgTribSN(const Value: TCteSefazTribSN);
     procedure SetgEstornoCred(const Value: TCteSefazEstornoCred);
   public
     destructor Destroy; override;
@@ -15404,6 +16597,7 @@ type
     property indDoacao: Integer read FindDoacao write SetindDoacao;
     property indDoacaoHasValue: Boolean read FindDoacaoHasValue write FindDoacaoHasValue;
     property gIBSCBS: TCteSefazCIBS read FgIBSCBS write SetgIBSCBS;
+    property gTribSN: TCteSefazTribSN read FgTribSN write SetgTribSN;
     property gEstornoCred: TCteSefazEstornoCred read FgEstornoCred write SetgEstornoCred;
   end;
   
@@ -15445,8 +16639,7 @@ type
     property ICMSUFFim: TCteSefazICMSUFFim read FICMSUFFim write SetICMSUFFim;
     property IBSCBS: TCteSefazTribCTe read FIBSCBS write SetIBSCBS;
     /// <summary>
-    /// Valor total do documento fiscal
-    /// (vTPrest + total do IBS + total da CBS).
+    /// Valor total do documento fiscal (vTPrest + IBS + CBS).
     /// </summary>
     property vTotDFe: Double read FvTotDFe write SetvTotDFe;
     property vTotDFeHasValue: Boolean read FvTotDFeHasValue write FvTotDFeHasValue;
@@ -15472,7 +16665,7 @@ type
     /// </summary>
     property idTransacao: string read FidTransacao write FidTransacao;
     /// <summary>
-    /// (Meio de pagamento utilizado (ver IT DFe 2026.001).
+    /// Código do meio de pagamento (ver IT DFe 2026.001).
     /// </summary>
     property tpMeioPgto: string read FtpMeioPgto write FtpMeioPgto;
     /// <summary>
@@ -15481,7 +16674,7 @@ type
     /// </summary>
     property CNPJReceb: string read FCNPJReceb write FCNPJReceb;
     /// <summary>
-    /// CNPJ base da instituição financeira.
+    /// CNPJ base da instituição financeira ou de pagamento.
     /// Informar zeros não significativos.
     /// </summary>
     property CNPJBasePSP: string read FCNPJBasePSP write FCNPJBasePSP;
@@ -17429,7 +18622,7 @@ type
     /// <summary>
     /// Chave de acesso do documento fiscal anterior.
     /// Deverá ser informado para tpOperGov 2 e 3 e vedado para os tipos 1 e 4.
-    /// No caso do toOperGov 2 aceitará apenas uma chave referenciada, no tipo 3 poderá aceitar múltiplas chaves
+    /// No caso do tpOperGov 2 aceitará apenas uma chave referenciada, no tipo 3 poderá aceitar múltiplas chaves
     /// Obs: a chave de acesso deverá ser de um emitente com o mesmo CNPJ base.
     /// </summary>
     property refDFeAnt: stringList read FrefDFeAnt write SetrefDFeAnt;
@@ -17450,6 +18643,19 @@ type
     /// Referência a CTe emitido anteriormente, referente a pagamento antecipado.
     /// </summary>
     property chDFePagAnt: string read FchDFePagAnt write FchDFePagAnt;
+  end;
+  
+  /// <summary>
+  /// Grupo de informações de multa e juros.
+  /// </summary>
+  TCteSimpSefazGMultaJurosSimp = class
+  private
+    FchCTeRef: string;
+  public
+    /// <summary>
+    /// Chave de acesso do CTe Referenciado para cobrar multa e juros.
+    /// </summary>
+    property chCTeRef: string read FchCTeRef write FchCTeRef;
   end;
   
   /// <summary>
@@ -17494,6 +18700,7 @@ type
     FtpPagAnt: Integer;
     FtpPagAntHasValue: Boolean;
     FgPagAntecipado: TCteSimpSefazGPagAntecipadoSimp;
+    FgMultaJuros: TCteSimpSefazGMultaJurosSimp;
     procedure SetcCT(const Value: string);
     procedure Setmod(const Value: Integer);
     procedure SetcDV(const Value: Integer);
@@ -17504,6 +18711,7 @@ type
     procedure SetgCompraGov(const Value: TCteSimpSefazCompraGovReduzidoSimp);
     procedure SettpPagAnt(const Value: Integer);
     procedure SetgPagAntecipado(const Value: TCteSimpSefazGPagAntecipadoSimp);
+    procedure SetgMultaJuros(const Value: TCteSimpSefazGMultaJurosSimp);
   public
     destructor Destroy; override;
     /// <summary>
@@ -17557,8 +18765,9 @@ type
     /// Forma de emissão do CT-e.
     /// Preencher com:
     /// * 1 - Normal
+    /// * 2 - Contingência Offline
     /// * 3 - Regime Especial NFF
-    /// * 4 - EPEC pela SVC
+    /// * 4 - EPEC - Em desativação
     /// * 7 - Autorização pela SVC-RS
     /// * 8 - Autorização pela SVC-SP
     /// </summary>
@@ -17674,6 +18883,7 @@ type
     property tpPagAnt: Integer read FtpPagAnt write SettpPagAnt;
     property tpPagAntHasValue: Boolean read FtpPagAntHasValue write FtpPagAntHasValue;
     property gPagAntecipado: TCteSimpSefazGPagAntecipadoSimp read FgPagAntecipado write SetgPagAntecipado;
+    property gMultaJuros: TCteSimpSefazGMultaJurosSimp read FgMultaJuros write SetgMultaJuros;
   end;
   
   TCteSimpSefazPassSimp = class
@@ -17955,6 +19165,8 @@ type
     FCRTHasValue: Boolean;
     FISUFEmit: string;
     FISUFEmitHasValue: Boolean;
+    FtpRegimeIBSCBS: Integer;
+    FtpRegimeIBSCBSHasValue: Boolean;
     procedure SetCNPJ(const Value: string);
     procedure SetCPF(const Value: string);
     procedure SetIE(const Value: string);
@@ -17964,6 +19176,7 @@ type
     procedure SetenderEmit(const Value: TCteSimpSefazEndeEmiSimp);
     procedure SetCRT(const Value: Integer);
     procedure SetISUFEmit(const Value: string);
+    procedure SettpRegimeIBSCBS(const Value: Integer);
   public
     destructor Destroy; override;
     /// <summary>
@@ -18028,6 +19241,15 @@ type
     /// </summary>
     property ISUFEmit: string read FISUFEmit write SetISUFEmit;
     property ISUFEmitHasValue: Boolean read FISUFEmitHasValue write FISUFEmitHasValue;
+    /// <summary>
+    /// Tipo de Regime de Apuração do IBS e da CBS.
+    /// * 1 - Contribuinte do Simples Nacional (CRT=1 ou 2) com opção pelo regime regular do IBS e da CBS
+    /// * 2 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”1 - Simples Nacional” sem regime regular do IBS e da CBS
+    /// * 3 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”2-Simples Nacional, excesso sublimite de receita bruta” sem regime regular do IBS e da CBS
+    /// * 4 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo Simples Nacional (CRT=1 ou 2), com regime regular do IBS e da CBS
+    /// </summary>
+    property tpRegimeIBSCBS: Integer read FtpRegimeIBSCBS write SettpRegimeIBSCBS;
+    property tpRegimeIBSCBSHasValue: Boolean read FtpRegimeIBSCBSHasValue write FtpRegimeIBSCBSHasValue;
   end;
   
   /// <summary>
@@ -18318,6 +19540,395 @@ type
   end;
   
   /// <summary>
+  /// Grupo de campos do Diferimento.
+  /// </summary>
+  TCteSimpSefazDifSimp = class
+  private
+    FpDif: Double;
+    FvDif: Double;
+  public
+    /// <summary>
+    /// Percentual do diferimento.
+    /// </summary>
+    property pDif: Double read FpDif write FpDif;
+    /// <summary>
+    /// Valor do diferimento.
+    /// </summary>
+    property vDif: Double read FvDif write FvDif;
+  end;
+  
+  /// <summary>
+  /// Grupo de Informações da devolução de tributos.
+  /// </summary>
+  TCteSimpSefazDevTribSimp = class
+  private
+    FpDevTrib: Double;
+    FpDevTribHasValue: Boolean;
+    FvDevTrib: Double;
+    procedure SetpDevTrib(const Value: Double);
+  public
+    /// <summary>
+    /// Percentual de devolução do tributo, conforme LC 214/25 art. 118.
+    /// </summary>
+    property pDevTrib: Double read FpDevTrib write SetpDevTrib;
+    property pDevTribHasValue: Boolean read FpDevTribHasValue write FpDevTribHasValue;
+    /// <summary>
+    /// Valor do tributo devolvido ("cashback" de desconto na própria Nota Fiscal / Fatura).
+    /// </summary>
+    property vDevTrib: Double read FvDevTrib write FvDevTrib;
+  end;
+  
+  /// <summary>
+  /// Grupo de campos da redução de aliquota.
+  /// </summary>
+  TCteSimpSefazRedSimp = class
+  private
+    FpRedAliq: Double;
+    FpAliqEfet: Double;
+  public
+    /// <summary>
+    /// Percentual de redução de aliquota do cClassTrib.
+    /// </summary>
+    property pRedAliq: Double read FpRedAliq write FpRedAliq;
+    /// <summary>
+    /// Aliquota Efetiva que será aplicada a Base de Calculo (em percentual).
+    /// </summary>
+    property pAliqEfet: Double read FpAliqEfet write FpAliqEfet;
+  end;
+  
+  /// <summary>
+  /// Grupo de informações do IBS na UF.
+  /// </summary>
+  TCteSimpSefazGIBSUFSimp = class
+  private
+    FpIBSUF: Double;
+    FgDif: TCteSimpSefazDifSimp;
+    FgDevTrib: TCteSimpSefazDevTribSimp;
+    FgRed: TCteSimpSefazRedSimp;
+    FvIBSUF: Double;
+    procedure SetgDif(const Value: TCteSimpSefazDifSimp);
+    procedure SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
+    procedure SetgRed(const Value: TCteSimpSefazRedSimp);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Aliquota do IBS de competência das UF (em percentual).
+    /// </summary>
+    property pIBSUF: Double read FpIBSUF write FpIBSUF;
+    property gDif: TCteSimpSefazDifSimp read FgDif write SetgDif;
+    property gDevTrib: TCteSimpSefazDevTribSimp read FgDevTrib write SetgDevTrib;
+    property gRed: TCteSimpSefazRedSimp read FgRed write SetgRed;
+    /// <summary>
+    /// Valor do IBS de competência das UF.
+    /// </summary>
+    property vIBSUF: Double read FvIBSUF write FvIBSUF;
+  end;
+  
+  /// <summary>
+  /// Grupo de Informações do IBS no Município.
+  /// </summary>
+  TCteSimpSefazGIBSMunSimp = class
+  private
+    FpIBSMun: Double;
+    FgDif: TCteSimpSefazDifSimp;
+    FgDevTrib: TCteSimpSefazDevTribSimp;
+    FgRed: TCteSimpSefazRedSimp;
+    FvIBSMun: Double;
+    procedure SetgDif(const Value: TCteSimpSefazDifSimp);
+    procedure SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
+    procedure SetgRed(const Value: TCteSimpSefazRedSimp);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Aliquota do IBS Municipal (em percentual).
+    /// </summary>
+    property pIBSMun: Double read FpIBSMun write FpIBSMun;
+    property gDif: TCteSimpSefazDifSimp read FgDif write SetgDif;
+    property gDevTrib: TCteSimpSefazDevTribSimp read FgDevTrib write SetgDevTrib;
+    property gRed: TCteSimpSefazRedSimp read FgRed write SetgRed;
+    /// <summary>
+    /// Valor do IBS Municipal.
+    /// </summary>
+    property vIBSMun: Double read FvIBSMun write FvIBSMun;
+  end;
+  
+  /// <summary>
+  /// Grupo de operações em áreas incentivadas (ALC/ZFM) - CBS (alíquota zero).
+  /// Grupo de informações para identificação de operações em áreas incentivadas (ALC/ZFM) com alíquota zero da CBS, conforme arts. 451 e 466 da LC 214/2025, quando fornecedor e destinatário estiverem nessas áreas, distinguindo a existência de processo aprovado na Suframa.
+  /// </summary>
+  TCteSimpSefazALCZFMCBSSimp = class
+  private
+    FpAliqEfetRegCBS: Double;
+    FvTribRegCBS: Double;
+  public
+    /// <summary>
+    /// Percentual efetivo sem a redução.
+    /// Alíquota efetiva de referência da CBS aplicável à operação fora de áreas ou regimes incentivados.
+    /// </summary>
+    property pAliqEfetRegCBS: Double read FpAliqEfetRegCBS write FpAliqEfetRegCBS;
+    /// <summary>
+    /// Valor efetivo sem a redução.
+    /// Valor da CBS calculado para a operação fora de áreas ou regimes incentivado.
+    /// </summary>
+    property vTribRegCBS: Double read FvTribRegCBS write FvTribRegCBS;
+  end;
+  
+  /// <summary>
+  /// Grupo de Tributação da CBS.
+  /// </summary>
+  TCteSimpSefazGCBSSimp = class
+  private
+    FpCBS: Double;
+    FgDif: TCteSimpSefazDifSimp;
+    FgDevTrib: TCteSimpSefazDevTribSimp;
+    FgRed: TCteSimpSefazRedSimp;
+    FgALCZFMCBS: TCteSimpSefazALCZFMCBSSimp;
+    FvCBS: Double;
+    procedure SetgDif(const Value: TCteSimpSefazDifSimp);
+    procedure SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
+    procedure SetgRed(const Value: TCteSimpSefazRedSimp);
+    procedure SetgALCZFMCBS(const Value: TCteSimpSefazALCZFMCBSSimp);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Aliquota da CBS (em percentual).
+    /// </summary>
+    property pCBS: Double read FpCBS write FpCBS;
+    property gDif: TCteSimpSefazDifSimp read FgDif write SetgDif;
+    property gDevTrib: TCteSimpSefazDevTribSimp read FgDevTrib write SetgDevTrib;
+    property gRed: TCteSimpSefazRedSimp read FgRed write SetgRed;
+    property gALCZFMCBS: TCteSimpSefazALCZFMCBSSimp read FgALCZFMCBS write SetgALCZFMCBS;
+    /// <summary>
+    /// Valor da CBS.
+    /// </summary>
+    property vCBS: Double read FvCBS write FvCBS;
+  end;
+  
+  /// <summary>
+  /// Grupo de informações da Tributação Regular. Informar como seria a tributação caso não cumprida a condição resolutória/suspensiva. Exemplo 1: Art. 442, §4. Operações com ZFM e ALC. Exemplo 2: Operações com suspensão do tributo.
+  /// </summary>
+  TCteSimpSefazTribRegularSimp = class
+  private
+    FCSTReg: string;
+    FcClassTribReg: string;
+    FpAliqEfetRegIBSUF: Double;
+    FvTribRegIBSUF: Double;
+    FpAliqEfetRegIBSMun: Double;
+    FvTribRegIBSMun: Double;
+    FpAliqEfetRegCBS: Double;
+    FvTribRegCBS: Double;
+  public
+    /// <summary>
+    /// Código da Situação Tributária do IBS e CBS.
+    /// Informar qual seria o CST caso não cumprida a condição resolutória/suspensiva.
+    /// </summary>
+    property CSTReg: string read FCSTReg write FCSTReg;
+    /// <summary>
+    /// Informar qual seria o cClassTrib caso não cumprida a condição resolutória/suspensiva.
+    /// </summary>
+    property cClassTribReg: string read FcClassTribReg write FcClassTribReg;
+    /// <summary>
+    /// Alíquota do IBS da UF.
+    /// Informar como seria a Alíquota caso não cumprida a condição resolutória/suspensiva.
+    /// </summary>
+    property pAliqEfetRegIBSUF: Double read FpAliqEfetRegIBSUF write FpAliqEfetRegIBSUF;
+    /// <summary>
+    /// Valor do IBS da UF.
+    /// Informar como seria o valor do Tributo caso não cumprida a condição resolutória/suspensiva.
+    /// </summary>
+    property vTribRegIBSUF: Double read FvTribRegIBSUF write FvTribRegIBSUF;
+    /// <summary>
+    /// Alíquota do IBS do Município.
+    /// Informar como seria a Alíquota caso não cumprida a condição resolutória/suspensiva.
+    /// </summary>
+    property pAliqEfetRegIBSMun: Double read FpAliqEfetRegIBSMun write FpAliqEfetRegIBSMun;
+    /// <summary>
+    /// Valor do IBS do Município.
+    /// Informar como seria o valor do Tributo caso não cumprida a condição resolutória/suspensiva.
+    /// </summary>
+    property vTribRegIBSMun: Double read FvTribRegIBSMun write FvTribRegIBSMun;
+    /// <summary>
+    /// Alíquota da CBS.
+    /// Informar como seria a Alíquota caso não cumprida a condição resolutória/suspensiva.
+    /// </summary>
+    property pAliqEfetRegCBS: Double read FpAliqEfetRegCBS write FpAliqEfetRegCBS;
+    /// <summary>
+    /// Valor da CBS.
+    /// Informar como seria o valor do Tributo caso não cumprida a condição resolutória/suspensiva.
+    /// </summary>
+    property vTribRegCBS: Double read FvTribRegCBS write FvTribRegCBS;
+  end;
+  
+  /// <summary>
+  /// Grupo de informações da composição do valor do IBS e da CBS em compras governamental.
+  /// </summary>
+  TCteSimpSefazTribCompraGovSimp = class
+  private
+    FpAliqIBSUF: Double;
+    FpAliqIBSUFHasValue: Boolean;
+    FvTribIBSUF: Double;
+    FpAliqIBSMun: Double;
+    FpAliqIBSMunHasValue: Boolean;
+    FvTribIBSMun: Double;
+    FpAliqCBS: Double;
+    FpAliqCBSHasValue: Boolean;
+    FvTribCBS: Double;
+    procedure SetpAliqIBSUF(const Value: Double);
+    procedure SetpAliqIBSMun(const Value: Double);
+    procedure SetpAliqCBS(const Value: Double);
+  public
+    property pAliqIBSUF: Double read FpAliqIBSUF write SetpAliqIBSUF;
+    property pAliqIBSUFHasValue: Boolean read FpAliqIBSUFHasValue write FpAliqIBSUFHasValue;
+    /// <summary>
+    /// Valor que seria devido a UF, sem aplicação do Art. 473. da LC 214/2025.
+    /// </summary>
+    property vTribIBSUF: Double read FvTribIBSUF write FvTribIBSUF;
+    property pAliqIBSMun: Double read FpAliqIBSMun write SetpAliqIBSMun;
+    property pAliqIBSMunHasValue: Boolean read FpAliqIBSMunHasValue write FpAliqIBSMunHasValue;
+    /// <summary>
+    /// Valor que seria devido ao município, sem aplicação do Art. 473. da LC 214/2025.
+    /// </summary>
+    property vTribIBSMun: Double read FvTribIBSMun write FvTribIBSMun;
+    property pAliqCBS: Double read FpAliqCBS write SetpAliqCBS;
+    property pAliqCBSHasValue: Boolean read FpAliqCBSHasValue write FpAliqCBSHasValue;
+    /// <summary>
+    /// Valor que seria devido a CBS, sem aplicação do Art. 473. da LC 214/2025.
+    /// </summary>
+    property vTribCBS: Double read FvTribCBS write FvTribCBS;
+  end;
+  
+  TCteSimpSefazCIBSSimp = class
+  private
+    FvBC: Double;
+    FgIBSUF: TCteSimpSefazGIBSUFSimp;
+    FgIBSMun: TCteSimpSefazGIBSMunSimp;
+    FvIBS: Double;
+    FgCBS: TCteSimpSefazGCBSSimp;
+    FgTribRegular: TCteSimpSefazTribRegularSimp;
+    FgTribCompraGov: TCteSimpSefazTribCompraGovSimp;
+    procedure SetgIBSUF(const Value: TCteSimpSefazGIBSUFSimp);
+    procedure SetgIBSMun(const Value: TCteSimpSefazGIBSMunSimp);
+    procedure SetgCBS(const Value: TCteSimpSefazGCBSSimp);
+    procedure SetgTribRegular(const Value: TCteSimpSefazTribRegularSimp);
+    procedure SetgTribCompraGov(const Value: TCteSimpSefazTribCompraGovSimp);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    /// <summary>
+    /// Valor do BC.
+    /// </summary>
+    property vBC: Double read FvBC write FvBC;
+    property gIBSUF: TCteSimpSefazGIBSUFSimp read FgIBSUF write SetgIBSUF;
+    property gIBSMun: TCteSimpSefazGIBSMunSimp read FgIBSMun write SetgIBSMun;
+    /// <summary>
+    /// Valor do IBS.
+    /// </summary>
+    property vIBS: Double read FvIBS write FvIBS;
+    property gCBS: TCteSimpSefazGCBSSimp read FgCBS write SetgCBS;
+    property gTribRegular: TCteSimpSefazTribRegularSimp read FgTribRegular write SetgTribRegular;
+    property gTribCompraGov: TCteSimpSefazTribCompraGovSimp read FgTribCompraGov write SetgTribCompraGov;
+  end;
+  
+  /// <summary>
+  /// Tributação SN do IBS.
+  /// </summary>
+  TCteSimpSefazGIBSSNSimp = class
+  private
+    FpIBSSN: Double;
+    FvIBSSN: Double;
+  public
+    /// <summary>
+    /// Aliquota do IBS SN.
+    /// </summary>
+    property pIBSSN: Double read FpIBSSN write FpIBSSN;
+    /// <summary>
+    /// Valor do IBS SN.
+    /// </summary>
+    property vIBSSN: Double read FvIBSSN write FvIBSSN;
+  end;
+  
+  /// <summary>
+  /// Tributação SN do CBS.
+  /// </summary>
+  TCteSimpSefazGCBSSNSimp = class
+  private
+    FpCBSSN: Double;
+    FvCBSSN: Double;
+  public
+    /// <summary>
+    /// Aliquota do CBS SN.
+    /// </summary>
+    property pCBSSN: Double read FpCBSSN write FpCBSSN;
+    /// <summary>
+    /// Valor do CBS SN.
+    /// </summary>
+    property vCBSSN: Double read FvCBSSN write FvCBSSN;
+  end;
+  
+  TCteSimpSefazTribSNSimp = class
+  private
+    FgIBSSN: TCteSimpSefazGIBSSNSimp;
+    FgCBSSN: TCteSimpSefazGCBSSNSimp;
+    procedure SetgIBSSN(const Value: TCteSimpSefazGIBSSNSimp);
+    procedure SetgCBSSN(const Value: TCteSimpSefazGCBSSNSimp);
+  public
+    destructor Destroy; override;
+    property gIBSSN: TCteSimpSefazGIBSSNSimp read FgIBSSN write SetgIBSSN;
+    property gCBSSN: TCteSimpSefazGCBSSNSimp read FgCBSSN write SetgCBSSN;
+  end;
+  
+  /// <summary>
+  /// Informado conforme indicador no cClassTrib.
+  /// </summary>
+  TCteSimpSefazEstornoCredSimp = class
+  private
+    FvIBSEstCred: Double;
+    FvCBSEstCred: Double;
+  public
+    /// <summary>
+    /// Valor do IBS a ser estornado.
+    /// </summary>
+    property vIBSEstCred: Double read FvIBSEstCred write FvIBSEstCred;
+    /// <summary>
+    /// Valor da CBS a ser estornada.
+    /// </summary>
+    property vCBSEstCred: Double read FvCBSEstCred write FvCBSEstCred;
+  end;
+  
+  /// <summary>
+  /// Grupo de informações do IBS e CBS.
+  /// </summary>
+  TCteSimpSefazTribCTeSimp = class
+  private
+    FCST: string;
+    FcClassTrib: string;
+    FcClassTribHasValue: Boolean;
+    FindDoacao: Integer;
+    FindDoacaoHasValue: Boolean;
+    FgIBSCBS: TCteSimpSefazCIBSSimp;
+    FgTribSN: TCteSimpSefazTribSNSimp;
+    FgEstornoCred: TCteSimpSefazEstornoCredSimp;
+    procedure SetcClassTrib(const Value: string);
+    procedure SetindDoacao(const Value: Integer);
+    procedure SetgIBSCBS(const Value: TCteSimpSefazCIBSSimp);
+    procedure SetgTribSN(const Value: TCteSimpSefazTribSNSimp);
+    procedure SetgEstornoCred(const Value: TCteSimpSefazEstornoCredSimp);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Código Situação Tributária do IBS/CBS.
+    /// </summary>
+    property CST: string read FCST write FCST;
+    property cClassTrib: string read FcClassTrib write SetcClassTrib;
+    property cClassTribHasValue: Boolean read FcClassTribHasValue write FcClassTribHasValue;
+    property indDoacao: Integer read FindDoacao write SetindDoacao;
+    property indDoacaoHasValue: Boolean read FindDoacaoHasValue write FindDoacaoHasValue;
+    property gIBSCBS: TCteSimpSefazCIBSSimp read FgIBSCBS write SetgIBSCBS;
+    property gTribSN: TCteSimpSefazTribSNSimp read FgTribSN write SetgTribSN;
+    property gEstornoCred: TCteSimpSefazEstornoCredSimp read FgEstornoCred write SetgEstornoCred;
+  end;
+  
+  /// <summary>
   /// Lacres das Unidades de Carga.
   /// </summary>
   TCteSimpSefazLacUnidCargaSimp = class
@@ -18528,11 +20139,16 @@ type
     FcMunFim: string;
     FxMunFim: string;
     FvPrest: Double;
+    FvPrestLiq: Double;
+    FvPrestLiqHasValue: Boolean;
     FvRec: Double;
     FComp: TCteSimpSefazCompSimpList;
+    FIBSCBS: TCteSimpSefazTribCTeSimp;
     FinfNFe: TCteSimpSefazInfNFeSimpList;
     FinfDocAnt: TCteSimpSefazInfDocAntSimpList;
+    procedure SetvPrestLiq(const Value: Double);
     procedure SetComp(const Value: TCteSimpSefazCompSimpList);
+    procedure SetIBSCBS(const Value: TCteSimpSefazTribCTeSimp);
     procedure SetinfNFe(const Value: TCteSimpSefazInfNFeSimpList);
     procedure SetinfDocAnt(const Value: TCteSimpSefazInfDocAntSimpList);
   public
@@ -18563,14 +20179,19 @@ type
     property xMunFim: string read FxMunFim write FxMunFim;
     /// <summary>
     /// Valorl da Prestação do Serviço.
-    /// Pode conter zeros quando o CT-e for de complemento de ICMS.
     /// </summary>
     property vPrest: Double read FvPrest write FvPrest;
+    /// <summary>
+    /// Valor Líquido da Prestação SEM tributos.
+    /// </summary>
+    property vPrestLiq: Double read FvPrestLiq write SetvPrestLiq;
+    property vPrestLiqHasValue: Boolean read FvPrestLiqHasValue write FvPrestLiqHasValue;
     /// <summary>
     /// Valor a Receber.
     /// </summary>
     property vRec: Double read FvRec write FvRec;
     property Comp: TCteSimpSefazCompSimpList read FComp write SetComp;
+    property IBSCBS: TCteSimpSefazTribCTeSimp read FIBSCBS write SetIBSCBS;
     property infNFe: TCteSimpSefazInfNFeSimpList read FinfNFe write SetinfNFe;
     property infDocAnt: TCteSimpSefazInfDocAntSimpList read FinfDocAnt write SetinfDocAnt;
   end;
@@ -19790,6 +21411,22 @@ type
   end;
   
   /// <summary>
+  /// Grupo utilizado exclusivamente na determinação da BC de IBS e CBS em cenários específicos de pagamento antecipado.
+  /// informar nas hipóteses:
+  /// * tpPagAnt = 1 - Pagamento Antecipado.
+  /// </summary>
+  TCteSimpSefazGICMSPrevistoPagtoAntecipSimp = class
+  private
+    FvICMSPrevisto: Double;
+  public
+    /// <summary>
+    /// Valor do ICMS a incidir no momento do fornecimento futuro.
+    /// Observação: Em cenários onde não há valor de ICMS devido, informar 0.
+    /// </summary>
+    property vICMSPrevisto: Double read FvICMSPrevisto write FvICMSPrevisto;
+  end;
+  
+  /// <summary>
   /// Informações relativas ao ICMS.
   /// </summary>
   TCteSimpSefazImpSimp = class
@@ -19801,6 +21438,7 @@ type
     FICMS90: TCteSimpSefazICMS90Simp;
     FICMSOutraUF: TCteSimpSefazICMSOutraUFSimp;
     FICMSSN: TCteSimpSefazICMSSNSimp;
+    FgICMSPrevistoPagtoAntecip: TCteSimpSefazGICMSPrevistoPagtoAntecipSimp;
     procedure SetICMS00(const Value: TCteSimpSefazICMS00Simp);
     procedure SetICMS20(const Value: TCteSimpSefazICMS20Simp);
     procedure SetICMS45(const Value: TCteSimpSefazICMS45Simp);
@@ -19808,6 +21446,7 @@ type
     procedure SetICMS90(const Value: TCteSimpSefazICMS90Simp);
     procedure SetICMSOutraUF(const Value: TCteSimpSefazICMSOutraUFSimp);
     procedure SetICMSSN(const Value: TCteSimpSefazICMSSNSimp);
+    procedure SetgICMSPrevistoPagtoAntecip(const Value: TCteSimpSefazGICMSPrevistoPagtoAntecipSimp);
   public
     destructor Destroy; override;
     property ICMS00: TCteSimpSefazICMS00Simp read FICMS00 write SetICMS00;
@@ -19817,6 +21456,7 @@ type
     property ICMS90: TCteSimpSefazICMS90Simp read FICMS90 write SetICMS90;
     property ICMSOutraUF: TCteSimpSefazICMSOutraUFSimp read FICMSOutraUF write SetICMSOutraUF;
     property ICMSSN: TCteSimpSefazICMSSNSimp read FICMSSN write SetICMSSN;
+    property gICMSPrevistoPagtoAntecip: TCteSimpSefazGICMSPrevistoPagtoAntecipSimp read FgICMSPrevistoPagtoAntecip write SetgICMSPrevistoPagtoAntecip;
   end;
   
   /// <summary>
@@ -19864,344 +21504,6 @@ type
     /// Valor do ICMS de partilha para a UF de início da prestação do serviço de transporte.
     /// </summary>
     property vICMSUFIni: Double read FvICMSUFIni write FvICMSUFIni;
-  end;
-  
-  /// <summary>
-  /// Grupo de campos do Diferimento.
-  /// </summary>
-  TCteSimpSefazDifSimp = class
-  private
-    FpDif: Double;
-    FvDif: Double;
-  public
-    /// <summary>
-    /// Percentual do diferimento.
-    /// </summary>
-    property pDif: Double read FpDif write FpDif;
-    /// <summary>
-    /// Valor do diferimento.
-    /// </summary>
-    property vDif: Double read FvDif write FvDif;
-  end;
-  
-  /// <summary>
-  /// Grupo de Informações da devolução de tributos.
-  /// </summary>
-  TCteSimpSefazDevTribSimp = class
-  private
-    FpDevTrib: Double;
-    FpDevTribHasValue: Boolean;
-    FvDevTrib: Double;
-    procedure SetpDevTrib(const Value: Double);
-  public
-    /// <summary>
-    /// Percentual de devolução do tributo, conforme LC 214/25 art. 118.
-    /// </summary>
-    property pDevTrib: Double read FpDevTrib write SetpDevTrib;
-    property pDevTribHasValue: Boolean read FpDevTribHasValue write FpDevTribHasValue;
-    /// <summary>
-    /// Valor do tributo devolvido. (“cashback” de desconto na própria Nota Fiscal / Fatura).
-    /// </summary>
-    property vDevTrib: Double read FvDevTrib write FvDevTrib;
-  end;
-  
-  /// <summary>
-  /// Grupo de campos da redução de aliquota.
-  /// </summary>
-  TCteSimpSefazRedSimp = class
-  private
-    FpRedAliq: Double;
-    FpAliqEfet: Double;
-  public
-    /// <summary>
-    /// Percentual de redução de aliquota do cClassTrib.
-    /// </summary>
-    property pRedAliq: Double read FpRedAliq write FpRedAliq;
-    /// <summary>
-    /// Aliquota Efetiva que será aplicada a Base de Calculo (em percentual).
-    /// </summary>
-    property pAliqEfet: Double read FpAliqEfet write FpAliqEfet;
-  end;
-  
-  /// <summary>
-  /// Grupo de informações do IBS na UF.
-  /// </summary>
-  TCteSimpSefazGIBSUFSimp = class
-  private
-    FpIBSUF: Double;
-    FgDif: TCteSimpSefazDifSimp;
-    FgDevTrib: TCteSimpSefazDevTribSimp;
-    FgRed: TCteSimpSefazRedSimp;
-    FvIBSUF: Double;
-    procedure SetgDif(const Value: TCteSimpSefazDifSimp);
-    procedure SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
-    procedure SetgRed(const Value: TCteSimpSefazRedSimp);
-  public
-    destructor Destroy; override;
-    /// <summary>
-    /// Aliquota do IBS de competência das UF (em percentual).
-    /// </summary>
-    property pIBSUF: Double read FpIBSUF write FpIBSUF;
-    property gDif: TCteSimpSefazDifSimp read FgDif write SetgDif;
-    property gDevTrib: TCteSimpSefazDevTribSimp read FgDevTrib write SetgDevTrib;
-    property gRed: TCteSimpSefazRedSimp read FgRed write SetgRed;
-    /// <summary>
-    /// Valor do IBS de competência das UF.
-    /// </summary>
-    property vIBSUF: Double read FvIBSUF write FvIBSUF;
-  end;
-  
-  /// <summary>
-  /// Grupo de Informações do IBS no Município.
-  /// </summary>
-  TCteSimpSefazGIBSMunSimp = class
-  private
-    FpIBSMun: Double;
-    FgDif: TCteSimpSefazDifSimp;
-    FgDevTrib: TCteSimpSefazDevTribSimp;
-    FgRed: TCteSimpSefazRedSimp;
-    FvIBSMun: Double;
-    procedure SetgDif(const Value: TCteSimpSefazDifSimp);
-    procedure SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
-    procedure SetgRed(const Value: TCteSimpSefazRedSimp);
-  public
-    destructor Destroy; override;
-    /// <summary>
-    /// Aliquota do IBS Municipal (em percentual).
-    /// </summary>
-    property pIBSMun: Double read FpIBSMun write FpIBSMun;
-    property gDif: TCteSimpSefazDifSimp read FgDif write SetgDif;
-    property gDevTrib: TCteSimpSefazDevTribSimp read FgDevTrib write SetgDevTrib;
-    property gRed: TCteSimpSefazRedSimp read FgRed write SetgRed;
-    /// <summary>
-    /// Valor do IBS Municipal.
-    /// </summary>
-    property vIBSMun: Double read FvIBSMun write FvIBSMun;
-  end;
-  
-  /// <summary>
-  /// Grupo de operações em áreas incentivadas (ALC/ZFM) - CBS (alíquota zero).
-  /// Grupo de informações para identificação de operações em áreas incentivadas (ALC/ZFM) com alíquota zero da CBS, conforme arts. 451 e 466 da LC 214/2025, quando fornecedor e destinatário estiverem nessas áreas, distinguindo a existência de processo aprovado na Suframa.
-  /// </summary>
-  TCteSimpSefazALCZFMCBSSimp = class
-  private
-    FpAliqEfetRegCBS: Double;
-    FvTribRegCBS: Double;
-  public
-    /// <summary>
-    /// Percentual efetivo sem a redução.
-    /// Alíquota efetiva de referência da CBS aplicável à operação fora de áreas ou regimes incentivados.
-    /// </summary>
-    property pAliqEfetRegCBS: Double read FpAliqEfetRegCBS write FpAliqEfetRegCBS;
-    /// <summary>
-    /// Valor efetivo sem a redução.
-    /// Valor da CBS calculado para a operação fora de áreas ou regimes incentivado.
-    /// </summary>
-    property vTribRegCBS: Double read FvTribRegCBS write FvTribRegCBS;
-  end;
-  
-  /// <summary>
-  /// Grupo de Tributação da CBS.
-  /// </summary>
-  TCteSimpSefazGCBSSimp = class
-  private
-    FpCBS: Double;
-    FgDif: TCteSimpSefazDifSimp;
-    FgDevTrib: TCteSimpSefazDevTribSimp;
-    FgRed: TCteSimpSefazRedSimp;
-    FgALCZFMCBS: TCteSimpSefazALCZFMCBSSimp;
-    FvCBS: Double;
-    procedure SetgDif(const Value: TCteSimpSefazDifSimp);
-    procedure SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
-    procedure SetgRed(const Value: TCteSimpSefazRedSimp);
-    procedure SetgALCZFMCBS(const Value: TCteSimpSefazALCZFMCBSSimp);
-  public
-    destructor Destroy; override;
-    /// <summary>
-    /// Aliquota da CBS (em percentual).
-    /// </summary>
-    property pCBS: Double read FpCBS write FpCBS;
-    property gDif: TCteSimpSefazDifSimp read FgDif write SetgDif;
-    property gDevTrib: TCteSimpSefazDevTribSimp read FgDevTrib write SetgDevTrib;
-    property gRed: TCteSimpSefazRedSimp read FgRed write SetgRed;
-    property gALCZFMCBS: TCteSimpSefazALCZFMCBSSimp read FgALCZFMCBS write SetgALCZFMCBS;
-    /// <summary>
-    /// Valor da CBS.
-    /// </summary>
-    property vCBS: Double read FvCBS write FvCBS;
-  end;
-  
-  /// <summary>
-  /// Grupo de informações da Tributação Regular. Informar como seria a tributação caso não cumprida a condição resolutória/suspensiva. Exemplo 1: Art. 442, §4. Operações com ZFM e ALC. Exemplo 2: Operações com suspensão do tributo.
-  /// </summary>
-  TCteSimpSefazTribRegularSimp = class
-  private
-    FCSTReg: string;
-    FcClassTribReg: string;
-    FpAliqEfetRegIBSUF: Double;
-    FvTribRegIBSUF: Double;
-    FpAliqEfetRegIBSMun: Double;
-    FvTribRegIBSMun: Double;
-    FpAliqEfetRegCBS: Double;
-    FvTribRegCBS: Double;
-  public
-    /// <summary>
-    /// Código da Situação Tributária do IBS e CBS.
-    /// Informar qual seria o CST caso não cumprida a condição resolutória/suspensiva.
-    /// </summary>
-    property CSTReg: string read FCSTReg write FCSTReg;
-    /// <summary>
-    /// Informar qual seria o cClassTrib caso não cumprida a condição resolutória/suspensiva.
-    /// </summary>
-    property cClassTribReg: string read FcClassTribReg write FcClassTribReg;
-    /// <summary>
-    /// Alíquota do IBS da UF.
-    /// Informar como seria a Alíquota caso não cumprida a condição resolutória/suspensiva.
-    /// </summary>
-    property pAliqEfetRegIBSUF: Double read FpAliqEfetRegIBSUF write FpAliqEfetRegIBSUF;
-    /// <summary>
-    /// Valor do IBS da UF.
-    /// Informar como seria o valor do Tributo caso não cumprida a condição resolutória/suspensiva.
-    /// </summary>
-    property vTribRegIBSUF: Double read FvTribRegIBSUF write FvTribRegIBSUF;
-    /// <summary>
-    /// Alíquota do IBS do Município.
-    /// Informar como seria a Alíquota caso não cumprida a condição resolutória/suspensiva.
-    /// </summary>
-    property pAliqEfetRegIBSMun: Double read FpAliqEfetRegIBSMun write FpAliqEfetRegIBSMun;
-    /// <summary>
-    /// Valor do IBS do Município.
-    /// Informar como seria o valor do Tributo caso não cumprida a condição resolutória/suspensiva.
-    /// </summary>
-    property vTribRegIBSMun: Double read FvTribRegIBSMun write FvTribRegIBSMun;
-    /// <summary>
-    /// Alíquota da CBS.
-    /// Informar como seria a Alíquota caso não cumprida a condição resolutória/suspensiva.
-    /// </summary>
-    property pAliqEfetRegCBS: Double read FpAliqEfetRegCBS write FpAliqEfetRegCBS;
-    /// <summary>
-    /// Valor da CBS.
-    /// Informar como seria o valor do Tributo caso não cumprida a condição resolutória/suspensiva.
-    /// </summary>
-    property vTribRegCBS: Double read FvTribRegCBS write FvTribRegCBS;
-  end;
-  
-  /// <summary>
-  /// Grupo de informações da composição do valor do IBS e da CBS em compras governamental.
-  /// </summary>
-  TCteSimpSefazTribCompraGovSimp = class
-  private
-    FpAliqIBSUF: Double;
-    FpAliqIBSUFHasValue: Boolean;
-    FvTribIBSUF: Double;
-    FpAliqIBSMun: Double;
-    FpAliqIBSMunHasValue: Boolean;
-    FvTribIBSMun: Double;
-    FpAliqCBS: Double;
-    FpAliqCBSHasValue: Boolean;
-    FvTribCBS: Double;
-    procedure SetpAliqIBSUF(const Value: Double);
-    procedure SetpAliqIBSMun(const Value: Double);
-    procedure SetpAliqCBS(const Value: Double);
-  public
-    property pAliqIBSUF: Double read FpAliqIBSUF write SetpAliqIBSUF;
-    property pAliqIBSUFHasValue: Boolean read FpAliqIBSUFHasValue write FpAliqIBSUFHasValue;
-    /// <summary>
-    /// Valor que seria devido a UF, sem aplicação do Art. 473. da LC 214/2025.
-    /// </summary>
-    property vTribIBSUF: Double read FvTribIBSUF write FvTribIBSUF;
-    property pAliqIBSMun: Double read FpAliqIBSMun write SetpAliqIBSMun;
-    property pAliqIBSMunHasValue: Boolean read FpAliqIBSMunHasValue write FpAliqIBSMunHasValue;
-    /// <summary>
-    /// Valor que seria devido ao município, sem aplicação do Art. 473. da LC 214/2025.
-    /// </summary>
-    property vTribIBSMun: Double read FvTribIBSMun write FvTribIBSMun;
-    property pAliqCBS: Double read FpAliqCBS write SetpAliqCBS;
-    property pAliqCBSHasValue: Boolean read FpAliqCBSHasValue write FpAliqCBSHasValue;
-    /// <summary>
-    /// Valor que seria devido a CBS, sem aplicação do Art. 473. da LC 214/2025.
-    /// </summary>
-    property vTribCBS: Double read FvTribCBS write FvTribCBS;
-  end;
-  
-  TCteSimpSefazCIBSSimp = class
-  private
-    FvBC: Double;
-    FgIBSUF: TCteSimpSefazGIBSUFSimp;
-    FgIBSMun: TCteSimpSefazGIBSMunSimp;
-    FvIBS: Double;
-    FgCBS: TCteSimpSefazGCBSSimp;
-    FgTribRegular: TCteSimpSefazTribRegularSimp;
-    FgTribCompraGov: TCteSimpSefazTribCompraGovSimp;
-    procedure SetgIBSUF(const Value: TCteSimpSefazGIBSUFSimp);
-    procedure SetgIBSMun(const Value: TCteSimpSefazGIBSMunSimp);
-    procedure SetgCBS(const Value: TCteSimpSefazGCBSSimp);
-    procedure SetgTribRegular(const Value: TCteSimpSefazTribRegularSimp);
-    procedure SetgTribCompraGov(const Value: TCteSimpSefazTribCompraGovSimp);
-  public
-    constructor Create;
-    destructor Destroy; override;
-    /// <summary>
-    /// Valor do BC.
-    /// </summary>
-    property vBC: Double read FvBC write FvBC;
-    property gIBSUF: TCteSimpSefazGIBSUFSimp read FgIBSUF write SetgIBSUF;
-    property gIBSMun: TCteSimpSefazGIBSMunSimp read FgIBSMun write SetgIBSMun;
-    /// <summary>
-    /// Valor do IBS.
-    /// </summary>
-    property vIBS: Double read FvIBS write FvIBS;
-    property gCBS: TCteSimpSefazGCBSSimp read FgCBS write SetgCBS;
-    property gTribRegular: TCteSimpSefazTribRegularSimp read FgTribRegular write SetgTribRegular;
-    property gTribCompraGov: TCteSimpSefazTribCompraGovSimp read FgTribCompraGov write SetgTribCompraGov;
-  end;
-  
-  /// <summary>
-  /// Informado conforme indicador no cClassTrib.
-  /// </summary>
-  TCteSimpSefazEstornoCredSimp = class
-  private
-    FvIBSEstCred: Double;
-    FvCBSEstCred: Double;
-  public
-    /// <summary>
-    /// Valor do IBS a ser estornado.
-    /// </summary>
-    property vIBSEstCred: Double read FvIBSEstCred write FvIBSEstCred;
-    /// <summary>
-    /// Valor da CBS a ser estornada.
-    /// </summary>
-    property vCBSEstCred: Double read FvCBSEstCred write FvCBSEstCred;
-  end;
-  
-  /// <summary>
-  /// Grupo de informações do IBS e CBS.
-  /// </summary>
-  TCteSimpSefazTribCTeSimp = class
-  private
-    FCST: string;
-    FcClassTrib: string;
-    FcClassTribHasValue: Boolean;
-    FindDoacao: Integer;
-    FindDoacaoHasValue: Boolean;
-    FgIBSCBS: TCteSimpSefazCIBSSimp;
-    FgEstornoCred: TCteSimpSefazEstornoCredSimp;
-    procedure SetcClassTrib(const Value: string);
-    procedure SetindDoacao(const Value: Integer);
-    procedure SetgIBSCBS(const Value: TCteSimpSefazCIBSSimp);
-    procedure SetgEstornoCred(const Value: TCteSimpSefazEstornoCredSimp);
-  public
-    destructor Destroy; override;
-    /// <summary>
-    /// Código Situação Tributária do IBS/CBS.
-    /// </summary>
-    property CST: string read FCST write FCST;
-    property cClassTrib: string read FcClassTrib write SetcClassTrib;
-    property cClassTribHasValue: Boolean read FcClassTribHasValue write FcClassTribHasValue;
-    property indDoacao: Integer read FindDoacao write SetindDoacao;
-    property indDoacaoHasValue: Boolean read FindDoacaoHasValue write FindDoacaoHasValue;
-    property gIBSCBS: TCteSimpSefazCIBSSimp read FgIBSCBS write SetgIBSCBS;
-    property gEstornoCred: TCteSimpSefazEstornoCredSimp read FgEstornoCred write SetgEstornoCred;
   end;
   
   /// <summary>
@@ -20260,7 +21562,7 @@ type
     /// </summary>
     property idTransacao: string read FidTransacao write FidTransacao;
     /// <summary>
-    /// (Meio de pagamento utilizado (ver IT DFe 2026.001).
+    /// Código do meio de pagamento (ver IT DFe 2026.001).
     /// </summary>
     property tpMeioPgto: string read FtpMeioPgto write FtpMeioPgto;
     /// <summary>
@@ -20269,7 +21571,7 @@ type
     /// </summary>
     property CNPJReceb: string read FCNPJReceb write FCNPJReceb;
     /// <summary>
-    /// CNPJ base da instituição financeira.
+    /// CNPJ base da instituição financeira ou de pagamento.
     /// Informar zeros não significativos.
     /// </summary>
     property CNPJBasePSP: string read FCNPJBasePSP write FCNPJBasePSP;
@@ -20292,28 +21594,191 @@ type
   end;
   
   /// <summary>
+  /// Totalização do IBS de competência da UF.
+  /// </summary>
+  TCteSimpSefazGIBSGIBSUFSimp = class
+  private
+    FvDif: Double;
+    FvDevTrib: Double;
+    FvIBSUF: Double;
+  public
+    /// <summary>
+    /// Total do Diferimento.
+    /// </summary>
+    property vDif: Double read FvDif write FvDif;
+    /// <summary>
+    /// Total de devoluções de tributos.
+    /// </summary>
+    property vDevTrib: Double read FvDevTrib write FvDevTrib;
+    /// <summary>
+    /// Valor total do IBS Estadual.
+    /// </summary>
+    property vIBSUF: Double read FvIBSUF write FvIBSUF;
+  end;
+  
+  /// <summary>
+  /// Totalização do IBS de competência Municipal.
+  /// </summary>
+  TCteSimpSefazGIBSGIBSMunSimp = class
+  private
+    FvDif: Double;
+    FvDevTrib: Double;
+    FvIBSMun: Double;
+  public
+    /// <summary>
+    /// Total do Diferimento.
+    /// </summary>
+    property vDif: Double read FvDif write FvDif;
+    /// <summary>
+    /// Total de devoluções de tributos.
+    /// </summary>
+    property vDevTrib: Double read FvDevTrib write FvDevTrib;
+    /// <summary>
+    /// Valor total do IBS Municipal.
+    /// </summary>
+    property vIBSMun: Double read FvIBSMun write FvIBSMun;
+  end;
+  
+  /// <summary>
+  /// Totalização do IBS.
+  /// </summary>
+  TCteSimpSefazGIBSSimp = class
+  private
+    FgIBSUF: TCteSimpSefazGIBSGIBSUFSimp;
+    FgIBSMun: TCteSimpSefazGIBSGIBSMunSimp;
+    FvIBS: Double;
+    procedure SetgIBSUF(const Value: TCteSimpSefazGIBSGIBSUFSimp);
+    procedure SetgIBSMun(const Value: TCteSimpSefazGIBSGIBSMunSimp);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    property gIBSUF: TCteSimpSefazGIBSGIBSUFSimp read FgIBSUF write SetgIBSUF;
+    property gIBSMun: TCteSimpSefazGIBSGIBSMunSimp read FgIBSMun write SetgIBSMun;
+    /// <summary>
+    /// Valor total do IBS.
+    /// </summary>
+    property vIBS: Double read FvIBS write FvIBS;
+  end;
+  
+  /// <summary>
+  /// Totalização da CBS.
+  /// </summary>
+  TCteSimpSefazIBSCBSTotGCBSSimp = class
+  private
+    FvDif: Double;
+    FvDevTrib: Double;
+    FvCBS: Double;
+  public
+    /// <summary>
+    /// Total do Diferimento.
+    /// </summary>
+    property vDif: Double read FvDif write FvDif;
+    /// <summary>
+    /// Total de devoluções de tributos.
+    /// </summary>
+    property vDevTrib: Double read FvDevTrib write FvDevTrib;
+    /// <summary>
+    /// Valor total da CBS.
+    /// </summary>
+    property vCBS: Double read FvCBS write FvCBS;
+  end;
+  
+  /// <summary>
+  /// Totalização da CBS.
+  /// </summary>
+  TCteSimpSefazGTribSNSimp = class
+  private
+    FvIBSSN: Double;
+    FvCBSSN: Double;
+  public
+    /// <summary>
+    /// Valor total de IBS SN.
+    /// </summary>
+    property vIBSSN: Double read FvIBSSN write FvIBSSN;
+    /// <summary>
+    /// Valor total da CBS SN.
+    /// </summary>
+    property vCBSSN: Double read FvCBSSN write FvCBSSN;
+  end;
+  
+  /// <summary>
+  /// Totalização do estorno de crédito.
+  /// </summary>
+  TCteSimpSefazGEstornoCredSimp = class
+  private
+    FvIBSEstCred: Double;
+    FvCBSEstCred: Double;
+  public
+    /// <summary>
+    /// Valor total do IBS estornado.
+    /// </summary>
+    property vIBSEstCred: Double read FvIBSEstCred write FvIBSEstCred;
+    /// <summary>
+    /// Valor total da CBS estornada.
+    /// </summary>
+    property vCBSEstCred: Double read FvCBSEstCred write FvCBSEstCred;
+  end;
+  
+  /// <summary>
+  /// Total de IBS e CBS.
+  /// </summary>
+  TCteSimpSefazIBSCBSTotSimp = class
+  private
+    FvBCIBSCBS: Double;
+    FgIBS: TCteSimpSefazGIBSSimp;
+    FgCBS: TCteSimpSefazIBSCBSTotGCBSSimp;
+    FgTribSN: TCteSimpSefazGTribSNSimp;
+    FgEstornoCred: TCteSimpSefazGEstornoCredSimp;
+    procedure SetgIBS(const Value: TCteSimpSefazGIBSSimp);
+    procedure SetgCBS(const Value: TCteSimpSefazIBSCBSTotGCBSSimp);
+    procedure SetgTribSN(const Value: TCteSimpSefazGTribSNSimp);
+    procedure SetgEstornoCred(const Value: TCteSimpSefazGEstornoCredSimp);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    /// <summary>
+    /// Total Base de Calculo.
+    /// </summary>
+    property vBCIBSCBS: Double read FvBCIBSCBS write FvBCIBSCBS;
+    property gIBS: TCteSimpSefazGIBSSimp read FgIBS write SetgIBS;
+    property gCBS: TCteSimpSefazIBSCBSTotGCBSSimp read FgCBS write SetgCBS;
+    property gTribSN: TCteSimpSefazGTribSNSimp read FgTribSN write SetgTribSN;
+    property gEstornoCred: TCteSimpSefazGEstornoCredSimp read FgEstornoCred write SetgEstornoCred;
+  end;
+  
+  /// <summary>
   /// Valores Totais do CTe.
   /// </summary>
   TCteSimpSefazTotalSimp = class
   private
     FvTPrest: Double;
+    FvTPrestLiq: Double;
+    FvTPrestLiqHasValue: Boolean;
     FvTRec: Double;
+    FIBSCBSTot: TCteSimpSefazIBSCBSTotSimp;
     FvTotDFe: Double;
     FvTotDFeHasValue: Boolean;
+    procedure SetvTPrestLiq(const Value: Double);
+    procedure SetIBSCBSTot(const Value: TCteSimpSefazIBSCBSTotSimp);
     procedure SetvTotDFe(const Value: Double);
   public
+    destructor Destroy; override;
     /// <summary>
     /// Valor Total da Prestação do Serviço.
-    /// Pode conter zeros quando o CT-e for de complemento de ICMS.
     /// </summary>
     property vTPrest: Double read FvTPrest write FvTPrest;
+    /// <summary>
+    /// Valor Total Líquido da Prestação do Serviço sem tributos.
+    /// </summary>
+    property vTPrestLiq: Double read FvTPrestLiq write SetvTPrestLiq;
+    property vTPrestLiqHasValue: Boolean read FvTPrestLiqHasValue write FvTPrestLiqHasValue;
     /// <summary>
     /// Valor total a Receber.
     /// </summary>
     property vTRec: Double read FvTRec write FvTRec;
+    property IBSCBSTot: TCteSimpSefazIBSCBSTotSimp read FIBSCBSTot write SetIBSCBSTot;
     /// <summary>
-    /// Valor total do documento fiscal
-    /// (vTPrest + total do IBS + total da CBS).
+    /// Valor total do documento fiscal (vTPrest + IBS + CBS).
     /// </summary>
     property vTotDFe: Double read FvTotDFe write SetvTotDFe;
     property vTotDFeHasValue: Boolean read FvTotDFeHasValue write FvTotDFeHasValue;
@@ -20709,12 +22174,237 @@ type
     property codigo_mensagem: Integer read Fcodigo_mensagem write Setcodigo_mensagem;
     property codigo_mensagemHasValue: Boolean read Fcodigo_mensagemHasValue write Fcodigo_mensagemHasValue;
     /// <summary>
-    /// Mensagem da SEFAZ para o emissor.
+    /// Mensagem da SEFAZ para o emissor ou, na inutilização, aviso da API (ex.: serviço
+    /// de inutilização desativado pela SEFAZ na UF do emitente).
     /// </summary>
     property mensagem: string read Fmensagem write Setmensagem;
     property mensagemHasValue: Boolean read FmensagemHasValue write FmensagemHasValue;
     property tipo_evento: string read Ftipo_evento write Settipo_evento;
     property tipo_eventoHasValue: Boolean read Ftipo_eventoHasValue write Ftipo_eventoHasValue;
+  end;
+  
+  TCteEventoCancelamento = class
+  private
+    Fevento_id: string;
+  public
+    /// <summary>
+    /// ID do evento a ser cancelado, gerado pela API.
+    /// </summary>
+    property evento_id: string read Fevento_id write Fevento_id;
+  end;
+  
+  TCteEventoInsucessoEntrega = class
+  private
+    Fdata_tentativa: TDateTime;
+    Fnumero_tentativa: Integer;
+    Fnumero_tentativaHasValue: Boolean;
+    Fmotivo: Integer;
+    Fjustificativa: string;
+    FjustificativaHasValue: Boolean;
+    Flatitude: Double;
+    FlatitudeHasValue: Boolean;
+    Flongitude: Double;
+    FlongitudeHasValue: Boolean;
+    Fimagem: string;
+    FimagemHasValue: Boolean;
+    Fhash: string;
+    FhashHasValue: Boolean;
+    Fdata_hash: TDateTime;
+    Fdata_hashHasValue: Boolean;
+    Fchaves_nfe: stringList;
+    procedure Setnumero_tentativa(const Value: Integer);
+    procedure Setjustificativa(const Value: string);
+    procedure Setlatitude(const Value: Double);
+    procedure Setlongitude(const Value: Double);
+    procedure Setimagem(const Value: string);
+    procedure Sethash(const Value: string);
+    procedure Setdata_hash(const Value: TDateTime);
+    procedure Setchaves_nfe(const Value: stringList);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Data e hora da tentativa de entrega (tag `dhTentativaEntrega`).
+    /// </summary>
+    property data_tentativa: TDateTime read Fdata_tentativa write Fdata_tentativa;
+    /// <summary>
+    /// Número da tentativa de entrega (tag `nTentativa`).
+    /// </summary>
+    property numero_tentativa: Integer read Fnumero_tentativa write Setnumero_tentativa;
+    property numero_tentativaHasValue: Boolean read Fnumero_tentativaHasValue write Fnumero_tentativaHasValue;
+    /// <summary>
+    /// Motivo do insucesso (tag `tpMotivo`):
+    /// * `1` - Recebedor não encontrado
+    /// * `2` - Recusa do recebedor
+    /// * `3` - Endereço inexistente
+    /// * `4` - Outros (exige `justificativa`)
+    /// </summary>
+    property motivo: Integer read Fmotivo write Fmotivo;
+    /// <summary>
+    /// Justificativa do motivo do insucesso (tag `xJustMotivo`). Obrigatória quando o `motivo` for `4`.
+    /// </summary>
+    property justificativa: string read Fjustificativa write Setjustificativa;
+    property justificativaHasValue: Boolean read FjustificativaHasValue write FjustificativaHasValue;
+    /// <summary>
+    /// Latitude do ponto de entrega, em graus decimais. Informe junto com a `longitude`.
+    /// </summary>
+    property latitude: Double read Flatitude write Setlatitude;
+    property latitudeHasValue: Boolean read FlatitudeHasValue write FlatitudeHasValue;
+    /// <summary>
+    /// Longitude do ponto de entrega, em graus decimais. Informe junto com a `latitude`.
+    /// </summary>
+    property longitude: Double read Flongitude write Setlongitude;
+    property longitudeHasValue: Boolean read FlongitudeHasValue write FlongitudeHasValue;
+    /// <summary>
+    /// Imagem capturada na tentativa de entrega, em Base64. A API calcula o hash (tag `hashTentativaEntrega`) a partir dela.
+    /// Informe a `imagem` ou o `hash`, não os dois. Neste evento o hash é opcional.
+    /// </summary>
+    property imagem: string read Fimagem write Setimagem;
+    property imagemHasValue: Boolean read FimagemHasValue write FimagemHasValue;
+    /// <summary>
+    /// Hash já calculado da tentativa de entrega: SHA-1, em Base64, da chave de acesso do CT-e concatenada com o Base64 da imagem.
+    /// </summary>
+    property hash: string read Fhash write Sethash;
+    property hashHasValue: Boolean read FhashHasValue write FhashHasValue;
+    /// <summary>
+    /// Data e hora de geração do hash (tag `dhHashTentativaEntrega`). Se não for informada, a API usa a data e hora do envio.
+    /// </summary>
+    property data_hash: TDateTime read Fdata_hash write Setdata_hash;
+    property data_hashHasValue: Boolean read Fdata_hashHasValue write Fdata_hashHasValue;
+    /// <summary>
+    /// Chaves de acesso das NF-e que não foram entregues (grupo `infEntrega`).
+    /// </summary>
+    property chaves_nfe: stringList read Fchaves_nfe write Setchaves_nfe;
+  end;
+  
+  TCteEventoComprovanteEntrega = class
+  private
+    Fdata_entrega: TDateTime;
+    Fdocumento_recebedor: string;
+    Fnome_recebedor: string;
+    Flatitude: Double;
+    FlatitudeHasValue: Boolean;
+    Flongitude: Double;
+    FlongitudeHasValue: Boolean;
+    Fimagem: string;
+    FimagemHasValue: Boolean;
+    Fhash: string;
+    FhashHasValue: Boolean;
+    Fdata_hash: TDateTime;
+    Fdata_hashHasValue: Boolean;
+    Fchaves_nfe: stringList;
+    procedure Setlatitude(const Value: Double);
+    procedure Setlongitude(const Value: Double);
+    procedure Setimagem(const Value: string);
+    procedure Sethash(const Value: string);
+    procedure Setdata_hash(const Value: TDateTime);
+    procedure Setchaves_nfe(const Value: stringList);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Data e hora da conclusão da entrega (tag `dhEntrega`).
+    /// </summary>
+    property data_entrega: TDateTime read Fdata_entrega write Fdata_entrega;
+    /// <summary>
+    /// Número do documento de identificação da pessoa que recebeu a entrega (tag `nDoc`).
+    /// </summary>
+    property documento_recebedor: string read Fdocumento_recebedor write Fdocumento_recebedor;
+    /// <summary>
+    /// Nome da pessoa que recebeu a entrega (tag `xNome`).
+    /// </summary>
+    property nome_recebedor: string read Fnome_recebedor write Fnome_recebedor;
+    /// <summary>
+    /// Latitude do ponto de entrega, em graus decimais. Informe junto com a `longitude`.
+    /// </summary>
+    property latitude: Double read Flatitude write Setlatitude;
+    property latitudeHasValue: Boolean read FlatitudeHasValue write FlatitudeHasValue;
+    /// <summary>
+    /// Longitude do ponto de entrega, em graus decimais. Informe junto com a `latitude`.
+    /// </summary>
+    property longitude: Double read Flongitude write Setlongitude;
+    property longitudeHasValue: Boolean read FlongitudeHasValue write FlongitudeHasValue;
+    /// <summary>
+    /// Imagem capturada na entrega (assinatura, digital, foto etc.), em Base64. A API calcula o hash (tag `hashEntrega`) a partir dela.
+    /// Informe a `imagem` ou o `hash`: um dos dois é obrigatório.
+    /// </summary>
+    property imagem: string read Fimagem write Setimagem;
+    property imagemHasValue: Boolean read FimagemHasValue write FimagemHasValue;
+    /// <summary>
+    /// Hash já calculado da entrega: SHA-1, em Base64, da chave de acesso do CT-e concatenada com o Base64 da imagem.
+    /// </summary>
+    property hash: string read Fhash write Sethash;
+    property hashHasValue: Boolean read FhashHasValue write FhashHasValue;
+    /// <summary>
+    /// Data e hora de geração do hash (tag `dhHashEntrega`). Se não for informada, a API usa a data e hora do envio.
+    /// </summary>
+    property data_hash: TDateTime read Fdata_hash write Setdata_hash;
+    property data_hashHasValue: Boolean read Fdata_hashHasValue write Fdata_hashHasValue;
+    /// <summary>
+    /// Chaves de acesso das NF-e entregues ao destinatário (grupo `infEntrega`). Informe apenas para CT-e com tipo de serviço normal.
+    /// </summary>
+    property chaves_nfe: stringList read Fchaves_nfe write Setchaves_nfe;
+  end;
+  
+  TCteEventoRegistroMultimodal = class
+  private
+    Fregistro: string;
+    Fnumero_documento: string;
+    Fnumero_documentoHasValue: Boolean;
+    procedure Setnumero_documento(const Value: string);
+  public
+    /// <summary>
+    /// Informação sobre o registro: tipo de documento utilizado e demais situações ocorridas no multimodal (tag `xRegistro`).
+    /// </summary>
+    property registro: string read Fregistro write Fregistro;
+    /// <summary>
+    /// Número do documento lançado no CT-e multimodal (tag `nDoc`), somente dígitos.
+    /// </summary>
+    property numero_documento: string read Fnumero_documento write Setnumero_documento;
+    property numero_documentoHasValue: Boolean read Fnumero_documentoHasValue write Fnumero_documentoHasValue;
+  end;
+  
+  /// <summary>
+  /// Pedido de registro de evento do CT-e.
+  /// 
+  /// Informe o código do evento em `tipo_evento` e preencha **somente** o grupo correspondente a ele.
+  /// </summary>
+  TCtePedidoEvento = class
+  private
+    Ftipo_evento: string;
+    Fcancelamento_evento: TCteEventoCancelamento;
+    Finsucesso_entrega: TCteEventoInsucessoEntrega;
+    Fcomprovante_entrega: TCteEventoComprovanteEntrega;
+    Fregistro_multimodal: TCteEventoRegistroMultimodal;
+    procedure Setcancelamento_evento(const Value: TCteEventoCancelamento);
+    procedure Setinsucesso_entrega(const Value: TCteEventoInsucessoEntrega);
+    procedure Setcomprovante_entrega(const Value: TCteEventoComprovanteEntrega);
+    procedure Setregistro_multimodal(const Value: TCteEventoRegistroMultimodal);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Código do evento (tag `tpEvento`):
+    /// * `110160` - Registro Multimodal (grupo `registro_multimodal`)
+    /// * `110180` - Comprovante de Entrega do CT-e (grupo `comprovante_entrega`)
+    /// * `110181` - Cancelamento do Comprovante de Entrega do CT-e (grupo `cancelamento_evento`)
+    /// * `110190` - Insucesso na Entrega do CT-e (grupo `insucesso_entrega`)
+    /// * `110191` - Cancelamento do Insucesso de Entrega do CT-e (grupo `cancelamento_evento`)
+    /// </summary>
+    property tipo_evento: string read Ftipo_evento write Ftipo_evento;
+    /// <summary>
+    /// Evento a ser cancelado. Utilizado nos eventos `110181` e `110191`.
+    /// </summary>
+    property cancelamento_evento: TCteEventoCancelamento read Fcancelamento_evento write Setcancelamento_evento;
+    /// <summary>
+    /// Dados da tentativa de entrega sem sucesso. Utilizado no evento `110190`.
+    /// </summary>
+    property insucesso_entrega: TCteEventoInsucessoEntrega read Finsucesso_entrega write Setinsucesso_entrega;
+    /// <summary>
+    /// Dados da entrega realizada. Utilizado no evento `110180`.
+    /// </summary>
+    property comprovante_entrega: TCteEventoComprovanteEntrega read Fcomprovante_entrega write Setcomprovante_entrega;
+    /// <summary>
+    /// Dados do registro multimodal. Utilizado no evento `110160`.
+    /// </summary>
+    property registro_multimodal: TCteEventoRegistroMultimodal read Fregistro_multimodal write Setregistro_multimodal;
   end;
   
   TMdfeNaoEncerrado = class
@@ -23682,7 +25372,8 @@ type
     property codigo_mensagem: Integer read Fcodigo_mensagem write Setcodigo_mensagem;
     property codigo_mensagemHasValue: Boolean read Fcodigo_mensagemHasValue write Fcodigo_mensagemHasValue;
     /// <summary>
-    /// Mensagem da SEFAZ para o emissor.
+    /// Mensagem da SEFAZ para o emissor ou, na inutilização, aviso da API (ex.: serviço
+    /// de inutilização desativado pela SEFAZ na UF do emitente).
     /// </summary>
     property mensagem: string read Fmensagem write Setmensagem;
     property mensagemHasValue: Boolean read FmensagemHasValue write FmensagemHasValue;
@@ -23826,7 +25517,8 @@ type
     property codigo_mensagem: Integer read Fcodigo_mensagem write Setcodigo_mensagem;
     property codigo_mensagemHasValue: Boolean read Fcodigo_mensagemHasValue write Fcodigo_mensagemHasValue;
     /// <summary>
-    /// Mensagem da SEFAZ para o emissor.
+    /// Mensagem da SEFAZ para o emissor ou, na inutilização, aviso da API (ex.: serviço
+    /// de inutilização desativado pela SEFAZ na UF do emitente).
     /// </summary>
     property mensagem: string read Fmensagem write Setmensagem;
     property mensagemHasValue: Boolean read FmensagemHasValue write FmensagemHasValue;
@@ -24026,12 +25718,85 @@ type
     property codigo_mensagem: Integer read Fcodigo_mensagem write Setcodigo_mensagem;
     property codigo_mensagemHasValue: Boolean read Fcodigo_mensagemHasValue write Fcodigo_mensagemHasValue;
     /// <summary>
-    /// Mensagem da SEFAZ para o emissor.
+    /// Mensagem da SEFAZ para o emissor ou, na inutilização, aviso da API (ex.: serviço
+    /// de inutilização desativado pela SEFAZ na UF do emitente).
     /// </summary>
     property mensagem: string read Fmensagem write Setmensagem;
     property mensagemHasValue: Boolean read FmensagemHasValue write FmensagemHasValue;
     property tipo_evento: string read Ftipo_evento write Settipo_evento;
     property tipo_eventoHasValue: Boolean read Ftipo_eventoHasValue write Ftipo_eventoHasValue;
+  end;
+  
+  /// <summary>
+  /// Pagamento da operação de transporte (evento 110116, NT 2020.001).
+  /// </summary>
+  TMdfeEventoPagamentoOperacao = class
+  private
+    Fqtd_viagens: Integer;
+    Fnro_viagem: Integer;
+    Fpagamentos: TMdfeSefazInfPagList;
+    procedure Setpagamentos(const Value: TMdfeSefazInfPagList);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    /// <summary>
+    /// Quantidade total de viagens realizadas com o pagamento do frete (tag `qtdViagens`).
+    /// </summary>
+    property qtd_viagens: Integer read Fqtd_viagens write Fqtd_viagens;
+    /// <summary>
+    /// Número de referência da viagem do MDF-e referenciado (tag `nroViagem`).
+    /// </summary>
+    property nro_viagem: Integer read Fnro_viagem write Fnro_viagem;
+    /// <summary>
+    /// Informações do pagamento do frete (tag `infPag`), no mesmo formato do grupo `infPag` da emissão do MDF-e rodoviário. O campo `indAltoDesemp` não é utilizado no evento.
+    /// </summary>
+    property pagamentos: TMdfeSefazInfPagList read Fpagamentos write Setpagamentos;
+  end;
+  
+  /// <summary>
+  /// Alteração do pagamento do serviço de transporte (evento 110118, NT 2022.001).
+  /// </summary>
+  TMdfeEventoAlteracaoPagamento = class
+  private
+    Fpagamentos: TMdfeSefazInfPagList;
+    procedure Setpagamentos(const Value: TMdfeSefazInfPagList);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    /// <summary>
+    /// Novas informações do pagamento do frete (tag `infPag`), no mesmo formato do grupo `infPag` da emissão do MDF-e rodoviário. O campo `indAltoDesemp` não é utilizado no evento.
+    /// </summary>
+    property pagamentos: TMdfeSefazInfPagList read Fpagamentos write Setpagamentos;
+  end;
+  
+  /// <summary>
+  /// Pedido de registro de evento do MDF-e.
+  /// 
+  /// Informe o código do evento em `tipo_evento` e preencha **somente** o grupo correspondente a ele.
+  /// </summary>
+  TMdfePedidoEvento = class
+  private
+    Ftipo_evento: string;
+    Fpagamento_operacao: TMdfeEventoPagamentoOperacao;
+    Falteracao_pagamento: TMdfeEventoAlteracaoPagamento;
+    procedure Setpagamento_operacao(const Value: TMdfeEventoPagamentoOperacao);
+    procedure Setalteracao_pagamento(const Value: TMdfeEventoAlteracaoPagamento);
+  public
+    destructor Destroy; override;
+    /// <summary>
+    /// Código do evento (tag `tpEvento`):
+    /// * `110116` - Pagamento da Operação de Transporte (grupo `pagamento_operacao`)
+    /// * `110118` - Alteração do Pagamento do Serviço (grupo `alteracao_pagamento`)
+    /// </summary>
+    property tipo_evento: string read Ftipo_evento write Ftipo_evento;
+    /// <summary>
+    /// Pagamento da operação de transporte. Utilizado no evento `110116`.
+    /// </summary>
+    property pagamento_operacao: TMdfeEventoPagamentoOperacao read Fpagamento_operacao write Setpagamento_operacao;
+    /// <summary>
+    /// Alteração do pagamento do serviço. Utilizado no evento `110118`.
+    /// </summary>
+    property alteracao_pagamento: TMdfeEventoAlteracaoPagamento read Falteracao_pagamento write Setalteracao_pagamento;
   end;
   
   /// <summary>
@@ -24928,6 +26693,8 @@ type
     FCNAEHasValue: Boolean;
     FCRT: Integer;
     FCRTHasValue: Boolean;
+    FtpRegimeIBSCBS: Integer;
+    FtpRegimeIBSCBSHasValue: Boolean;
     FISUFEmit: string;
     FISUFEmitHasValue: Boolean;
     procedure SetCNPJ(const Value: string);
@@ -24940,6 +26707,7 @@ type
     procedure SetIM(const Value: string);
     procedure SetCNAE(const Value: string);
     procedure SetCRT(const Value: Integer);
+    procedure SettpRegimeIBSCBS(const Value: Integer);
     procedure SetISUFEmit(const Value: string);
   public
     destructor Destroy; override;
@@ -25012,6 +26780,15 @@ type
     /// </summary>
     property CRT: Integer read FCRT write SetCRT;
     property CRTHasValue: Boolean read FCRTHasValue write FCRTHasValue;
+    /// <summary>
+    /// Tipo de Regime de Apuração do IBS e da CBS:
+    /// * 1 - Contribuinte do Simples Nacional (CRT=1 ou 2) com opção pelo regime regular do IBS e da CBS
+    /// * 2 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT="1-Simples Nacional" sem regime regular do IBS e da CBS
+    /// * 3 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT="2-Simples Nacional, excesso sublimite de receita bruta" sem regime regular do IBS e da CBS
+    /// * 4 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo Simples Nacional (CRT=1 ou 2), com regime regular do IBS e da CBS
+    /// </summary>
+    property tpRegimeIBSCBS: Integer read FtpRegimeIBSCBS write SettpRegimeIBSCBS;
+    property tpRegimeIBSCBSHasValue: Boolean read FtpRegimeIBSCBSHasValue write FtpRegimeIBSCBSHasValue;
     /// <summary>
     /// Inscrição do emitente na Suframa.
     /// </summary>
@@ -26124,6 +27901,10 @@ type
     FqCom: Double;
     FvUnCom: Double;
     FvProd: Double;
+    FvUnComLiq: Double;
+    FvUnComLiqHasValue: Boolean;
+    FvProdLiq: Double;
+    FvProdLiqHasValue: Boolean;
     FcEANTrib: string;
     FcBarraTrib: string;
     FcBarraTribHasValue: Boolean;
@@ -26141,6 +27922,8 @@ type
     FindTot: Integer;
     FindBemMovelUsado: Integer;
     FindBemMovelUsadoHasValue: Boolean;
+    FcAtivSN: string;
+    FcAtivSNHasValue: Boolean;
     FDI: TNfeSefazDIList;
     FdetExport: TNfeSefazDetExportList;
     FxPed: string;
@@ -26167,12 +27950,15 @@ type
     procedure SetgCred(const Value: TNfeSefazGCredList);
     procedure SettpCredPresIBSZFM(const Value: Integer);
     procedure SetEXTIPI(const Value: string);
+    procedure SetvUnComLiq(const Value: Double);
+    procedure SetvProdLiq(const Value: Double);
     procedure SetcBarraTrib(const Value: string);
     procedure SetvFrete(const Value: Double);
     procedure SetvSeg(const Value: Double);
     procedure SetvDesc(const Value: Double);
     procedure SetvOutro(const Value: Double);
     procedure SetindBemMovelUsado(const Value: Integer);
+    procedure SetcAtivSN(const Value: string);
     procedure SetDI(const Value: TNfeSefazDIList);
     procedure SetdetExport(const Value: TNfeSefazDetExportList);
     procedure SetxPed(const Value: string);
@@ -26260,6 +28046,16 @@ type
     /// </summary>
     property vProd: Double read FvProd write FvProd;
     /// <summary>
+    /// Valor Líquido Unitário do Produto ou Serviço (sem tributos).
+    /// </summary>
+    property vUnComLiq: Double read FvUnComLiq write SetvUnComLiq;
+    property vUnComLiqHasValue: Boolean read FvUnComLiqHasValue write FvUnComLiqHasValue;
+    /// <summary>
+    /// Valor Líquido do Produto ou Serviço (sem tributos).
+    /// </summary>
+    property vProdLiq: Double read FvProdLiq write SetvProdLiq;
+    property vProdLiqHasValue: Boolean read FvProdLiqHasValue write FvProdLiqHasValue;
+    /// <summary>
     /// GTIN (Global Trade Item Number) da unidade tributável, antigo código EAN ou código de barras.
     /// </summary>
     property cEANTrib: string read FcEANTrib write FcEANTrib;
@@ -26311,6 +28107,17 @@ type
     /// </summary>
     property indBemMovelUsado: Integer read FindBemMovelUsado write SetindBemMovelUsado;
     property indBemMovelUsadoHasValue: Boolean read FindBemMovelUsadoHasValue write FindBemMovelUsadoHasValue;
+    /// <summary>
+    /// Código de atividade do Simples Nacional:
+    /// * 01 - Revenda de mercadorias, venda de mercadorias industrializadas pelo contribuinte - Anexo I
+    /// * 02 - Operações com os demais bens materiais, sem incidência de ICMS - Anexo I
+    /// * 03 - Venda de mercadorias industrializadas pelo contribuinte, com industrialização incentivada na Zona Franca de Manaus - Anexo II
+    /// * 04 - Operações com os demais bens materiais, com industrialização incentivada na Zona Franca de Manaus, sem incidência de ICMS - Anexo II
+    /// * 90 - Operações não Tributáveis
+    /// Observação: informar somente quando o emitente for optante do Simples Nacional ou estiver com opção pendente.
+    /// </summary>
+    property cAtivSN: string read FcAtivSN write SetcAtivSN;
+    property cAtivSNHasValue: Boolean read FcAtivSNHasValue write FcAtivSNHasValue;
     property DI: TNfeSefazDIList read FDI write SetDI;
     property detExport: TNfeSefazDetExportList read FdetExport write SetdetExport;
     /// <summary>
@@ -26375,7 +28182,7 @@ type
     /// </summary>
     property orig: Integer read Forig write Forig;
     /// <summary>
-    /// Tributção pelo ICMS
+    /// Tributação pelo ICMS
     /// * 00 - Tributada integralmente
     /// </summary>
     property CST: string read FCST write FCST;
@@ -26438,7 +28245,7 @@ type
     /// </summary>
     property orig: Integer read Forig write Forig;
     /// <summary>
-    /// Tributção pelo ICMS
+    /// Tributação pelo ICMS
     /// * 02 - Tributação monofásica própria sobre combustíveis
     /// </summary>
     property CST: string read FCST write FCST;
@@ -26656,7 +28463,7 @@ type
     /// </summary>
     property orig: Integer read Forig write Forig;
     /// <summary>
-    /// Tributção pelo ICMS
+    /// Tributação pelo ICMS
     /// * 15 - Tributação monofásica própria e com responsabilidade pela retenção sobre combustíveis
     /// </summary>
     property CST: string read FCST write FCST;
@@ -26701,7 +28508,7 @@ type
   end;
   
   /// <summary>
-  /// Tributção pelo ICMS
+  /// Tributação pelo ICMS
   /// * 20 - Com redução de base de cálculo
   /// </summary>
   TNfeSefazICMS20 = class
@@ -26746,7 +28553,7 @@ type
     /// </summary>
     property orig: Integer read Forig write Forig;
     /// <summary>
-    /// Tributção pelo ICMS
+    /// Tributação pelo ICMS
     /// * 20 - Com redução de base de cálculo
     /// </summary>
     property CST: string read FCST write FCST;
@@ -26863,7 +28670,7 @@ type
     /// </summary>
     property orig: Integer read Forig write Forig;
     /// <summary>
-    /// Tributção pelo ICMS
+    /// Tributação pelo ICMS
     /// * 30 - Isenta ou não tributada e com cobrança do ICMS por substituição tributária
     /// </summary>
     property CST: string read FCST write FCST;
@@ -27010,7 +28817,7 @@ type
   end;
   
   /// <summary>
-  /// Tributção pelo ICMS 51 - Diferimento. A exigência do preenchimento das informações do ICMS diferido fica à critério de cada UF.
+  /// Tributação pelo ICMS 51 - Diferimento. A exigência do preenchimento das informações do ICMS diferido fica à critério de cada UF.
   /// </summary>
   TNfeSefazICMS51 = class
   private
@@ -27206,7 +29013,7 @@ type
     /// </summary>
     property orig: Integer read Forig write Forig;
     /// <summary>
-    /// Tributção pelo ICMS
+    /// Tributação pelo ICMS
     /// * 53 - Tributação monofásica sobre combustíveis com recolhimento diferido
     /// </summary>
     property CST: string read FCST write FCST;
@@ -27398,7 +29205,7 @@ type
     /// </summary>
     property orig: Integer read Forig write Forig;
     /// <summary>
-    /// Tributção pelo ICMS
+    /// Tributação pelo ICMS
     /// * 61 - Tributação monofásica sobre combustíveis cobrada anteriormente
     /// </summary>
     property CST: string read FCST write FCST;
@@ -27488,7 +29295,7 @@ type
     /// </summary>
     property orig: Integer read Forig write Forig;
     /// <summary>
-    /// Tributção pelo ICMS
+    /// Tributação pelo ICMS
     /// * 70 - Com redução de base de cálculo e cobrança do ICMS por substituição tributária
     /// </summary>
     property CST: string read FCST write FCST;
@@ -27722,7 +29529,7 @@ type
     /// </summary>
     property orig: Integer read Forig write Forig;
     /// <summary>
-    /// Tributção pelo ICMS
+    /// Tributação pelo ICMS
     /// * 90 - Outras
     /// </summary>
     property CST: string read FCST write FCST;
@@ -28109,7 +29916,7 @@ type
     /// </summary>
     property orig: Integer read Forig write Forig;
     /// <summary>
-    /// Tributção pelo ICMS
+    /// Tributação pelo ICMS
     /// * 41 - Não Tributado
     /// * 60 - Cobrado anteriormente por substituição tributária
     /// </summary>
@@ -28726,6 +30533,19 @@ type
   end;
   
   /// <summary>
+  /// Grupo do ICMS Previsto no Pagamento Antecipado.
+  /// </summary>
+  TNfeSefazICMSPrevistoPagtoAntecip = class
+  private
+    FvICMSPrevisto: Double;
+  public
+    /// <summary>
+    /// Valor do ICMS que incidirá no momento do fornecimento futuro.
+    /// </summary>
+    property vICMSPrevisto: Double read FvICMSPrevisto write FvICMSPrevisto;
+  end;
+  
+  /// <summary>
   /// Dados do ICMS Normal e ST.
   /// </summary>
   TNfeSefazICMS = class
@@ -28751,6 +30571,7 @@ type
     FICMSSN202: TNfeSefazICMSSN202;
     FICMSSN500: TNfeSefazICMSSN500;
     FICMSSN900: TNfeSefazICMSSN900;
+    FICMSPrevistoPagtoAntecip: TNfeSefazICMSPrevistoPagtoAntecip;
     procedure SetICMS00(const Value: TNfeSefazICMS00);
     procedure SetICMS02(const Value: TNfeSefazICMS02);
     procedure SetICMS10(const Value: TNfeSefazICMS10);
@@ -28772,6 +30593,7 @@ type
     procedure SetICMSSN202(const Value: TNfeSefazICMSSN202);
     procedure SetICMSSN500(const Value: TNfeSefazICMSSN500);
     procedure SetICMSSN900(const Value: TNfeSefazICMSSN900);
+    procedure SetICMSPrevistoPagtoAntecip(const Value: TNfeSefazICMSPrevistoPagtoAntecip);
   public
     destructor Destroy; override;
     property ICMS00: TNfeSefazICMS00 read FICMS00 write SetICMS00;
@@ -28795,6 +30617,7 @@ type
     property ICMSSN202: TNfeSefazICMSSN202 read FICMSSN202 write SetICMSSN202;
     property ICMSSN500: TNfeSefazICMSSN500 read FICMSSN500 write SetICMSSN500;
     property ICMSSN900: TNfeSefazICMSSN900 read FICMSSN900 write SetICMSSN900;
+    property ICMSPrevistoPagtoAntecip: TNfeSefazICMSPrevistoPagtoAntecip read FICMSPrevistoPagtoAntecip write SetICMSPrevistoPagtoAntecip;
   end;
   
   TNfeSefazIPITrib = class
@@ -30449,6 +32272,58 @@ type
   end;
   
   /// <summary>
+  /// Grupo de informações da composição do valor do IBS para o Simples Nacional.
+  /// </summary>
+  TNfeSefazGIBSSN = class
+  private
+    FpIBSSN: Double;
+    FvIBSSN: Double;
+  public
+    /// <summary>
+    /// Alíquota efetiva do IBS para os Optantes do Simples.
+    /// </summary>
+    property pIBSSN: Double read FpIBSSN write FpIBSSN;
+    /// <summary>
+    /// Valor do IBS para os Optantes do Simples Nacional.
+    /// </summary>
+    property vIBSSN: Double read FvIBSSN write FvIBSSN;
+  end;
+  
+  /// <summary>
+  /// Grupo de informações da composição do valor da CBS para o Simples Nacional.
+  /// </summary>
+  TNfeSefazGCBSSN = class
+  private
+    FpCBSSN: Double;
+    FvCBSSN: Double;
+  public
+    /// <summary>
+    /// Alíquota efetiva da CBS para os Optantes do Simples.
+    /// </summary>
+    property pCBSSN: Double read FpCBSSN write FpCBSSN;
+    /// <summary>
+    /// Valor da CBS para os Optantes do Simples Nacional.
+    /// </summary>
+    property vCBSSN: Double read FvCBSSN write FvCBSSN;
+  end;
+  
+  /// <summary>
+  /// Grupo de informações da composição do valor do IBS e da CBS para o Simples Nacional.
+  /// </summary>
+  TNfeSefazTribSN = class
+  private
+    FgIBSSN: TNfeSefazGIBSSN;
+    FgCBSSN: TNfeSefazGCBSSN;
+    procedure SetgIBSSN(const Value: TNfeSefazGIBSSN);
+    procedure SetgCBSSN(const Value: TNfeSefazGCBSSN);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    property gIBSSN: TNfeSefazGIBSSN read FgIBSSN write SetgIBSSN;
+    property gCBSSN: TNfeSefazGCBSSN read FgCBSSN write SetgCBSSN;
+  end;
+  
+  /// <summary>
   /// Informado conforme indicador no cClassTrib.
   /// </summary>
   TNfeSefazEstornoCred = class
@@ -30563,6 +32438,7 @@ type
     FgIBSCBSMono: TNfeSefazMonofasia;
     FgTransfCred: TNfeSefazTransfCred;
     FgAjusteCompet: TNfeSefazAjusteCompet;
+    FgTribSN: TNfeSefazTribSN;
     FgEstornoCred: TNfeSefazEstornoCred;
     FgCredPresOper: TNfeSefazCredPresOper;
     FgCredPresIBSZFM: TNfeSefazCredPresIBSZFM;
@@ -30572,6 +32448,7 @@ type
     procedure SetgIBSCBSMono(const Value: TNfeSefazMonofasia);
     procedure SetgTransfCred(const Value: TNfeSefazTransfCred);
     procedure SetgAjusteCompet(const Value: TNfeSefazAjusteCompet);
+    procedure SetgTribSN(const Value: TNfeSefazTribSN);
     procedure SetgEstornoCred(const Value: TNfeSefazEstornoCred);
     procedure SetgCredPresOper(const Value: TNfeSefazCredPresOper);
     procedure SetgCredPresIBSZFM(const Value: TNfeSefazCredPresIBSZFM);
@@ -30592,6 +32469,7 @@ type
     property gIBSCBSMono: TNfeSefazMonofasia read FgIBSCBSMono write SetgIBSCBSMono;
     property gTransfCred: TNfeSefazTransfCred read FgTransfCred write SetgTransfCred;
     property gAjusteCompet: TNfeSefazAjusteCompet read FgAjusteCompet write SetgAjusteCompet;
+    property gTribSN: TNfeSefazTribSN read FgTribSN write SetgTribSN;
     property gEstornoCred: TNfeSefazEstornoCred read FgEstornoCred write SetgEstornoCred;
     property gCredPresOper: TNfeSefazCredPresOper read FgCredPresOper write SetgCredPresOper;
     property gCredPresIBSZFM: TNfeSefazCredPresIBSZFM read FgCredPresIBSZFM write SetgCredPresIBSZFM;
@@ -31325,6 +33203,24 @@ type
   end;
   
   /// <summary>
+  /// Grupo de totais da composição do valor do IBS e da CBS para o Simples Nacional.
+  /// </summary>
+  TNfeSefazGTribSN = class
+  private
+    FvIBSSN: Double;
+    FvCBSSN: Double;
+  public
+    /// <summary>
+    /// Valor Total do IBS para os Optantes do Simples Nacional.
+    /// </summary>
+    property vIBSSN: Double read FvIBSSN write FvIBSSN;
+    /// <summary>
+    /// Valor Total da CBS para os Optantes do Simples Nacional.
+    /// </summary>
+    property vCBSSN: Double read FvCBSSN write FvCBSSN;
+  end;
+  
+  /// <summary>
   /// Valores totais da NF com IBS / CBS.
   /// </summary>
   TNfeSefazIBSCBSMonoTot = class
@@ -31334,10 +33230,12 @@ type
     FgCBS: TNfeSefazIBSCBSMonoTotGCBS;
     FgMono: TNfeSefazGMono;
     FgEstornoCred: TNfeSefazGEstornoCred;
+    FgTribSN: TNfeSefazGTribSN;
     procedure SetgIBS(const Value: TNfeSefazGIBS);
     procedure SetgCBS(const Value: TNfeSefazIBSCBSMonoTotGCBS);
     procedure SetgMono(const Value: TNfeSefazGMono);
     procedure SetgEstornoCred(const Value: TNfeSefazGEstornoCred);
+    procedure SetgTribSN(const Value: TNfeSefazGTribSN);
   public
     destructor Destroy; override;
     /// <summary>
@@ -31348,6 +33246,7 @@ type
     property gCBS: TNfeSefazIBSCBSMonoTotGCBS read FgCBS write SetgCBS;
     property gMono: TNfeSefazGMono read FgMono write SetgMono;
     property gEstornoCred: TNfeSefazGEstornoCred read FgEstornoCred write SetgEstornoCred;
+    property gTribSN: TNfeSefazGTribSN read FgTribSN write SetgTribSN;
   end;
   
   /// <summary>
@@ -31355,6 +33254,8 @@ type
   /// </summary>
   TNfeSefazTotal = class
   private
+    FvProdLiqTot: Double;
+    FvProdLiqTotHasValue: Boolean;
     FICMSTot: TNfeSefazICMSTot;
     FISSQNtot: TNfeSefazISSQNtot;
     FretTrib: TNfeSefazRetTrib;
@@ -31362,6 +33263,7 @@ type
     FIBSCBSTot: TNfeSefazIBSCBSMonoTot;
     FvNFTot: Double;
     FvNFTotHasValue: Boolean;
+    procedure SetvProdLiqTot(const Value: Double);
     procedure SetICMSTot(const Value: TNfeSefazICMSTot);
     procedure SetISSQNtot(const Value: TNfeSefazISSQNtot);
     procedure SetretTrib(const Value: TNfeSefazRetTrib);
@@ -31371,6 +33273,11 @@ type
   public
     constructor Create;
     destructor Destroy; override;
+    /// <summary>
+    /// Valor Total Líquido dos Produtos ou Serviços (sem tributos).
+    /// </summary>
+    property vProdLiqTot: Double read FvProdLiqTot write SetvProdLiqTot;
+    property vProdLiqTotHasValue: Boolean read FvProdLiqTotHasValue write FvProdLiqTotHasValue;
     property ICMSTot: TNfeSefazICMSTot read FICMSTot write SetICMSTot;
     property ISSQNtot: TNfeSefazISSQNtot read FISSQNtot write SetISSQNtot;
     property retTrib: TNfeSefazRetTrib read FretTrib write SetretTrib;
@@ -31891,6 +33798,53 @@ type
     property idCadIntTran: string read FidCadIntTran write FidCadIntTran;
   end;
   
+  TNfeSefazGPgto = class
+  private
+    FnPag: string;
+    FidTransacao: string;
+    FtpMeioPgto: string;
+    FCNPJReceb: string;
+    FCNPJBasePSP: string;
+  public
+    /// <summary>
+    /// Número sequencial do pagamento.
+    /// </summary>
+    property nPag: string read FnPag write FnPag;
+    /// <summary>
+    /// Identificador da transação financeira, de acordo com a transação de pagamento.
+    /// </summary>
+    property idTransacao: string read FidTransacao write FidTransacao;
+    /// <summary>
+    /// Código do meio de pagamento (ver IT DFe 2026.001).
+    /// </summary>
+    property tpMeioPgto: string read FtpMeioPgto write FtpMeioPgto;
+    /// <summary>
+    /// CNPJ do recebedor do pagamento.
+    /// Informar zeros não significativos.
+    /// </summary>
+    property CNPJReceb: string read FCNPJReceb write FCNPJReceb;
+    /// <summary>
+    /// CNPJ base da instituição financeira ou de pagamento.
+    /// Informar zeros não significativos.
+    /// </summary>
+    property CNPJBasePSP: string read FCNPJBasePSP write FCNPJBasePSP;
+  end;
+  
+  TNfeSefazGPgtoList = class(TObjectList<TNfeSefazGPgto>)
+  end;
+  
+  /// <summary>
+  /// Informações da Vinculação com a Transação de Pagamento.
+  /// </summary>
+  TNfeSefazPgtoVinc = class
+  private
+    FgPgto: TNfeSefazGPgtoList;
+    procedure SetgPgto(const Value: TNfeSefazGPgtoList);
+  public
+    destructor Destroy; override;
+    property gPgto: TNfeSefazGPgtoList read FgPgto write SetgPgto;
+  end;
+  
   /// <summary>
   /// Campo de uso livre do contribuinte
   /// informar o nome do campo no atributo xCampo
@@ -32380,6 +34334,7 @@ type
     Fcobr: TNfeSefazCobr;
     Fpag: TNfeSefazPag;
     FinfIntermed: TNfeSefazInfIntermed;
+    FgPgtoVinc: TNfeSefazPgtoVinc;
     FinfAdic: TNfeSefazInfAdic;
     Fexporta: TNfeSefazExporta;
     Fcompra: TNfeSefazCompra;
@@ -32402,6 +34357,7 @@ type
     procedure Setcobr(const Value: TNfeSefazCobr);
     procedure Setpag(const Value: TNfeSefazPag);
     procedure SetinfIntermed(const Value: TNfeSefazInfIntermed);
+    procedure SetgPgtoVinc(const Value: TNfeSefazPgtoVinc);
     procedure SetinfAdic(const Value: TNfeSefazInfAdic);
     procedure Setexporta(const Value: TNfeSefazExporta);
     procedure Setcompra(const Value: TNfeSefazCompra);
@@ -32437,6 +34393,7 @@ type
     property cobr: TNfeSefazCobr read Fcobr write Setcobr;
     property pag: TNfeSefazPag read Fpag write Setpag;
     property infIntermed: TNfeSefazInfIntermed read FinfIntermed write SetinfIntermed;
+    property gPgtoVinc: TNfeSefazPgtoVinc read FgPgtoVinc write SetgPgtoVinc;
     property infAdic: TNfeSefazInfAdic read FinfAdic write SetinfAdic;
     property exporta: TNfeSefazExporta read Fexporta write Setexporta;
     property compra: TNfeSefazCompra read Fcompra write Setcompra;
@@ -32668,7 +34625,8 @@ type
     property codigo_mensagem: Integer read Fcodigo_mensagem write Setcodigo_mensagem;
     property codigo_mensagemHasValue: Boolean read Fcodigo_mensagemHasValue write Fcodigo_mensagemHasValue;
     /// <summary>
-    /// Mensagem da SEFAZ para o emissor.
+    /// Mensagem da SEFAZ para o emissor ou, na inutilização, aviso da API (ex.: serviço
+    /// de inutilização desativado pela SEFAZ na UF do emitente).
     /// </summary>
     property mensagem: string read Fmensagem write Setmensagem;
     property mensagemHasValue: Boolean read FmensagemHasValue write FmensagemHasValue;
@@ -32856,7 +34814,8 @@ type
     property codigo_mensagem: Integer read Fcodigo_mensagem write Setcodigo_mensagem;
     property codigo_mensagemHasValue: Boolean read Fcodigo_mensagemHasValue write Fcodigo_mensagemHasValue;
     /// <summary>
-    /// Mensagem da SEFAZ para o emissor.
+    /// Mensagem da SEFAZ para o emissor ou, na inutilização, aviso da API (ex.: serviço
+    /// de inutilização desativado pela SEFAZ na UF do emitente).
     /// </summary>
     property mensagem: string read Fmensagem write Setmensagem;
     property mensagemHasValue: Boolean read FmensagemHasValue write FmensagemHasValue;
@@ -32864,21 +34823,536 @@ type
     property tipo_eventoHasValue: Boolean read Ftipo_eventoHasValue write Ftipo_eventoHasValue;
   end;
   
-  TDfeEventoList = class(TObjectList<TDfeEvento>)
+  /// <summary>
+  /// Referência ao evento que será cancelado.
+  /// </summary>
+  TNfeEventoCancelamento = class
+  private
+    Fevento_id: string;
+  public
+    /// <summary>
+    /// ID único do evento a ser cancelado, gerado pela API (ex.: `evt_...`).
+    /// 
+    /// O evento precisa pertencer à mesma NF-e e estar com o status `registrado`.
+    /// </summary>
+    property evento_id: string read Fevento_id write Fevento_id;
   end;
   
-  TDfeEventoListagem = class
+  /// <summary>
+  /// Item da NF-e referenciada, com os valores de IBS/CBS e a quantidade
+  /// que é objeto do evento.
+  /// </summary>
+  TNfeEventoItem = class
   private
-    F_count: Integer;
-    F_countHasValue: Boolean;
-    Fdata: TDfeEventoList;
-    procedure Set_count(const Value: Integer);
-    procedure Setdata(const Value: TDfeEventoList);
+    Fnumero_item: Integer;
+    Fvalor_ibs: Double;
+    Fvalor_cbs: Double;
+    Fquantidade: Double;
+    Funidade: string;
+    Fvalor_credito_ibs: Double;
+    Fvalor_credito_ibsHasValue: Boolean;
+    Fvalor_credito_cbs: Double;
+    Fvalor_credito_cbsHasValue: Boolean;
+    procedure Setvalor_credito_ibs(const Value: Double);
+    procedure Setvalor_credito_cbs(const Value: Double);
+  public
+    /// <summary>
+    /// Número do item na NF-e referenciada (atributo `nItem` do grupo `det`).
+    /// </summary>
+    property numero_item: Integer read Fnumero_item write Fnumero_item;
+    /// <summary>
+    /// Valor do IBS do item correspondente à quantidade informada (tag `vIBS`).
+    /// </summary>
+    property valor_ibs: Double read Fvalor_ibs write Fvalor_ibs;
+    /// <summary>
+    /// Valor da CBS do item correspondente à quantidade informada (tag `vCBS`).
+    /// </summary>
+    property valor_cbs: Double read Fvalor_cbs write Fvalor_cbs;
+    /// <summary>
+    /// Quantidade objeto do evento (tags `qtde`, `qPerecimento` ou `qNaoFornecida`, conforme o evento).
+    /// </summary>
+    property quantidade: Double read Fquantidade write Fquantidade;
+    /// <summary>
+    /// Unidade da quantidade informada (tags `unidade`, `uPerecimento` ou `uNaoFornecida`, conforme o evento).
+    /// </summary>
+    property unidade: string read Funidade write Funidade;
+    /// <summary>
+    /// Valor do crédito de IBS referente às aquisições a ser estornado, correspondente à quantidade informada.
+    /// 
+    /// *Obrigatório apenas no evento `112130` (Perecimento, perda, roubo ou furto durante o transporte contratado pelo fornecedor)*.
+    /// </summary>
+    property valor_credito_ibs: Double read Fvalor_credito_ibs write Setvalor_credito_ibs;
+    property valor_credito_ibsHasValue: Boolean read Fvalor_credito_ibsHasValue write Fvalor_credito_ibsHasValue;
+    /// <summary>
+    /// Valor do crédito de CBS referente às aquisições a ser estornado, correspondente à quantidade informada.
+    /// 
+    /// *Obrigatório apenas no evento `112130` (Perecimento, perda, roubo ou furto durante o transporte contratado pelo fornecedor)*.
+    /// </summary>
+    property valor_credito_cbs: Double read Fvalor_credito_cbs write Setvalor_credito_cbs;
+    property valor_credito_cbsHasValue: Boolean read Fvalor_credito_cbsHasValue write Fvalor_credito_cbsHasValue;
+  end;
+  
+  TNfeEventoItemList = class(TObjectList<TNfeEventoItem>)
+  end;
+  
+  /// <summary>
+  /// Lista de itens da NF-e referenciada que são objeto do evento.
+  /// </summary>
+  TNfeEventoItens = class
+  private
+    Fitens: TNfeEventoItemList;
+    procedure Setitens(const Value: TNfeEventoItemList);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    property itens: TNfeEventoItemList read Fitens write Setitens;
+  end;
+  
+  TNfeEventoPrevisaoEntrega = class
+  private
+    Fdata_previsao_entrega: TDate;
+  public
+    /// <summary>
+    /// Nova data prevista para a entrega (tag `dPrevEntrega`).
+    /// </summary>
+    property data_previsao_entrega: TDate read Fdata_previsao_entrega write Fdata_previsao_entrega;
+  end;
+  
+  TNfeEventoInsucessoEntrega = class
+  private
+    Fdata_tentativa: TDateTime;
+    Fnumero_tentativa: Integer;
+    Fnumero_tentativaHasValue: Boolean;
+    Fmotivo: Integer;
+    Fjustificativa: string;
+    FjustificativaHasValue: Boolean;
+    Flatitude: Double;
+    FlatitudeHasValue: Boolean;
+    Flongitude: Double;
+    FlongitudeHasValue: Boolean;
+    Fimagem: string;
+    FimagemHasValue: Boolean;
+    Fhash: string;
+    FhashHasValue: Boolean;
+    Fdata_hash: TDateTime;
+    Fdata_hashHasValue: Boolean;
+    procedure Setnumero_tentativa(const Value: Integer);
+    procedure Setjustificativa(const Value: string);
+    procedure Setlatitude(const Value: Double);
+    procedure Setlongitude(const Value: Double);
+    procedure Setimagem(const Value: string);
+    procedure Sethash(const Value: string);
+    procedure Setdata_hash(const Value: TDateTime);
+  public
+    /// <summary>
+    /// Data e hora do final da tentativa de entrega (tag `dhTentativaEntrega`).
+    /// </summary>
+    property data_tentativa: TDateTime read Fdata_tentativa write Fdata_tentativa;
+    /// <summary>
+    /// Número da tentativa de entrega que não teve sucesso (tag `nTentativa`).
+    /// </summary>
+    property numero_tentativa: Integer read Fnumero_tentativa write Setnumero_tentativa;
+    property numero_tentativaHasValue: Boolean read Fnumero_tentativaHasValue write Fnumero_tentativaHasValue;
+    /// <summary>
+    /// Motivo do insucesso (tag `tpMotivo`):
+    /// * 1 - Recebedor não encontrado
+    /// * 2 - Recusa do recebedor
+    /// * 3 - Endereço inexistente
+    /// * 4 - Outros (exige a `justificativa`)
+    /// </summary>
+    property motivo: Integer read Fmotivo write Fmotivo;
+    /// <summary>
+    /// Justificativa do motivo do insucesso (tag `xJustMotivo`). Obrigatória quando o `motivo` for `4`.
+    /// </summary>
+    property justificativa: string read Fjustificativa write Setjustificativa;
+    property justificativaHasValue: Boolean read FjustificativaHasValue write FjustificativaHasValue;
+    /// <summary>
+    /// Latitude do ponto da tentativa de entrega, em graus decimais (tag `latGPS`).
+    /// </summary>
+    property latitude: Double read Flatitude write Setlatitude;
+    property latitudeHasValue: Boolean read FlatitudeHasValue write FlatitudeHasValue;
+    /// <summary>
+    /// Longitude do ponto da tentativa de entrega, em graus decimais (tag `longGPS`).
+    /// </summary>
+    property longitude: Double read Flongitude write Setlongitude;
+    property longitudeHasValue: Boolean read FlongitudeHasValue write FlongitudeHasValue;
+    /// <summary>
+    /// Imagem capturada na tentativa de entrega, em Base64.
+    /// 
+    /// A API calcula o hash (tag `hashTentativaEntrega`) a partir da chave de acesso e desta imagem. Informe a imagem **ou** o `hash`.
+    /// </summary>
+    property imagem: string read Fimagem write Setimagem;
+    property imagemHasValue: Boolean read FimagemHasValue write FimagemHasValue;
+    /// <summary>
+    /// Hash SHA-1, em Base64, da concatenação da chave de acesso com o Base64 da imagem capturada na tentativa de entrega (tag `hashTentativaEntrega`).
+    /// 
+    /// Informe o `hash` **ou** a `imagem`.
+    /// </summary>
+    property hash: string read Fhash write Sethash;
+    property hashHasValue: Boolean read FhashHasValue write FhashHasValue;
+    /// <summary>
+    /// Data e hora da geração do hash (tag `dhHashTentativaEntrega`).
+    /// 
+    /// *Caso não seja informada, será utilizada a data e hora atual.*
+    /// </summary>
+    property data_hash: TDateTime read Fdata_hash write Setdata_hash;
+    property data_hashHasValue: Boolean read Fdata_hashHasValue write Fdata_hashHasValue;
+  end;
+  
+  TNfeEventoProrrogacaoItem = class
+  private
+    Fnumero_item: Integer;
+    Fquantidade: Double;
+  public
+    /// <summary>
+    /// Número do item na NF-e (tag `numItem`).
+    /// </summary>
+    property numero_item: Integer read Fnumero_item write Fnumero_item;
+    /// <summary>
+    /// Quantidade do item para a qual é solicitada a prorrogação (tag `qtdeItem`).
+    /// </summary>
+    property quantidade: Double read Fquantidade write Fquantidade;
+  end;
+  
+  TNfeEventoProrrogacaoItemList = class(TObjectList<TNfeEventoProrrogacaoItem>)
+  end;
+  
+  TNfeEventoProrrogacao = class
+  private
+    Fitens: TNfeEventoProrrogacaoItemList;
+    procedure Setitens(const Value: TNfeEventoProrrogacaoItemList);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    property itens: TNfeEventoProrrogacaoItemList read Fitens write Setitens;
+  end;
+  
+  TNfeEventoComprovanteEntrega = class
+  private
+    Fdata_entrega: TDateTime;
+    Fdocumento: string;
+    Fnome: string;
+    Flatitude: Double;
+    FlatitudeHasValue: Boolean;
+    Flongitude: Double;
+    FlongitudeHasValue: Boolean;
+    Fimagem: string;
+    FimagemHasValue: Boolean;
+    Fhash: string;
+    FhashHasValue: Boolean;
+    Fdata_hash: TDateTime;
+    Fdata_hashHasValue: Boolean;
+    procedure Setlatitude(const Value: Double);
+    procedure Setlongitude(const Value: Double);
+    procedure Setimagem(const Value: string);
+    procedure Sethash(const Value: string);
+    procedure Setdata_hash(const Value: TDateTime);
+  public
+    /// <summary>
+    /// Data e hora do final da entrega (tag `dhEntrega`).
+    /// </summary>
+    property data_entrega: TDateTime read Fdata_entrega write Fdata_entrega;
+    /// <summary>
+    /// Número do documento de identificação da pessoa que recebeu a mercadoria e assinou o comprovante (tag `nDoc`).
+    /// </summary>
+    property documento: string read Fdocumento write Fdocumento;
+    /// <summary>
+    /// Nome da pessoa que recebeu a mercadoria e assinou o comprovante (tag `xNome`).
+    /// </summary>
+    property nome: string read Fnome write Fnome;
+    /// <summary>
+    /// Latitude do ponto de entrega, em graus decimais (tag `latGPS`).
+    /// </summary>
+    property latitude: Double read Flatitude write Setlatitude;
+    property latitudeHasValue: Boolean read FlatitudeHasValue write FlatitudeHasValue;
+    /// <summary>
+    /// Longitude do ponto de entrega, em graus decimais (tag `longGPS`).
+    /// </summary>
+    property longitude: Double read Flongitude write Setlongitude;
+    property longitudeHasValue: Boolean read FlongitudeHasValue write FlongitudeHasValue;
+    /// <summary>
+    /// Imagem capturada na entrega (foto, assinatura etc.), em Base64.
+    /// 
+    /// A API calcula o hash (tag `hashComprovante`) a partir da chave de acesso e desta imagem. Informe a imagem **ou** o `hash`.
+    /// </summary>
+    property imagem: string read Fimagem write Setimagem;
+    property imagemHasValue: Boolean read FimagemHasValue write FimagemHasValue;
+    /// <summary>
+    /// Hash SHA-1, em Base64, da concatenação da chave de acesso com o Base64 da imagem capturada na entrega (tag `hashComprovante`).
+    /// 
+    /// Informe o `hash` **ou** a `imagem`.
+    /// </summary>
+    property hash: string read Fhash write Sethash;
+    property hashHasValue: Boolean read FhashHasValue write FhashHasValue;
+    /// <summary>
+    /// Data e hora da geração do hash (tag `dhHashComprovante`).
+    /// 
+    /// *Caso não seja informada, será utilizada a data e hora atual.*
+    /// </summary>
+    property data_hash: TDateTime read Fdata_hash write Setdata_hash;
+    property data_hashHasValue: Boolean read Fdata_hashHasValue write Fdata_hashHasValue;
+  end;
+  
+  /// <summary>
+  /// Transportador autorizado a acessar o XML da NF-e já autorizada (evento 110150, NT 2020.007).
+  /// 
+  /// O CNPJ/CPF precisa ser de emitente de CT-e ativo no cadastro da SEFAZ (rejeição 371), diferente do emitente e do destinatário da NF-e e ainda não autorizado na nota. O evento é aceito até 6 meses após a autorização da NF-e, com no máximo 20 registros por nota.
+  /// </summary>
+  TNfeEventoAtorInteressado = class
+  private
+    Fcpf_cnpj: string;
+    Fpermite_autorizar_terceiros: Boolean;
+    Fpermite_autorizar_terceirosHasValue: Boolean;
+    procedure Setpermite_autorizar_terceiros(const Value: Boolean);
+  public
+    /// <summary>
+    /// CNPJ ou CPF do transportador autorizado a baixar o XML da NF-e (tag `autXML`).
+    /// </summary>
+    property cpf_cnpj: string read Fcpf_cnpj write Fcpf_cnpj;
+    /// <summary>
+    /// Permite que o transportador autorizado neste evento autorize outros transportadores (subcontratados ou redespacho) a baixar a NF-e (tag `tpAutorizacao` = 1).
+    /// 
+    /// Com `true`, a API inclui o texto fixo de condição de uso (tag `xCondUso`). Padrão: `false`.
+    /// </summary>
+    property permite_autorizar_terceiros: Boolean read Fpermite_autorizar_terceiros write Setpermite_autorizar_terceiros;
+    property permite_autorizar_terceirosHasValue: Boolean read Fpermite_autorizar_terceirosHasValue write Fpermite_autorizar_terceirosHasValue;
+  end;
+  
+  TNfeEventoVinculacaoPagamento = class
+  private
+    Fid_transacao: string;
+    Fmeio_pagamento: string;
+    Fcnpj_recebedor: string;
+    Fcnpj_base_psp: string;
+  public
+    /// <summary>
+    /// Identificador da transação financeira, conforme a transação de pagamento (tag `idTransacao`).
+    /// </summary>
+    property id_transacao: string read Fid_transacao write Fid_transacao;
+    /// <summary>
+    /// Código do meio de pagamento, com 2 dígitos (tag `tpMeioPgto`), conforme a Tabela Nacional de Códigos de Meios de Pagamento (Informe Técnico 2026.001 dos DF-e).
+    /// </summary>
+    property meio_pagamento: string read Fmeio_pagamento write Fmeio_pagamento;
+    /// <summary>
+    /// CNPJ completo do recebedor do pagamento (tag `CNPJReceb`).
+    /// </summary>
+    property cnpj_recebedor: string read Fcnpj_recebedor write Fcnpj_recebedor;
+    /// <summary>
+    /// CNPJ base (8 primeiras posições) da instituição financeira ou de pagamento (tag `CNPJBasePSP`).
+    /// </summary>
+    property cnpj_base_psp: string read Fcnpj_base_psp write Fcnpj_base_psp;
+  end;
+  
+  /// <summary>
+  /// Pagamento informado na conciliação financeira (grupo `detPag` do evento ECONF).
+  /// </summary>
+  TNfeEventoConciliacaoPagamento = class
+  private
+    Findicador: Integer;
+    FindicadorHasValue: Boolean;
+    Fmeio: string;
+    Fdescricao: string;
+    FdescricaoHasValue: Boolean;
+    Fvalor: Double;
+    Fdata: TDate;
+    Fcnpj_transacional: string;
+    Fcnpj_transacionalHasValue: Boolean;
+    Fuf_transacional: string;
+    Fuf_transacionalHasValue: Boolean;
+    Fcnpj_instituicao: string;
+    Fcnpj_instituicaoHasValue: Boolean;
+    Fbandeira: string;
+    FbandeiraHasValue: Boolean;
+    Fautorizacao: string;
+    FautorizacaoHasValue: Boolean;
+    Fcnpj_recebedor: string;
+    Fcnpj_recebedorHasValue: Boolean;
+    Fuf_recebedor: string;
+    Fuf_recebedorHasValue: Boolean;
+    procedure Setindicador(const Value: Integer);
+    procedure Setdescricao(const Value: string);
+    procedure Setcnpj_transacional(const Value: string);
+    procedure Setuf_transacional(const Value: string);
+    procedure Setcnpj_instituicao(const Value: string);
+    procedure Setbandeira(const Value: string);
+    procedure Setautorizacao(const Value: string);
+    procedure Setcnpj_recebedor(const Value: string);
+    procedure Setuf_recebedor(const Value: string);
+  public
+    /// <summary>
+    /// Indicador da forma de pagamento (tag `indPag`):
+    /// * 0 - Pagamento à vista
+    /// * 1 - Pagamento a prazo
+    /// </summary>
+    property indicador: Integer read Findicador write Setindicador;
+    property indicadorHasValue: Boolean read FindicadorHasValue write FindicadorHasValue;
+    /// <summary>
+    /// Meio de pagamento, com 2 dígitos (tag `tPag`), na mesma tabela do grupo `pag` da NF-e.
+    /// </summary>
+    property meio: string read Fmeio write Fmeio;
+    /// <summary>
+    /// Descrição do meio de pagamento (tag `xPag`).
+    /// </summary>
+    property descricao: string read Fdescricao write Setdescricao;
+    property descricaoHasValue: Boolean read FdescricaoHasValue write FdescricaoHasValue;
+    /// <summary>
+    /// Valor do pagamento (tag `vPag`).
+    /// </summary>
+    property valor: Double read Fvalor write Fvalor;
+    /// <summary>
+    /// Data do pagamento (tag `dPag`).
+    /// </summary>
+    property data: TDate read Fdata write Fdata;
+    /// <summary>
+    /// CNPJ do estabelecimento onde o pagamento foi processado, quando diferente do emitente (tag `CNPJPag`). Informe junto com `uf_transacional`.
+    /// 
+    /// *Quando não informado e houver `cnpj_instituicao`, `bandeira` ou `autorizacao`, a API usa o CNPJ e a UF do emitente, como exige o leiaute do evento.*
+    /// </summary>
+    property cnpj_transacional: string read Fcnpj_transacional write Setcnpj_transacional;
+    property cnpj_transacionalHasValue: Boolean read Fcnpj_transacionalHasValue write Fcnpj_transacionalHasValue;
+    /// <summary>
+    /// UF do estabelecimento onde o pagamento foi processado (tag `UFPag`).
+    /// </summary>
+    property uf_transacional: string read Fuf_transacional write Setuf_transacional;
+    property uf_transacionalHasValue: Boolean read Fuf_transacionalHasValue write Fuf_transacionalHasValue;
+    /// <summary>
+    /// CNPJ da instituição financeira, de pagamento, adquirente ou subadquirente (tag `CNPJIF`).
+    /// </summary>
+    property cnpj_instituicao: string read Fcnpj_instituicao write Setcnpj_instituicao;
+    property cnpj_instituicaoHasValue: Boolean read Fcnpj_instituicaoHasValue write Fcnpj_instituicaoHasValue;
+    /// <summary>
+    /// Bandeira da operadora de cartão, com 2 dígitos (tag `tBand`).
+    /// </summary>
+    property bandeira: string read Fbandeira write Setbandeira;
+    property bandeiraHasValue: Boolean read FbandeiraHasValue write FbandeiraHasValue;
+    /// <summary>
+    /// Número de autorização da operação com cartão, PIX, boleto ou outro pagamento eletrônico (tag `cAut`).
+    /// </summary>
+    property autorizacao: string read Fautorizacao write Setautorizacao;
+    property autorizacaoHasValue: Boolean read FautorizacaoHasValue write FautorizacaoHasValue;
+    /// <summary>
+    /// CNPJ do estabelecimento beneficiário do pagamento (tag `CNPJReceb`).
+    /// </summary>
+    property cnpj_recebedor: string read Fcnpj_recebedor write Setcnpj_recebedor;
+    property cnpj_recebedorHasValue: Boolean read Fcnpj_recebedorHasValue write Fcnpj_recebedorHasValue;
+    /// <summary>
+    /// UF do estabelecimento beneficiário do pagamento (tag `UFReceb`).
+    /// </summary>
+    property uf_recebedor: string read Fuf_recebedor write Setuf_recebedor;
+    property uf_recebedorHasValue: Boolean read Fuf_recebedorHasValue write Fuf_recebedorHasValue;
+  end;
+  
+  TNfeEventoConciliacaoPagamentoList = class(TObjectList<TNfeEventoConciliacaoPagamento>)
+  end;
+  
+  TNfeEventoConciliacao = class
+  private
+    Fpagamentos: TNfeEventoConciliacaoPagamentoList;
+    procedure Setpagamentos(const Value: TNfeEventoConciliacaoPagamentoList);
+  public
+    constructor Create;
+    destructor Destroy; override;
+    property pagamentos: TNfeEventoConciliacaoPagamentoList read Fpagamentos write Setpagamentos;
+  end;
+  
+  /// <summary>
+  /// Pedido de registro de evento da NF-e.
+  /// 
+  /// Informe o código do evento em `tipo_evento` e preencha **somente** o grupo correspondente a ele.
+  /// </summary>
+  TNfePedidoEvento = class
+  private
+    Ftipo_evento: string;
+    Fcancelamento_evento: TNfeEventoCancelamento;
+    Fimportacao_zfm_nao_convertida: TNfeEventoItens;
+    Fperecimento_fornecedor: TNfeEventoItens;
+    Ffornecimento_nao_realizado: TNfeEventoItens;
+    Fatualizacao_previsao_entrega: TNfeEventoPrevisaoEntrega;
+    Finsucesso_entrega: TNfeEventoInsucessoEntrega;
+    Fprorrogacao_icms: TNfeEventoProrrogacao;
+    Fcomprovante_entrega: TNfeEventoComprovanteEntrega;
+    Fator_interessado: TNfeEventoAtorInteressado;
+    Fvinculacao_pagamento: TNfeEventoVinculacaoPagamento;
+    Fconciliacao_financeira: TNfeEventoConciliacao;
+    procedure Setcancelamento_evento(const Value: TNfeEventoCancelamento);
+    procedure Setimportacao_zfm_nao_convertida(const Value: TNfeEventoItens);
+    procedure Setperecimento_fornecedor(const Value: TNfeEventoItens);
+    procedure Setfornecimento_nao_realizado(const Value: TNfeEventoItens);
+    procedure Setatualizacao_previsao_entrega(const Value: TNfeEventoPrevisaoEntrega);
+    procedure Setinsucesso_entrega(const Value: TNfeEventoInsucessoEntrega);
+    procedure Setprorrogacao_icms(const Value: TNfeEventoProrrogacao);
+    procedure Setcomprovante_entrega(const Value: TNfeEventoComprovanteEntrega);
+    procedure Setator_interessado(const Value: TNfeEventoAtorInteressado);
+    procedure Setvinculacao_pagamento(const Value: TNfeEventoVinculacaoPagamento);
+    procedure Setconciliacao_financeira(const Value: TNfeEventoConciliacao);
   public
     destructor Destroy; override;
-    property _count: Integer read F_count write Set_count;
-    property _countHasValue: Boolean read F_countHasValue write F_countHasValue;
-    property data: TDfeEventoList read Fdata write Setdata;
+    /// <summary>
+    /// Código do evento (tag `tpEvento`):
+    /// * `110001` - Cancelamento de Evento (grupo `cancelamento_evento`)
+    /// * `110130` - Comprovante de Entrega da NF-e (grupo `comprovante_entrega`)
+    /// * `110131` - Cancelamento do Comprovante de Entrega da NF-e (grupo `cancelamento_evento`)
+    /// * `110150` - Ator Interessado na NF-e (grupo `ator_interessado`)
+    /// * `110192` - Insucesso na Entrega da NF-e (grupo `insucesso_entrega`)
+    /// * `110193` - Cancelamento do Insucesso na Entrega da NF-e (grupo `cancelamento_evento`)
+    /// * `110300` - Vinculação de Pagamento (grupo `vinculacao_pagamento`)
+    /// * `110750` - Conciliação Financeira, ECONF (grupo `conciliacao_financeira`)
+    /// * `110751` - Cancelamento da Conciliação Financeira (grupo `cancelamento_evento`)
+    /// * `111500` - Pedido de Prorrogação do ICMS, 1º prazo (grupo `prorrogacao_icms`)
+    /// * `111501` - Pedido de Prorrogação do ICMS, 2º prazo (grupo `prorrogacao_icms`)
+    /// * `111502` - Cancelamento do Pedido de Prorrogação, 1º prazo (grupo `cancelamento_evento`)
+    /// * `111503` - Cancelamento do Pedido de Prorrogação, 2º prazo (grupo `cancelamento_evento`)
+    /// * `112110` - Informação de efetivo pagamento integral para liberar crédito presumido do adquirente (sem grupo)
+    /// * `112120` - Importação em ALC/ZFM não convertida em isenção (grupo `importacao_zfm_nao_convertida`)
+    /// * `112130` - Perecimento, perda, roubo ou furto durante o transporte contratado pelo fornecedor (grupo `perecimento_fornecedor`)
+    /// * `112140` - Fornecimento não realizado com pagamento antecipado (grupo `fornecimento_nao_realizado`)
+    /// * `112150` - Atualização da Data de Previsão de Entrega (grupo `atualizacao_previsao_entrega`)
+    /// </summary>
+    property tipo_evento: string read Ftipo_evento write Ftipo_evento;
+    /// <summary>
+    /// Evento a ser cancelado. Utilizado nos eventos `110001`, `110131`, `110193`, `110751`, `111502` e `111503`.
+    /// </summary>
+    property cancelamento_evento: TNfeEventoCancelamento read Fcancelamento_evento write Setcancelamento_evento;
+    /// <summary>
+    /// Itens da NF-e de importação que não atenderam aos requisitos para a conversão em isenção. Utilizado no evento `112120`.
+    /// </summary>
+    property importacao_zfm_nao_convertida: TNfeEventoItens read Fimportacao_zfm_nao_convertida write Setimportacao_zfm_nao_convertida;
+    /// <summary>
+    /// Itens objeto de perecimento, perda, roubo ou furto durante o transporte contratado pelo fornecedor. Utilizado no evento `112130`.
+    /// </summary>
+    property perecimento_fornecedor: TNfeEventoItens read Fperecimento_fornecedor write Setperecimento_fornecedor;
+    /// <summary>
+    /// Itens não fornecidos que tiveram o imposto antecipado. Utilizado no evento `112140`.
+    /// </summary>
+    property fornecimento_nao_realizado: TNfeEventoItens read Ffornecimento_nao_realizado write Setfornecimento_nao_realizado;
+    /// <summary>
+    /// Nova data de previsão de entrega. Utilizado no evento `112150`.
+    /// </summary>
+    property atualizacao_previsao_entrega: TNfeEventoPrevisaoEntrega read Fatualizacao_previsao_entrega write Setatualizacao_previsao_entrega;
+    /// <summary>
+    /// Dados da tentativa de entrega sem sucesso. Utilizado no evento `110192`.
+    /// </summary>
+    property insucesso_entrega: TNfeEventoInsucessoEntrega read Finsucesso_entrega write Setinsucesso_entrega;
+    /// <summary>
+    /// Itens para os quais é solicitada a prorrogação do prazo de suspensão do ICMS. Utilizado nos eventos `111500` e `111501`.
+    /// </summary>
+    property prorrogacao_icms: TNfeEventoProrrogacao read Fprorrogacao_icms write Setprorrogacao_icms;
+    /// <summary>
+    /// Dados da entrega da mercadoria ao destinatário. Utilizado no evento `110130`.
+    /// </summary>
+    property comprovante_entrega: TNfeEventoComprovanteEntrega read Fcomprovante_entrega write Setcomprovante_entrega;
+    /// <summary>
+    /// CNPJ ou CPF autorizado a baixar o XML da NF-e. Utilizado no evento `110150`.
+    /// </summary>
+    property ator_interessado: TNfeEventoAtorInteressado read Fator_interessado write Setator_interessado;
+    /// <summary>
+    /// Transação de pagamento vinculada à NF-e (NT 2026.006). Utilizado no evento `110300`.
+    /// </summary>
+    property vinculacao_pagamento: TNfeEventoVinculacaoPagamento read Fvinculacao_pagamento write Setvinculacao_pagamento;
+    /// <summary>
+    /// Pagamentos da operação para a conciliação financeira (NT 2024.002). Utilizado no evento `110750`.
+    /// </summary>
+    property conciliacao_financeira: TNfeEventoConciliacao read Fconciliacao_financeira write Setconciliacao_financeira;
   end;
   
   TNfcePedidoCancelamento = class
@@ -34100,10 +36574,26 @@ begin
   end;
 end;
 
+{ TCteOsSefazGPagAntecipadoOS }
+
+procedure TCteOsSefazGPagAntecipadoOS.SetchDFePagAnt(const Value: string);
+begin
+  FchDFePagAnt := Value;
+  FchDFePagAntHasValue := True;
+end;
+
+procedure TCteOsSefazGPagAntecipadoOS.SetchCTePagAnt(const Value: string);
+begin
+  FchCTePagAnt := Value;
+  FchCTePagAntHasValue := True;
+end;
+
 { TCteOsSefazIdeOS }
 
 destructor TCteOsSefazIdeOS.Destroy;
 begin
+  FgMultaJuros.Free;
+  FgPagAntecipado.Free;
   FgCompraGov.Free;
   FinfPercurso.Free;
   inherited;
@@ -34196,6 +36686,30 @@ begin
   begin
     FgCompraGov.Free;
     FgCompraGov := Value;
+  end;
+end;
+
+procedure TCteOsSefazIdeOS.SettpPagAnt(const Value: Integer);
+begin
+  FtpPagAnt := Value;
+  FtpPagAntHasValue := True;
+end;
+
+procedure TCteOsSefazIdeOS.SetgPagAntecipado(const Value: TCteOsSefazGPagAntecipadoOS);
+begin
+  if Value <> FgPagAntecipado then
+  begin
+    FgPagAntecipado.Free;
+    FgPagAntecipado := Value;
+  end;
+end;
+
+procedure TCteOsSefazIdeOS.SetgMultaJuros(const Value: TCteOsSefazGMultaJurosOS);
+begin
+  if Value <> FgMultaJuros then
+  begin
+    FgMultaJuros.Free;
+    FgMultaJuros := Value;
   end;
 end;
 
@@ -34365,6 +36879,12 @@ begin
   FISUFEmitHasValue := True;
 end;
 
+procedure TCteOsSefazEmitOS.SettpRegimeIBSCBS(const Value: Integer);
+begin
+  FtpRegimeIBSCBS := Value;
+  FtpRegimeIBSCBSHasValue := True;
+end;
+
 { TCteOsSefazEnderecoOS }
 
 procedure TCteOsSefazEnderecoOS.SetxCpl(const Value: string);
@@ -34458,6 +36978,12 @@ begin
   inherited;
 end;
 
+procedure TCteOsSefazVPrestOS.SetvTPrestLiq(const Value: Double);
+begin
+  FvTPrestLiq := Value;
+  FvTPrestLiqHasValue := True;
+end;
+
 procedure TCteOsSefazVPrestOS.SetComp(const Value: TCteOsSefazCompOSList);
 begin
   if Value <> FComp then
@@ -34545,6 +37071,7 @@ end;
 
 destructor TCteOsSefazImpOS.Destroy;
 begin
+  FgICMSPrevistoPagtoAntecip.Free;
   FICMSSN.Free;
   FICMSOutraUF.Free;
   FICMS90.Free;
@@ -34605,6 +37132,15 @@ begin
   begin
     FICMSSN.Free;
     FICMSSN := Value;
+  end;
+end;
+
+procedure TCteOsSefazImpOS.SetgICMSPrevistoPagtoAntecip(const Value: TCteOsSefazGICMSPrevistoPagtoAntecipOS);
+begin
+  if Value <> FgICMSPrevistoPagtoAntecip then
+  begin
+    FgICMSPrevistoPagtoAntecip.Free;
+    FgICMSPrevistoPagtoAntecip := Value;
   end;
 end;
 
@@ -34854,11 +37390,39 @@ begin
   end;
 end;
 
+{ TCteOsSefazTribSNOS }
+
+destructor TCteOsSefazTribSNOS.Destroy;
+begin
+  FgCBSSN.Free;
+  FgIBSSN.Free;
+  inherited;
+end;
+
+procedure TCteOsSefazTribSNOS.SetgIBSSN(const Value: TCteOsSefazGIBSSNOS);
+begin
+  if Value <> FgIBSSN then
+  begin
+    FgIBSSN.Free;
+    FgIBSSN := Value;
+  end;
+end;
+
+procedure TCteOsSefazTribSNOS.SetgCBSSN(const Value: TCteOsSefazGCBSSNOS);
+begin
+  if Value <> FgCBSSN then
+  begin
+    FgCBSSN.Free;
+    FgCBSSN := Value;
+  end;
+end;
+
 { TCteOsSefazTribCTeOS }
 
 destructor TCteOsSefazTribCTeOS.Destroy;
 begin
   FgEstornoCred.Free;
+  FgTribSN.Free;
   FgIBSCBS.Free;
   inherited;
 end;
@@ -34881,6 +37445,15 @@ begin
   begin
     FgIBSCBS.Free;
     FgIBSCBS := Value;
+  end;
+end;
+
+procedure TCteOsSefazTribCTeOS.SetgTribSN(const Value: TCteOsSefazTribSNOS);
+begin
+  if Value <> FgTribSN then
+  begin
+    FgTribSN.Free;
+    FgTribSN := Value;
   end;
 end;
 
@@ -35609,6 +38182,20 @@ begin
   FreferenciaHasValue := True;
 end;
 
+{ TDfeAlerta }
+
+procedure TDfeAlerta.Setcodigo(const Value: Integer);
+begin
+  Fcodigo := Value;
+  FcodigoHasValue := True;
+end;
+
+procedure TDfeAlerta.Setmensagem(const Value: string);
+begin
+  Fmensagem := Value;
+  FmensagemHasValue := True;
+end;
+
 { TDfeAutorEvento }
 
 procedure TDfeAutorEvento.Setcpf_cnpj(const Value: string);
@@ -35622,6 +38209,7 @@ end;
 destructor TDfeAutorizacao.Destroy;
 begin
   Fautor.Free;
+  Falertas.Free;
   inherited;
 end;
 
@@ -35629,6 +38217,15 @@ procedure TDfeAutorizacao.Setdigest_value(const Value: string);
 begin
   Fdigest_value := Value;
   Fdigest_valueHasValue := True;
+end;
+
+procedure TDfeAutorizacao.Setalertas(const Value: TDfeAlertaList);
+begin
+  if Value <> Falertas then
+  begin
+    Falertas.Free;
+    Falertas := Value;
+  end;
 end;
 
 procedure TDfeAutorizacao.Setid(const Value: string);
@@ -36087,6 +38684,137 @@ begin
   Ftipo_eventoHasValue := True;
 end;
 
+{ TCteOsEventoGtvEspecie }
+
+procedure TCteOsEventoGtvEspecie.Setvalor(const Value: Double);
+begin
+  Fvalor := Value;
+  FvalorHasValue := True;
+end;
+
+{ TCteOsEventoGtvParticipante }
+
+procedure TCteOsEventoGtvParticipante.Setinscricao_estadual(const Value: string);
+begin
+  Finscricao_estadual := Value;
+  Finscricao_estadualHasValue := True;
+end;
+
+{ TCteOsEventoGtvDocumento }
+
+constructor TCteOsEventoGtvDocumento.Create;
+begin
+  inherited;
+  Fespecies := TCteOsEventoGtvEspecieList.Create;
+  Fremetente := TCteOsEventoGtvParticipante.Create;
+  Fdestinatario := TCteOsEventoGtvParticipante.Create;
+end;
+
+destructor TCteOsEventoGtvDocumento.Destroy;
+begin
+  Fdestinatario.Free;
+  Fremetente.Free;
+  Fespecies.Free;
+  inherited;
+end;
+
+procedure TCteOsEventoGtvDocumento.Setserie(const Value: string);
+begin
+  Fserie := Value;
+  FserieHasValue := True;
+end;
+
+procedure TCteOsEventoGtvDocumento.Setsubserie(const Value: string);
+begin
+  Fsubserie := Value;
+  FsubserieHasValue := True;
+end;
+
+procedure TCteOsEventoGtvDocumento.Setespecies(const Value: TCteOsEventoGtvEspecieList);
+begin
+  if Value <> Fespecies then
+  begin
+    Fespecies.Free;
+    Fespecies := Value;
+  end;
+end;
+
+procedure TCteOsEventoGtvDocumento.Setremetente(const Value: TCteOsEventoGtvParticipante);
+begin
+  if Value <> Fremetente then
+  begin
+    Fremetente.Free;
+    Fremetente := Value;
+  end;
+end;
+
+procedure TCteOsEventoGtvDocumento.Setdestinatario(const Value: TCteOsEventoGtvParticipante);
+begin
+  if Value <> Fdestinatario then
+  begin
+    Fdestinatario.Free;
+    Fdestinatario := Value;
+  end;
+end;
+
+procedure TCteOsEventoGtvDocumento.Setplaca(const Value: string);
+begin
+  Fplaca := Value;
+  FplacaHasValue := True;
+end;
+
+procedure TCteOsEventoGtvDocumento.Setuf_veiculo(const Value: string);
+begin
+  Fuf_veiculo := Value;
+  Fuf_veiculoHasValue := True;
+end;
+
+procedure TCteOsEventoGtvDocumento.Setrntrc(const Value: string);
+begin
+  Frntrc := Value;
+  FrntrcHasValue := True;
+end;
+
+{ TCteOsEventoGtv }
+
+constructor TCteOsEventoGtv.Create;
+begin
+  inherited;
+  Fdocumentos := TCteOsEventoGtvDocumentoList.Create;
+end;
+
+destructor TCteOsEventoGtv.Destroy;
+begin
+  Fdocumentos.Free;
+  inherited;
+end;
+
+procedure TCteOsEventoGtv.Setdocumentos(const Value: TCteOsEventoGtvDocumentoList);
+begin
+  if Value <> Fdocumentos then
+  begin
+    Fdocumentos.Free;
+    Fdocumentos := Value;
+  end;
+end;
+
+{ TCteOsPedidoEvento }
+
+destructor TCteOsPedidoEvento.Destroy;
+begin
+  Fgtv.Free;
+  inherited;
+end;
+
+procedure TCteOsPedidoEvento.Setgtv(const Value: TCteOsEventoGtv);
+begin
+  if Value <> Fgtv then
+  begin
+    Fgtv.Free;
+    Fgtv := Value;
+  end;
+end;
+
 { TDfeEvento }
 
 destructor TDfeEvento.Destroy;
@@ -36487,6 +39215,59 @@ begin
   FemailHasValue := True;
 end;
 
+{ TRTCInfoDest }
+
+destructor TRTCInfoDest.Destroy;
+begin
+  Fend.Free;
+  inherited;
+end;
+
+procedure TRTCInfoDest.SetCNPJ(const Value: string);
+begin
+  FCNPJ := Value;
+  FCNPJHasValue := True;
+end;
+
+procedure TRTCInfoDest.SetCPF(const Value: string);
+begin
+  FCPF := Value;
+  FCPFHasValue := True;
+end;
+
+procedure TRTCInfoDest.SetNIF(const Value: string);
+begin
+  FNIF := Value;
+  FNIFHasValue := True;
+end;
+
+procedure TRTCInfoDest.SetcNaoNIF(const Value: Integer);
+begin
+  FcNaoNIF := Value;
+  FcNaoNIFHasValue := True;
+end;
+
+procedure TRTCInfoDest.Setend(const Value: TEndereco);
+begin
+  if Value <> Fend then
+  begin
+    Fend.Free;
+    Fend := Value;
+  end;
+end;
+
+procedure TRTCInfoDest.Setfone(const Value: string);
+begin
+  Ffone := Value;
+  FfoneHasValue := True;
+end;
+
+procedure TRTCInfoDest.Setemail(const Value: string);
+begin
+  Femail := Value;
+  FemailHasValue := True;
+end;
+
 { TInfoIntermediario }
 
 destructor TInfoIntermediario.Destroy;
@@ -36618,6 +39399,36 @@ end;
 
 { TComExterior }
 
+procedure TComExterior.SetnFatura(const Value: string);
+begin
+  FnFatura := Value;
+  FnFaturaHasValue := True;
+end;
+
+procedure TComExterior.SetvFatura(const Value: Double);
+begin
+  FvFatura := Value;
+  FvFaturaHasValue := True;
+end;
+
+procedure TComExterior.SetvServMoeda(const Value: Double);
+begin
+  FvServMoeda := Value;
+  FvServMoedaHasValue := True;
+end;
+
+procedure TComExterior.SetnDUIMP(const Value: string);
+begin
+  FnDUIMP := Value;
+  FnDUIMPHasValue := True;
+end;
+
+procedure TComExterior.SetnDUE(const Value: string);
+begin
+  FnDUE := Value;
+  FnDUEHasValue := True;
+end;
+
 procedure TComExterior.SetnDI(const Value: string);
 begin
   FnDI := Value;
@@ -36628,6 +39439,12 @@ procedure TComExterior.SetnRE(const Value: string);
 begin
   FnRE := Value;
   FnREHasValue := True;
+end;
+
+procedure TComExterior.SetnContCambio(const Value: string);
+begin
+  FnContCambio := Value;
+  FnContCambioHasValue := True;
 end;
 
 { TEnderObraEvento }
@@ -36753,6 +39570,12 @@ procedure TAtvEvento.Setdesc(const Value: string);
 begin
   Fdesc := Value;
   FdescHasValue := True;
+end;
+
+procedure TAtvEvento.SetcMun(const Value: string);
+begin
+  FcMun := Value;
+  FcMunHasValue := True;
 end;
 
 procedure TAtvEvento.SetidAtvEvt(const Value: string);
@@ -37135,6 +39958,12 @@ begin
     Fdocumentos.Free;
     Fdocumentos := Value;
   end;
+end;
+
+procedure TInfoAjusteBC.SetvAjusteBCIBSCBSComExt(const Value: Double);
+begin
+  FvAjusteBCIBSCBSComExt := Value;
+  FvAjusteBCIBSCBSComExtHasValue := True;
 end;
 
 { TDocDedRed }
@@ -37593,59 +40422,6 @@ begin
   end;
 end;
 
-{ TRTCInfoDest }
-
-destructor TRTCInfoDest.Destroy;
-begin
-  Fend.Free;
-  inherited;
-end;
-
-procedure TRTCInfoDest.SetCNPJ(const Value: string);
-begin
-  FCNPJ := Value;
-  FCNPJHasValue := True;
-end;
-
-procedure TRTCInfoDest.SetCPF(const Value: string);
-begin
-  FCPF := Value;
-  FCPFHasValue := True;
-end;
-
-procedure TRTCInfoDest.SetNIF(const Value: string);
-begin
-  FNIF := Value;
-  FNIFHasValue := True;
-end;
-
-procedure TRTCInfoDest.SetcNaoNIF(const Value: Integer);
-begin
-  FcNaoNIF := Value;
-  FcNaoNIFHasValue := True;
-end;
-
-procedure TRTCInfoDest.Setend(const Value: TEndereco);
-begin
-  if Value <> Fend then
-  begin
-    Fend.Free;
-    Fend := Value;
-  end;
-end;
-
-procedure TRTCInfoDest.Setfone(const Value: string);
-begin
-  Ffone := Value;
-  FfoneHasValue := True;
-end;
-
-procedure TRTCInfoDest.Setemail(const Value: string);
-begin
-  Femail := Value;
-  FemailHasValue := True;
-end;
-
 { TRTCLocacaoImovel }
 
 procedure TRTCLocacaoImovel.SetvDescIncondTot(const Value: Double);
@@ -37785,6 +40561,70 @@ begin
   begin
     Fend.Free;
     Fend := Value;
+  end;
+end;
+
+{ TRTCDetCobrancaCondominio }
+
+procedure TRTCDetCobrancaCondominio.SetxTpDetCobranca(const Value: string);
+begin
+  FxTpDetCobranca := Value;
+  FxTpDetCobrancaHasValue := True;
+end;
+
+{ TRTCCobrancaCondominio }
+
+destructor TRTCCobrancaCondominio.Destroy;
+begin
+  FgDetCobranca.Free;
+  inherited;
+end;
+
+procedure TRTCCobrancaCondominio.SetxTpCobranca(const Value: string);
+begin
+  FxTpCobranca := Value;
+  FxTpCobrancaHasValue := True;
+end;
+
+procedure TRTCCobrancaCondominio.SetgDetCobranca(const Value: TRTCDetCobrancaCondominioList);
+begin
+  if Value <> FgDetCobranca then
+  begin
+    FgDetCobranca.Free;
+    FgDetCobranca := Value;
+  end;
+end;
+
+{ TRTCInfoCondominios }
+
+constructor TRTCInfoCondominios.Create;
+begin
+  inherited;
+  FgCobranca := TRTCCobrancaCondominioList.Create;
+end;
+
+destructor TRTCInfoCondominios.Destroy;
+begin
+  FgDesconto.Free;
+  FgCobranca.Free;
+  inherited;
+end;
+
+procedure TRTCInfoCondominios.SetgCobranca(const Value: TRTCCobrancaCondominioList);
+begin
+  if Value <> FgCobranca then
+  begin
+    FgCobranca.Free;
+    FgCobranca := Value;
+  end;
+end;
+
+procedure TRTCInfoCondominios.SetgDesconto(const Value: TRTCDescontoCondominioList);
+begin
+  if Value <> FgDesconto then
+  begin
+    FgDesconto.Free;
+    FgDesconto := Value;
   end;
 end;
 
@@ -38145,6 +40985,7 @@ end;
 destructor TRTCInfoIBSCBS.Destroy;
 begin
   Fvalores.Free;
+  Fcondominios.Free;
   FbensMoveis.Free;
   Fimovel.Free;
   Fdest.Free;
@@ -38185,6 +41026,12 @@ begin
   FtpEnteGovHasValue := True;
 end;
 
+procedure TRTCInfoIBSCBS.SetindDest(const Value: Integer);
+begin
+  FindDest := Value;
+  FindDestHasValue := True;
+end;
+
 procedure TRTCInfoIBSCBS.Setdest(const Value: TRTCInfoDest);
 begin
   if Value <> Fdest then
@@ -38209,6 +41056,15 @@ begin
   begin
     FbensMoveis.Free;
     FbensMoveis := Value;
+  end;
+end;
+
+procedure TRTCInfoIBSCBS.Setcondominios(const Value: TRTCInfoCondominios);
+begin
+  if Value <> Fcondominios then
+  begin
+    Fcondominios.Free;
+    Fcondominios := Value;
   end;
 end;
 
@@ -38237,6 +41093,7 @@ begin
   Fvalores.Free;
   Fserv.Free;
   Finterm.Free;
+  Fdest.Free;
   Ftoma.Free;
   Fprest.Free;
   Fsubst.Free;
@@ -38315,6 +41172,21 @@ begin
   begin
     Ftoma.Free;
     Ftoma := Value;
+  end;
+end;
+
+procedure TInfDPS.SetindDest(const Value: Integer);
+begin
+  FindDest := Value;
+  FindDestHasValue := True;
+end;
+
+procedure TInfDPS.Setdest(const Value: TRTCInfoDest);
+begin
+  if Value <> Fdest then
+  begin
+    Fdest.Free;
+    Fdest := Value;
   end;
 end;
 
@@ -39319,6 +42191,122 @@ procedure TNfsePedidoCancelamento.Setmotivo(const Value: string);
 begin
   Fmotivo := Value;
   FmotivoHasValue := True;
+end;
+
+{ TNfsePedidoAnaliseFiscal }
+
+procedure TNfsePedidoAnaliseFiscal.Setcodigo(const Value: Integer);
+begin
+  Fcodigo := Value;
+  FcodigoHasValue := True;
+end;
+
+procedure TNfsePedidoAnaliseFiscal.Setmotivo(const Value: string);
+begin
+  Fmotivo := Value;
+  FmotivoHasValue := True;
+end;
+
+{ TNfseAnaliseFiscal }
+
+destructor TNfseAnaliseFiscal.Destroy;
+begin
+  Fmensagens.Free;
+  inherited;
+end;
+
+procedure TNfseAnaliseFiscal.Setstatus(const Value: string);
+begin
+  Fstatus := Value;
+  FstatusHasValue := True;
+end;
+
+procedure TNfseAnaliseFiscal.Setcodigo(const Value: Integer);
+begin
+  Fcodigo := Value;
+  FcodigoHasValue := True;
+end;
+
+procedure TNfseAnaliseFiscal.Setmotivo(const Value: string);
+begin
+  Fmotivo := Value;
+  FmotivoHasValue := True;
+end;
+
+procedure TNfseAnaliseFiscal.Setdata_hora(const Value: TDateTime);
+begin
+  Fdata_hora := Value;
+  Fdata_horaHasValue := True;
+end;
+
+procedure TNfseAnaliseFiscal.Setmensagens(const Value: TNfseMensagemRetornoList);
+begin
+  if Value <> Fmensagens then
+  begin
+    Fmensagens.Free;
+    Fmensagens := Value;
+  end;
+end;
+
+{ TNfseEvento }
+
+procedure TNfseEvento.Settipo_evento(const Value: string);
+begin
+  Ftipo_evento := Value;
+  Ftipo_eventoHasValue := True;
+end;
+
+procedure TNfseEvento.Setdescricao(const Value: string);
+begin
+  Fdescricao := Value;
+  FdescricaoHasValue := True;
+end;
+
+procedure TNfseEvento.Setnumero_pedido(const Value: Integer);
+begin
+  Fnumero_pedido := Value;
+  Fnumero_pedidoHasValue := True;
+end;
+
+procedure TNfseEvento.Setdata_hora(const Value: TDateTime);
+begin
+  Fdata_hora := Value;
+  Fdata_horaHasValue := True;
+end;
+
+procedure TNfseEvento.Setautor_cpf_cnpj(const Value: string);
+begin
+  Fautor_cpf_cnpj := Value;
+  Fautor_cpf_cnpjHasValue := True;
+end;
+
+procedure TNfseEvento.Setxml(const Value: string);
+begin
+  Fxml := Value;
+  FxmlHasValue := True;
+end;
+
+{ TNfseEventoListagem }
+
+destructor TNfseEventoListagem.Destroy;
+begin
+  Fdata.Free;
+  inherited;
+end;
+
+procedure TNfseEventoListagem.Set_count(const Value: Integer);
+begin
+  F_count := Value;
+  F_countHasValue := True;
+end;
+
+procedure TNfseEventoListagem.Setdata(const Value: TNfseEventoList);
+begin
+  if Value <> Fdata then
+  begin
+    Fdata.Free;
+    Fdata := Value;
+  end;
 end;
 
 { TNfsePedidoSincronizacao }
@@ -40827,6 +43815,12 @@ begin
   FISUFEmitHasValue := True;
 end;
 
+procedure TNfcomSefazEmit.SettpRegimeIBSCBS(const Value: Integer);
+begin
+  FtpRegimeIBSCBS := Value;
+  FtpRegimeIBSCBSHasValue := True;
+end;
+
 { TNfcomSefazEndeDest }
 
 procedure TNfcomSefazEndeDest.SetxCpl(const Value: string);
@@ -40944,6 +43938,12 @@ begin
   FcUFPrincHasValue := True;
 end;
 
+procedure TNfcomSefazAssinante.SetcMunPrinc(const Value: string);
+begin
+  FcMunPrinc := Value;
+  FcMunPrincHasValue := True;
+end;
+
 procedure TNfcomSefazAssinante.SetNroTermAdic(const Value: string);
 begin
   FNroTermAdic := Value;
@@ -41056,6 +44056,18 @@ procedure TNfcomSefazProd.SetvOutro(const Value: Double);
 begin
   FvOutro := Value;
   FvOutroHasValue := True;
+end;
+
+procedure TNfcomSefazProd.SetvItemLiq(const Value: Double);
+begin
+  FvItemLiq := Value;
+  FvItemLiqHasValue := True;
+end;
+
+procedure TNfcomSefazProd.SetvProdLiq(const Value: Double);
+begin
+  FvProdLiq := Value;
+  FvProdLiqHasValue := True;
 end;
 
 procedure TNfcomSefazProd.SetdExpiracao(const Value: TDate);
@@ -41425,11 +44437,39 @@ begin
   end;
 end;
 
+{ TNfcomSefazTribSN }
+
+destructor TNfcomSefazTribSN.Destroy;
+begin
+  FgCBSSN.Free;
+  FgIBSSN.Free;
+  inherited;
+end;
+
+procedure TNfcomSefazTribSN.SetgIBSSN(const Value: TNfcomSefazGIBSSN);
+begin
+  if Value <> FgIBSSN then
+  begin
+    FgIBSSN.Free;
+    FgIBSSN := Value;
+  end;
+end;
+
+procedure TNfcomSefazTribSN.SetgCBSSN(const Value: TNfcomSefazGCBSSN);
+begin
+  if Value <> FgCBSSN then
+  begin
+    FgCBSSN.Free;
+    FgCBSSN := Value;
+  end;
+end;
+
 { TNfcomSefazTribNFCom }
 
 destructor TNfcomSefazTribNFCom.Destroy;
 begin
   FgEstornoCred.Free;
+  FgTribSN.Free;
   FgIBSCBS.Free;
   inherited;
 end;
@@ -41455,6 +44495,15 @@ begin
   end;
 end;
 
+procedure TNfcomSefazTribNFCom.SetgTribSN(const Value: TNfcomSefazTribSN);
+begin
+  if Value <> FgTribSN then
+  begin
+    FgTribSN.Free;
+    FgTribSN := Value;
+  end;
+end;
+
 procedure TNfcomSefazTribNFCom.SetgEstornoCred(const Value: TNfcomSefazEstornoCred);
 begin
   if Value <> FgEstornoCred then
@@ -41475,6 +44524,7 @@ begin
   FCOFINS.Free;
   FPIS.Free;
   FICMSUFDest.Free;
+  FgICMSPrevistoPagtoAntecip.Free;
   FICMSSN.Free;
   FICMS90.Free;
   FICMS51.Free;
@@ -41535,6 +44585,15 @@ begin
   begin
     FICMSSN.Free;
     FICMSSN := Value;
+  end;
+end;
+
+procedure TNfcomSefazImposto.SetgICMSPrevistoPagtoAntecip(const Value: TNfcomSefazGICMSPrevistoPagtoAntecip);
+begin
+  if Value <> FgICMSPrevistoPagtoAntecip then
+  begin
+    FgICMSPrevistoPagtoAntecip.Free;
+    FgICMSPrevistoPagtoAntecip := Value;
   end;
 end;
 
@@ -41618,6 +44677,7 @@ end;
 destructor TNfcomSefazGProcRef.Destroy;
 begin
   FgProc.Free;
+  FgIBSCBS.Free;
   inherited;
 end;
 
@@ -41673,6 +44733,15 @@ procedure TNfcomSefazGProcRef.SetvFCP(const Value: Double);
 begin
   FvFCP := Value;
   FvFCPHasValue := True;
+end;
+
+procedure TNfcomSefazGProcRef.SetgIBSCBS(const Value: TNfcomSefazGIBSCBS);
+begin
+  if Value <> FgIBSCBS then
+  begin
+    FgIBSCBS.Free;
+    FgIBSCBS := Value;
+  end;
 end;
 
 procedure TNfcomSefazGProcRef.SetgProc(const Value: TNfcomSefazGProcList);
@@ -41851,6 +44920,7 @@ end;
 destructor TNfcomSefazIBSCBSTot.Destroy;
 begin
   FgEstornoCred.Free;
+  FgTribSN.Free;
   FgCBS.Free;
   FgIBS.Free;
   inherited;
@@ -41871,6 +44941,15 @@ begin
   begin
     FgCBS.Free;
     FgCBS := Value;
+  end;
+end;
+
+procedure TNfcomSefazIBSCBSTot.SetgTribSN(const Value: TNfcomSefazGTribSN);
+begin
+  if Value <> FgTribSN then
+  begin
+    FgTribSN.Free;
+    FgTribSN := Value;
   end;
 end;
 
@@ -41898,6 +44977,12 @@ begin
   FvRetTribTot.Free;
   FICMSTot.Free;
   inherited;
+end;
+
+procedure TNfcomSefazTotal.SetvProdLiq(const Value: Double);
+begin
+  FvProdLiq := Value;
+  FvProdLiqHasValue := True;
 end;
 
 procedure TNfcomSefazTotal.SetICMSTot(const Value: TNfcomSefazICMSTot);
@@ -42258,6 +45343,56 @@ begin
   FjustificativaHasValue := True;
 end;
 
+{ TDfeEventoListagem }
+
+destructor TDfeEventoListagem.Destroy;
+begin
+  Fdata.Free;
+  inherited;
+end;
+
+procedure TDfeEventoListagem.Set_count(const Value: Integer);
+begin
+  F_count := Value;
+  F_countHasValue := True;
+end;
+
+procedure TDfeEventoListagem.Setdata(const Value: TDfeEventoList);
+begin
+  if Value <> Fdata then
+  begin
+    Fdata.Free;
+    Fdata := Value;
+  end;
+end;
+
+{ TNfcomPedidoEvento }
+
+destructor TNfcomPedidoEvento.Destroy;
+begin
+  Fcancelamento_evento.Free;
+  Fvinculacao_pagamento.Free;
+  inherited;
+end;
+
+procedure TNfcomPedidoEvento.Setvinculacao_pagamento(const Value: TNfcomEventoVinculacaoPagamento);
+begin
+  if Value <> Fvinculacao_pagamento then
+  begin
+    Fvinculacao_pagamento.Free;
+    Fvinculacao_pagamento := Value;
+  end;
+end;
+
+procedure TNfcomPedidoEvento.Setcancelamento_evento(const Value: TNfcomEventoCancelamento);
+begin
+  if Value <> Fcancelamento_evento then
+  begin
+    Fcancelamento_evento.Free;
+    Fcancelamento_evento := Value;
+  end;
+end;
+
 { TContaCota }
 
 procedure TContaCota.Setnome(const Value: string);
@@ -42544,10 +45679,25 @@ begin
   end;
 end;
 
+{ TCteSefazGPagAntecipado }
+
+procedure TCteSefazGPagAntecipado.SetchDFePagAnt(const Value: string);
+begin
+  FchDFePagAnt := Value;
+  FchDFePagAntHasValue := True;
+end;
+
+procedure TCteSefazGPagAntecipado.SetchCTePagAnt(const Value: string);
+begin
+  FchCTePagAnt := Value;
+  FchCTePagAntHasValue := True;
+end;
+
 { TCteSefazIde }
 
 destructor TCteSefazIde.Destroy;
 begin
+  FgMultaJuros.Free;
   FgPagAntecipado.Free;
   FgCompraGov.Free;
   Ftoma4.Free;
@@ -42642,6 +45792,15 @@ begin
   begin
     FgPagAntecipado.Free;
     FgPagAntecipado := Value;
+  end;
+end;
+
+procedure TCteSefazIde.SetgMultaJuros(const Value: TCteSefazGMultaJuros);
+begin
+  if Value <> FgMultaJuros then
+  begin
+    FgMultaJuros.Free;
+    FgMultaJuros := Value;
   end;
 end;
 
@@ -42959,6 +46118,12 @@ begin
   FISUFEmitHasValue := True;
 end;
 
+procedure TCteSefazEmit.SettpRegimeIBSCBS(const Value: Integer);
+begin
+  FtpRegimeIBSCBS := Value;
+  FtpRegimeIBSCBSHasValue := True;
+end;
+
 { TCteSefazRem }
 
 constructor TCteSefazRem.Create;
@@ -43191,6 +46356,12 @@ begin
   inherited;
 end;
 
+procedure TCteSefazVPrest.SetvTPrestLiq(const Value: Double);
+begin
+  FvTPrestLiq := Value;
+  FvTPrestLiqHasValue := True;
+end;
+
 procedure TCteSefazVPrest.SetComp(const Value: TCteSefazCompList);
 begin
   if Value <> FComp then
@@ -43298,6 +46469,7 @@ end;
 
 destructor TCteSefazImp.Destroy;
 begin
+  FgICMSPrevistoPagtoAntecip.Free;
   FICMSSN.Free;
   FICMSOutraUF.Free;
   FICMS90.Free;
@@ -43368,6 +46540,15 @@ begin
   begin
     FICMSSN.Free;
     FICMSSN := Value;
+  end;
+end;
+
+procedure TCteSefazImp.SetgICMSPrevistoPagtoAntecip(const Value: TCteSefazGICMSPrevistoPagtoAntecip);
+begin
+  if Value <> FgICMSPrevistoPagtoAntecip then
+  begin
+    FgICMSPrevistoPagtoAntecip.Free;
+    FgICMSPrevistoPagtoAntecip := Value;
   end;
 end;
 
@@ -43585,11 +46766,39 @@ begin
   end;
 end;
 
+{ TCteSefazTribSN }
+
+destructor TCteSefazTribSN.Destroy;
+begin
+  FgCBSSN.Free;
+  FgIBSSN.Free;
+  inherited;
+end;
+
+procedure TCteSefazTribSN.SetgIBSSN(const Value: TCteSefazGIBSSN);
+begin
+  if Value <> FgIBSSN then
+  begin
+    FgIBSSN.Free;
+    FgIBSSN := Value;
+  end;
+end;
+
+procedure TCteSefazTribSN.SetgCBSSN(const Value: TCteSefazGCBSSN);
+begin
+  if Value <> FgCBSSN then
+  begin
+    FgCBSSN.Free;
+    FgCBSSN := Value;
+  end;
+end;
+
 { TCteSefazTribCTe }
 
 destructor TCteSefazTribCTe.Destroy;
 begin
   FgEstornoCred.Free;
+  FgTribSN.Free;
   FgIBSCBS.Free;
   inherited;
 end;
@@ -43612,6 +46821,15 @@ begin
   begin
     FgIBSCBS.Free;
     FgIBSCBS := Value;
+  end;
+end;
+
+procedure TCteSefazTribCTe.SetgTribSN(const Value: TCteSefazTribSN);
+begin
+  if Value <> FgTribSN then
+  begin
+    FgTribSN.Free;
+    FgTribSN := Value;
   end;
 end;
 
@@ -45105,6 +48323,7 @@ end;
 
 destructor TCteSimpSefazIdeSimp.Destroy;
 begin
+  FgMultaJuros.Free;
   FgPagAntecipado.Free;
   FgCompraGov.Free;
   inherited;
@@ -45173,6 +48392,15 @@ begin
   begin
     FgPagAntecipado.Free;
     FgPagAntecipado := Value;
+  end;
+end;
+
+procedure TCteSimpSefazIdeSimp.SetgMultaJuros(const Value: TCteSimpSefazGMultaJurosSimp);
+begin
+  if Value <> FgMultaJuros then
+  begin
+    FgMultaJuros.Free;
+    FgMultaJuros := Value;
   end;
 end;
 
@@ -45395,6 +48623,12 @@ begin
   FISUFEmitHasValue := True;
 end;
 
+procedure TCteSimpSefazEmitSimp.SettpRegimeIBSCBS(const Value: Integer);
+begin
+  FtpRegimeIBSCBS := Value;
+  FtpRegimeIBSCBSHasValue := True;
+end;
+
 { TCteSimpSefazEnderecoSimp }
 
 procedure TCteSimpSefazEnderecoSimp.SetxCpl(const Value: string);
@@ -45515,6 +48749,296 @@ begin
   FvCargaAverbHasValue := True;
 end;
 
+{ TCteSimpSefazDevTribSimp }
+
+procedure TCteSimpSefazDevTribSimp.SetpDevTrib(const Value: Double);
+begin
+  FpDevTrib := Value;
+  FpDevTribHasValue := True;
+end;
+
+{ TCteSimpSefazGIBSUFSimp }
+
+destructor TCteSimpSefazGIBSUFSimp.Destroy;
+begin
+  FgRed.Free;
+  FgDevTrib.Free;
+  FgDif.Free;
+  inherited;
+end;
+
+procedure TCteSimpSefazGIBSUFSimp.SetgDif(const Value: TCteSimpSefazDifSimp);
+begin
+  if Value <> FgDif then
+  begin
+    FgDif.Free;
+    FgDif := Value;
+  end;
+end;
+
+procedure TCteSimpSefazGIBSUFSimp.SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
+begin
+  if Value <> FgDevTrib then
+  begin
+    FgDevTrib.Free;
+    FgDevTrib := Value;
+  end;
+end;
+
+procedure TCteSimpSefazGIBSUFSimp.SetgRed(const Value: TCteSimpSefazRedSimp);
+begin
+  if Value <> FgRed then
+  begin
+    FgRed.Free;
+    FgRed := Value;
+  end;
+end;
+
+{ TCteSimpSefazGIBSMunSimp }
+
+destructor TCteSimpSefazGIBSMunSimp.Destroy;
+begin
+  FgRed.Free;
+  FgDevTrib.Free;
+  FgDif.Free;
+  inherited;
+end;
+
+procedure TCteSimpSefazGIBSMunSimp.SetgDif(const Value: TCteSimpSefazDifSimp);
+begin
+  if Value <> FgDif then
+  begin
+    FgDif.Free;
+    FgDif := Value;
+  end;
+end;
+
+procedure TCteSimpSefazGIBSMunSimp.SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
+begin
+  if Value <> FgDevTrib then
+  begin
+    FgDevTrib.Free;
+    FgDevTrib := Value;
+  end;
+end;
+
+procedure TCteSimpSefazGIBSMunSimp.SetgRed(const Value: TCteSimpSefazRedSimp);
+begin
+  if Value <> FgRed then
+  begin
+    FgRed.Free;
+    FgRed := Value;
+  end;
+end;
+
+{ TCteSimpSefazGCBSSimp }
+
+destructor TCteSimpSefazGCBSSimp.Destroy;
+begin
+  FgALCZFMCBS.Free;
+  FgRed.Free;
+  FgDevTrib.Free;
+  FgDif.Free;
+  inherited;
+end;
+
+procedure TCteSimpSefazGCBSSimp.SetgDif(const Value: TCteSimpSefazDifSimp);
+begin
+  if Value <> FgDif then
+  begin
+    FgDif.Free;
+    FgDif := Value;
+  end;
+end;
+
+procedure TCteSimpSefazGCBSSimp.SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
+begin
+  if Value <> FgDevTrib then
+  begin
+    FgDevTrib.Free;
+    FgDevTrib := Value;
+  end;
+end;
+
+procedure TCteSimpSefazGCBSSimp.SetgRed(const Value: TCteSimpSefazRedSimp);
+begin
+  if Value <> FgRed then
+  begin
+    FgRed.Free;
+    FgRed := Value;
+  end;
+end;
+
+procedure TCteSimpSefazGCBSSimp.SetgALCZFMCBS(const Value: TCteSimpSefazALCZFMCBSSimp);
+begin
+  if Value <> FgALCZFMCBS then
+  begin
+    FgALCZFMCBS.Free;
+    FgALCZFMCBS := Value;
+  end;
+end;
+
+{ TCteSimpSefazTribCompraGovSimp }
+
+procedure TCteSimpSefazTribCompraGovSimp.SetpAliqIBSUF(const Value: Double);
+begin
+  FpAliqIBSUF := Value;
+  FpAliqIBSUFHasValue := True;
+end;
+
+procedure TCteSimpSefazTribCompraGovSimp.SetpAliqIBSMun(const Value: Double);
+begin
+  FpAliqIBSMun := Value;
+  FpAliqIBSMunHasValue := True;
+end;
+
+procedure TCteSimpSefazTribCompraGovSimp.SetpAliqCBS(const Value: Double);
+begin
+  FpAliqCBS := Value;
+  FpAliqCBSHasValue := True;
+end;
+
+{ TCteSimpSefazCIBSSimp }
+
+constructor TCteSimpSefazCIBSSimp.Create;
+begin
+  inherited;
+  FgIBSUF := TCteSimpSefazGIBSUFSimp.Create;
+  FgIBSMun := TCteSimpSefazGIBSMunSimp.Create;
+  FgCBS := TCteSimpSefazGCBSSimp.Create;
+end;
+
+destructor TCteSimpSefazCIBSSimp.Destroy;
+begin
+  FgTribCompraGov.Free;
+  FgTribRegular.Free;
+  FgCBS.Free;
+  FgIBSMun.Free;
+  FgIBSUF.Free;
+  inherited;
+end;
+
+procedure TCteSimpSefazCIBSSimp.SetgIBSUF(const Value: TCteSimpSefazGIBSUFSimp);
+begin
+  if Value <> FgIBSUF then
+  begin
+    FgIBSUF.Free;
+    FgIBSUF := Value;
+  end;
+end;
+
+procedure TCteSimpSefazCIBSSimp.SetgIBSMun(const Value: TCteSimpSefazGIBSMunSimp);
+begin
+  if Value <> FgIBSMun then
+  begin
+    FgIBSMun.Free;
+    FgIBSMun := Value;
+  end;
+end;
+
+procedure TCteSimpSefazCIBSSimp.SetgCBS(const Value: TCteSimpSefazGCBSSimp);
+begin
+  if Value <> FgCBS then
+  begin
+    FgCBS.Free;
+    FgCBS := Value;
+  end;
+end;
+
+procedure TCteSimpSefazCIBSSimp.SetgTribRegular(const Value: TCteSimpSefazTribRegularSimp);
+begin
+  if Value <> FgTribRegular then
+  begin
+    FgTribRegular.Free;
+    FgTribRegular := Value;
+  end;
+end;
+
+procedure TCteSimpSefazCIBSSimp.SetgTribCompraGov(const Value: TCteSimpSefazTribCompraGovSimp);
+begin
+  if Value <> FgTribCompraGov then
+  begin
+    FgTribCompraGov.Free;
+    FgTribCompraGov := Value;
+  end;
+end;
+
+{ TCteSimpSefazTribSNSimp }
+
+destructor TCteSimpSefazTribSNSimp.Destroy;
+begin
+  FgCBSSN.Free;
+  FgIBSSN.Free;
+  inherited;
+end;
+
+procedure TCteSimpSefazTribSNSimp.SetgIBSSN(const Value: TCteSimpSefazGIBSSNSimp);
+begin
+  if Value <> FgIBSSN then
+  begin
+    FgIBSSN.Free;
+    FgIBSSN := Value;
+  end;
+end;
+
+procedure TCteSimpSefazTribSNSimp.SetgCBSSN(const Value: TCteSimpSefazGCBSSNSimp);
+begin
+  if Value <> FgCBSSN then
+  begin
+    FgCBSSN.Free;
+    FgCBSSN := Value;
+  end;
+end;
+
+{ TCteSimpSefazTribCTeSimp }
+
+destructor TCteSimpSefazTribCTeSimp.Destroy;
+begin
+  FgEstornoCred.Free;
+  FgTribSN.Free;
+  FgIBSCBS.Free;
+  inherited;
+end;
+
+procedure TCteSimpSefazTribCTeSimp.SetcClassTrib(const Value: string);
+begin
+  FcClassTrib := Value;
+  FcClassTribHasValue := True;
+end;
+
+procedure TCteSimpSefazTribCTeSimp.SetindDoacao(const Value: Integer);
+begin
+  FindDoacao := Value;
+  FindDoacaoHasValue := True;
+end;
+
+procedure TCteSimpSefazTribCTeSimp.SetgIBSCBS(const Value: TCteSimpSefazCIBSSimp);
+begin
+  if Value <> FgIBSCBS then
+  begin
+    FgIBSCBS.Free;
+    FgIBSCBS := Value;
+  end;
+end;
+
+procedure TCteSimpSefazTribCTeSimp.SetgTribSN(const Value: TCteSimpSefazTribSNSimp);
+begin
+  if Value <> FgTribSN then
+  begin
+    FgTribSN.Free;
+    FgTribSN := Value;
+  end;
+end;
+
+procedure TCteSimpSefazTribCTeSimp.SetgEstornoCred(const Value: TCteSimpSefazEstornoCredSimp);
+begin
+  if Value <> FgEstornoCred then
+  begin
+    FgEstornoCred.Free;
+    FgEstornoCred := Value;
+  end;
+end;
+
 { TCteSimpSefazUnidCargaSimp }
 
 destructor TCteSimpSefazUnidCargaSimp.Destroy;
@@ -45633,8 +49157,15 @@ destructor TCteSimpSefazDetSimp.Destroy;
 begin
   FinfDocAnt.Free;
   FinfNFe.Free;
+  FIBSCBS.Free;
   FComp.Free;
   inherited;
+end;
+
+procedure TCteSimpSefazDetSimp.SetvPrestLiq(const Value: Double);
+begin
+  FvPrestLiq := Value;
+  FvPrestLiqHasValue := True;
 end;
 
 procedure TCteSimpSefazDetSimp.SetComp(const Value: TCteSimpSefazCompSimpList);
@@ -45643,6 +49174,15 @@ begin
   begin
     FComp.Free;
     FComp := Value;
+  end;
+end;
+
+procedure TCteSimpSefazDetSimp.SetIBSCBS(const Value: TCteSimpSefazTribCTeSimp);
+begin
+  if Value <> FIBSCBS then
+  begin
+    FIBSCBS.Free;
+    FIBSCBS := Value;
   end;
 end;
 
@@ -46356,6 +49896,7 @@ end;
 
 destructor TCteSimpSefazImpSimp.Destroy;
 begin
+  FgICMSPrevistoPagtoAntecip.Free;
   FICMSSN.Free;
   FICMSOutraUF.Free;
   FICMS90.Free;
@@ -46429,256 +49970,12 @@ begin
   end;
 end;
 
-{ TCteSimpSefazDevTribSimp }
-
-procedure TCteSimpSefazDevTribSimp.SetpDevTrib(const Value: Double);
+procedure TCteSimpSefazImpSimp.SetgICMSPrevistoPagtoAntecip(const Value: TCteSimpSefazGICMSPrevistoPagtoAntecipSimp);
 begin
-  FpDevTrib := Value;
-  FpDevTribHasValue := True;
-end;
-
-{ TCteSimpSefazGIBSUFSimp }
-
-destructor TCteSimpSefazGIBSUFSimp.Destroy;
-begin
-  FgRed.Free;
-  FgDevTrib.Free;
-  FgDif.Free;
-  inherited;
-end;
-
-procedure TCteSimpSefazGIBSUFSimp.SetgDif(const Value: TCteSimpSefazDifSimp);
-begin
-  if Value <> FgDif then
+  if Value <> FgICMSPrevistoPagtoAntecip then
   begin
-    FgDif.Free;
-    FgDif := Value;
-  end;
-end;
-
-procedure TCteSimpSefazGIBSUFSimp.SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
-begin
-  if Value <> FgDevTrib then
-  begin
-    FgDevTrib.Free;
-    FgDevTrib := Value;
-  end;
-end;
-
-procedure TCteSimpSefazGIBSUFSimp.SetgRed(const Value: TCteSimpSefazRedSimp);
-begin
-  if Value <> FgRed then
-  begin
-    FgRed.Free;
-    FgRed := Value;
-  end;
-end;
-
-{ TCteSimpSefazGIBSMunSimp }
-
-destructor TCteSimpSefazGIBSMunSimp.Destroy;
-begin
-  FgRed.Free;
-  FgDevTrib.Free;
-  FgDif.Free;
-  inherited;
-end;
-
-procedure TCteSimpSefazGIBSMunSimp.SetgDif(const Value: TCteSimpSefazDifSimp);
-begin
-  if Value <> FgDif then
-  begin
-    FgDif.Free;
-    FgDif := Value;
-  end;
-end;
-
-procedure TCteSimpSefazGIBSMunSimp.SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
-begin
-  if Value <> FgDevTrib then
-  begin
-    FgDevTrib.Free;
-    FgDevTrib := Value;
-  end;
-end;
-
-procedure TCteSimpSefazGIBSMunSimp.SetgRed(const Value: TCteSimpSefazRedSimp);
-begin
-  if Value <> FgRed then
-  begin
-    FgRed.Free;
-    FgRed := Value;
-  end;
-end;
-
-{ TCteSimpSefazGCBSSimp }
-
-destructor TCteSimpSefazGCBSSimp.Destroy;
-begin
-  FgALCZFMCBS.Free;
-  FgRed.Free;
-  FgDevTrib.Free;
-  FgDif.Free;
-  inherited;
-end;
-
-procedure TCteSimpSefazGCBSSimp.SetgDif(const Value: TCteSimpSefazDifSimp);
-begin
-  if Value <> FgDif then
-  begin
-    FgDif.Free;
-    FgDif := Value;
-  end;
-end;
-
-procedure TCteSimpSefazGCBSSimp.SetgDevTrib(const Value: TCteSimpSefazDevTribSimp);
-begin
-  if Value <> FgDevTrib then
-  begin
-    FgDevTrib.Free;
-    FgDevTrib := Value;
-  end;
-end;
-
-procedure TCteSimpSefazGCBSSimp.SetgRed(const Value: TCteSimpSefazRedSimp);
-begin
-  if Value <> FgRed then
-  begin
-    FgRed.Free;
-    FgRed := Value;
-  end;
-end;
-
-procedure TCteSimpSefazGCBSSimp.SetgALCZFMCBS(const Value: TCteSimpSefazALCZFMCBSSimp);
-begin
-  if Value <> FgALCZFMCBS then
-  begin
-    FgALCZFMCBS.Free;
-    FgALCZFMCBS := Value;
-  end;
-end;
-
-{ TCteSimpSefazTribCompraGovSimp }
-
-procedure TCteSimpSefazTribCompraGovSimp.SetpAliqIBSUF(const Value: Double);
-begin
-  FpAliqIBSUF := Value;
-  FpAliqIBSUFHasValue := True;
-end;
-
-procedure TCteSimpSefazTribCompraGovSimp.SetpAliqIBSMun(const Value: Double);
-begin
-  FpAliqIBSMun := Value;
-  FpAliqIBSMunHasValue := True;
-end;
-
-procedure TCteSimpSefazTribCompraGovSimp.SetpAliqCBS(const Value: Double);
-begin
-  FpAliqCBS := Value;
-  FpAliqCBSHasValue := True;
-end;
-
-{ TCteSimpSefazCIBSSimp }
-
-constructor TCteSimpSefazCIBSSimp.Create;
-begin
-  inherited;
-  FgIBSUF := TCteSimpSefazGIBSUFSimp.Create;
-  FgIBSMun := TCteSimpSefazGIBSMunSimp.Create;
-  FgCBS := TCteSimpSefazGCBSSimp.Create;
-end;
-
-destructor TCteSimpSefazCIBSSimp.Destroy;
-begin
-  FgTribCompraGov.Free;
-  FgTribRegular.Free;
-  FgCBS.Free;
-  FgIBSMun.Free;
-  FgIBSUF.Free;
-  inherited;
-end;
-
-procedure TCteSimpSefazCIBSSimp.SetgIBSUF(const Value: TCteSimpSefazGIBSUFSimp);
-begin
-  if Value <> FgIBSUF then
-  begin
-    FgIBSUF.Free;
-    FgIBSUF := Value;
-  end;
-end;
-
-procedure TCteSimpSefazCIBSSimp.SetgIBSMun(const Value: TCteSimpSefazGIBSMunSimp);
-begin
-  if Value <> FgIBSMun then
-  begin
-    FgIBSMun.Free;
-    FgIBSMun := Value;
-  end;
-end;
-
-procedure TCteSimpSefazCIBSSimp.SetgCBS(const Value: TCteSimpSefazGCBSSimp);
-begin
-  if Value <> FgCBS then
-  begin
-    FgCBS.Free;
-    FgCBS := Value;
-  end;
-end;
-
-procedure TCteSimpSefazCIBSSimp.SetgTribRegular(const Value: TCteSimpSefazTribRegularSimp);
-begin
-  if Value <> FgTribRegular then
-  begin
-    FgTribRegular.Free;
-    FgTribRegular := Value;
-  end;
-end;
-
-procedure TCteSimpSefazCIBSSimp.SetgTribCompraGov(const Value: TCteSimpSefazTribCompraGovSimp);
-begin
-  if Value <> FgTribCompraGov then
-  begin
-    FgTribCompraGov.Free;
-    FgTribCompraGov := Value;
-  end;
-end;
-
-{ TCteSimpSefazTribCTeSimp }
-
-destructor TCteSimpSefazTribCTeSimp.Destroy;
-begin
-  FgEstornoCred.Free;
-  FgIBSCBS.Free;
-  inherited;
-end;
-
-procedure TCteSimpSefazTribCTeSimp.SetcClassTrib(const Value: string);
-begin
-  FcClassTrib := Value;
-  FcClassTribHasValue := True;
-end;
-
-procedure TCteSimpSefazTribCTeSimp.SetindDoacao(const Value: Integer);
-begin
-  FindDoacao := Value;
-  FindDoacaoHasValue := True;
-end;
-
-procedure TCteSimpSefazTribCTeSimp.SetgIBSCBS(const Value: TCteSimpSefazCIBSSimp);
-begin
-  if Value <> FgIBSCBS then
-  begin
-    FgIBSCBS.Free;
-    FgIBSCBS := Value;
-  end;
-end;
-
-procedure TCteSimpSefazTribCTeSimp.SetgEstornoCred(const Value: TCteSimpSefazEstornoCredSimp);
-begin
-  if Value <> FgEstornoCred then
-  begin
-    FgEstornoCred.Free;
-    FgEstornoCred := Value;
+    FgICMSPrevistoPagtoAntecip.Free;
+    FgICMSPrevistoPagtoAntecip := Value;
   end;
 end;
 
@@ -46760,7 +50057,116 @@ begin
   end;
 end;
 
+{ TCteSimpSefazGIBSSimp }
+
+constructor TCteSimpSefazGIBSSimp.Create;
+begin
+  inherited;
+  FgIBSUF := TCteSimpSefazGIBSGIBSUFSimp.Create;
+  FgIBSMun := TCteSimpSefazGIBSGIBSMunSimp.Create;
+end;
+
+destructor TCteSimpSefazGIBSSimp.Destroy;
+begin
+  FgIBSMun.Free;
+  FgIBSUF.Free;
+  inherited;
+end;
+
+procedure TCteSimpSefazGIBSSimp.SetgIBSUF(const Value: TCteSimpSefazGIBSGIBSUFSimp);
+begin
+  if Value <> FgIBSUF then
+  begin
+    FgIBSUF.Free;
+    FgIBSUF := Value;
+  end;
+end;
+
+procedure TCteSimpSefazGIBSSimp.SetgIBSMun(const Value: TCteSimpSefazGIBSGIBSMunSimp);
+begin
+  if Value <> FgIBSMun then
+  begin
+    FgIBSMun.Free;
+    FgIBSMun := Value;
+  end;
+end;
+
+{ TCteSimpSefazIBSCBSTotSimp }
+
+constructor TCteSimpSefazIBSCBSTotSimp.Create;
+begin
+  inherited;
+  FgIBS := TCteSimpSefazGIBSSimp.Create;
+  FgCBS := TCteSimpSefazIBSCBSTotGCBSSimp.Create;
+end;
+
+destructor TCteSimpSefazIBSCBSTotSimp.Destroy;
+begin
+  FgEstornoCred.Free;
+  FgTribSN.Free;
+  FgCBS.Free;
+  FgIBS.Free;
+  inherited;
+end;
+
+procedure TCteSimpSefazIBSCBSTotSimp.SetgIBS(const Value: TCteSimpSefazGIBSSimp);
+begin
+  if Value <> FgIBS then
+  begin
+    FgIBS.Free;
+    FgIBS := Value;
+  end;
+end;
+
+procedure TCteSimpSefazIBSCBSTotSimp.SetgCBS(const Value: TCteSimpSefazIBSCBSTotGCBSSimp);
+begin
+  if Value <> FgCBS then
+  begin
+    FgCBS.Free;
+    FgCBS := Value;
+  end;
+end;
+
+procedure TCteSimpSefazIBSCBSTotSimp.SetgTribSN(const Value: TCteSimpSefazGTribSNSimp);
+begin
+  if Value <> FgTribSN then
+  begin
+    FgTribSN.Free;
+    FgTribSN := Value;
+  end;
+end;
+
+procedure TCteSimpSefazIBSCBSTotSimp.SetgEstornoCred(const Value: TCteSimpSefazGEstornoCredSimp);
+begin
+  if Value <> FgEstornoCred then
+  begin
+    FgEstornoCred.Free;
+    FgEstornoCred := Value;
+  end;
+end;
+
 { TCteSimpSefazTotalSimp }
+
+destructor TCteSimpSefazTotalSimp.Destroy;
+begin
+  FIBSCBSTot.Free;
+  inherited;
+end;
+
+procedure TCteSimpSefazTotalSimp.SetvTPrestLiq(const Value: Double);
+begin
+  FvTPrestLiq := Value;
+  FvTPrestLiqHasValue := True;
+end;
+
+procedure TCteSimpSefazTotalSimp.SetIBSCBSTot(const Value: TCteSimpSefazIBSCBSTotSimp);
+begin
+  if Value <> FIBSCBSTot then
+  begin
+    FIBSCBSTot.Free;
+    FIBSCBSTot := Value;
+  end;
+end;
 
 procedure TCteSimpSefazTotalSimp.SetvTotDFe(const Value: Double);
 begin
@@ -47173,6 +50579,167 @@ procedure TCteCartaCorrecao.Settipo_evento(const Value: string);
 begin
   Ftipo_evento := Value;
   Ftipo_eventoHasValue := True;
+end;
+
+{ TCteEventoInsucessoEntrega }
+
+destructor TCteEventoInsucessoEntrega.Destroy;
+begin
+  Fchaves_nfe.Free;
+  inherited;
+end;
+
+procedure TCteEventoInsucessoEntrega.Setnumero_tentativa(const Value: Integer);
+begin
+  Fnumero_tentativa := Value;
+  Fnumero_tentativaHasValue := True;
+end;
+
+procedure TCteEventoInsucessoEntrega.Setjustificativa(const Value: string);
+begin
+  Fjustificativa := Value;
+  FjustificativaHasValue := True;
+end;
+
+procedure TCteEventoInsucessoEntrega.Setlatitude(const Value: Double);
+begin
+  Flatitude := Value;
+  FlatitudeHasValue := True;
+end;
+
+procedure TCteEventoInsucessoEntrega.Setlongitude(const Value: Double);
+begin
+  Flongitude := Value;
+  FlongitudeHasValue := True;
+end;
+
+procedure TCteEventoInsucessoEntrega.Setimagem(const Value: string);
+begin
+  Fimagem := Value;
+  FimagemHasValue := True;
+end;
+
+procedure TCteEventoInsucessoEntrega.Sethash(const Value: string);
+begin
+  Fhash := Value;
+  FhashHasValue := True;
+end;
+
+procedure TCteEventoInsucessoEntrega.Setdata_hash(const Value: TDateTime);
+begin
+  Fdata_hash := Value;
+  Fdata_hashHasValue := True;
+end;
+
+procedure TCteEventoInsucessoEntrega.Setchaves_nfe(const Value: stringList);
+begin
+  if Value <> Fchaves_nfe then
+  begin
+    Fchaves_nfe.Free;
+    Fchaves_nfe := Value;
+  end;
+end;
+
+{ TCteEventoComprovanteEntrega }
+
+destructor TCteEventoComprovanteEntrega.Destroy;
+begin
+  Fchaves_nfe.Free;
+  inherited;
+end;
+
+procedure TCteEventoComprovanteEntrega.Setlatitude(const Value: Double);
+begin
+  Flatitude := Value;
+  FlatitudeHasValue := True;
+end;
+
+procedure TCteEventoComprovanteEntrega.Setlongitude(const Value: Double);
+begin
+  Flongitude := Value;
+  FlongitudeHasValue := True;
+end;
+
+procedure TCteEventoComprovanteEntrega.Setimagem(const Value: string);
+begin
+  Fimagem := Value;
+  FimagemHasValue := True;
+end;
+
+procedure TCteEventoComprovanteEntrega.Sethash(const Value: string);
+begin
+  Fhash := Value;
+  FhashHasValue := True;
+end;
+
+procedure TCteEventoComprovanteEntrega.Setdata_hash(const Value: TDateTime);
+begin
+  Fdata_hash := Value;
+  Fdata_hashHasValue := True;
+end;
+
+procedure TCteEventoComprovanteEntrega.Setchaves_nfe(const Value: stringList);
+begin
+  if Value <> Fchaves_nfe then
+  begin
+    Fchaves_nfe.Free;
+    Fchaves_nfe := Value;
+  end;
+end;
+
+{ TCteEventoRegistroMultimodal }
+
+procedure TCteEventoRegistroMultimodal.Setnumero_documento(const Value: string);
+begin
+  Fnumero_documento := Value;
+  Fnumero_documentoHasValue := True;
+end;
+
+{ TCtePedidoEvento }
+
+destructor TCtePedidoEvento.Destroy;
+begin
+  Fregistro_multimodal.Free;
+  Fcomprovante_entrega.Free;
+  Finsucesso_entrega.Free;
+  Fcancelamento_evento.Free;
+  inherited;
+end;
+
+procedure TCtePedidoEvento.Setcancelamento_evento(const Value: TCteEventoCancelamento);
+begin
+  if Value <> Fcancelamento_evento then
+  begin
+    Fcancelamento_evento.Free;
+    Fcancelamento_evento := Value;
+  end;
+end;
+
+procedure TCtePedidoEvento.Setinsucesso_entrega(const Value: TCteEventoInsucessoEntrega);
+begin
+  if Value <> Finsucesso_entrega then
+  begin
+    Finsucesso_entrega.Free;
+    Finsucesso_entrega := Value;
+  end;
+end;
+
+procedure TCtePedidoEvento.Setcomprovante_entrega(const Value: TCteEventoComprovanteEntrega);
+begin
+  if Value <> Fcomprovante_entrega then
+  begin
+    Fcomprovante_entrega.Free;
+    Fcomprovante_entrega := Value;
+  end;
+end;
+
+procedure TCtePedidoEvento.Setregistro_multimodal(const Value: TCteEventoRegistroMultimodal);
+begin
+  if Value <> Fregistro_multimodal then
+  begin
+    Fregistro_multimodal.Free;
+    Fregistro_multimodal := Value;
+  end;
 end;
 
 { TMdfeNaoEncerrados }
@@ -49404,6 +52971,79 @@ begin
   Ftipo_eventoHasValue := True;
 end;
 
+{ TMdfeEventoPagamentoOperacao }
+
+constructor TMdfeEventoPagamentoOperacao.Create;
+begin
+  inherited;
+  Fpagamentos := TMdfeSefazInfPagList.Create;
+end;
+
+destructor TMdfeEventoPagamentoOperacao.Destroy;
+begin
+  Fpagamentos.Free;
+  inherited;
+end;
+
+procedure TMdfeEventoPagamentoOperacao.Setpagamentos(const Value: TMdfeSefazInfPagList);
+begin
+  if Value <> Fpagamentos then
+  begin
+    Fpagamentos.Free;
+    Fpagamentos := Value;
+  end;
+end;
+
+{ TMdfeEventoAlteracaoPagamento }
+
+constructor TMdfeEventoAlteracaoPagamento.Create;
+begin
+  inherited;
+  Fpagamentos := TMdfeSefazInfPagList.Create;
+end;
+
+destructor TMdfeEventoAlteracaoPagamento.Destroy;
+begin
+  Fpagamentos.Free;
+  inherited;
+end;
+
+procedure TMdfeEventoAlteracaoPagamento.Setpagamentos(const Value: TMdfeSefazInfPagList);
+begin
+  if Value <> Fpagamentos then
+  begin
+    Fpagamentos.Free;
+    Fpagamentos := Value;
+  end;
+end;
+
+{ TMdfePedidoEvento }
+
+destructor TMdfePedidoEvento.Destroy;
+begin
+  Falteracao_pagamento.Free;
+  Fpagamento_operacao.Free;
+  inherited;
+end;
+
+procedure TMdfePedidoEvento.Setpagamento_operacao(const Value: TMdfeEventoPagamentoOperacao);
+begin
+  if Value <> Fpagamento_operacao then
+  begin
+    Fpagamento_operacao.Free;
+    Fpagamento_operacao := Value;
+  end;
+end;
+
+procedure TMdfePedidoEvento.Setalteracao_pagamento(const Value: TMdfeEventoAlteracaoPagamento);
+begin
+  if Value <> Falteracao_pagamento then
+  begin
+    Falteracao_pagamento.Free;
+    Falteracao_pagamento := Value;
+  end;
+end;
+
 { TDfeContribuinteEndereco }
 
 procedure TDfeContribuinteEndereco.Setcomplemento(const Value: string);
@@ -49911,6 +53551,12 @@ begin
   FCRTHasValue := True;
 end;
 
+procedure TNfeSefazEmit.SettpRegimeIBSCBS(const Value: Integer);
+begin
+  FtpRegimeIBSCBS := Value;
+  FtpRegimeIBSCBSHasValue := True;
+end;
+
 procedure TNfeSefazEmit.SetISUFEmit(const Value: string);
 begin
   FISUFEmit := Value;
@@ -50393,6 +54039,18 @@ begin
   FEXTIPIHasValue := True;
 end;
 
+procedure TNfeSefazProd.SetvUnComLiq(const Value: Double);
+begin
+  FvUnComLiq := Value;
+  FvUnComLiqHasValue := True;
+end;
+
+procedure TNfeSefazProd.SetvProdLiq(const Value: Double);
+begin
+  FvProdLiq := Value;
+  FvProdLiqHasValue := True;
+end;
+
 procedure TNfeSefazProd.SetcBarraTrib(const Value: string);
 begin
   FcBarraTrib := Value;
@@ -50427,6 +54085,12 @@ procedure TNfeSefazProd.SetindBemMovelUsado(const Value: Integer);
 begin
   FindBemMovelUsado := Value;
   FindBemMovelUsadoHasValue := True;
+end;
+
+procedure TNfeSefazProd.SetcAtivSN(const Value: string);
+begin
+  FcAtivSN := Value;
+  FcAtivSNHasValue := True;
 end;
 
 procedure TNfeSefazProd.SetDI(const Value: TNfeSefazDIList);
@@ -51572,6 +55236,7 @@ end;
 
 destructor TNfeSefazICMS.Destroy;
 begin
+  FICMSPrevistoPagtoAntecip.Free;
   FICMSSN900.Free;
   FICMSSN500.Free;
   FICMSSN202.Free;
@@ -51782,6 +55447,15 @@ begin
   begin
     FICMSSN900.Free;
     FICMSSN900 := Value;
+  end;
+end;
+
+procedure TNfeSefazICMS.SetICMSPrevistoPagtoAntecip(const Value: TNfeSefazICMSPrevistoPagtoAntecip);
+begin
+  if Value <> FICMSPrevistoPagtoAntecip then
+  begin
+    FICMSPrevistoPagtoAntecip.Free;
+    FICMSPrevistoPagtoAntecip := Value;
   end;
 end;
 
@@ -52671,6 +56345,39 @@ begin
   end;
 end;
 
+{ TNfeSefazTribSN }
+
+constructor TNfeSefazTribSN.Create;
+begin
+  inherited;
+  FgCBSSN := TNfeSefazGCBSSN.Create;
+end;
+
+destructor TNfeSefazTribSN.Destroy;
+begin
+  FgCBSSN.Free;
+  FgIBSSN.Free;
+  inherited;
+end;
+
+procedure TNfeSefazTribSN.SetgIBSSN(const Value: TNfeSefazGIBSSN);
+begin
+  if Value <> FgIBSSN then
+  begin
+    FgIBSSN.Free;
+    FgIBSSN := Value;
+  end;
+end;
+
+procedure TNfeSefazTribSN.SetgCBSSN(const Value: TNfeSefazGCBSSN);
+begin
+  if Value <> FgCBSSN then
+  begin
+    FgCBSSN.Free;
+    FgCBSSN := Value;
+  end;
+end;
+
 { TNfeSefazCredPres }
 
 procedure TNfeSefazCredPres.SetvCredPres(const Value: Double);
@@ -52719,6 +56426,7 @@ begin
   FgCredPresIBSZFM.Free;
   FgCredPresOper.Free;
   FgEstornoCred.Free;
+  FgTribSN.Free;
   FgAjusteCompet.Free;
   FgTransfCred.Free;
   FgIBSCBSMono.Free;
@@ -52771,6 +56479,15 @@ begin
   begin
     FgAjusteCompet.Free;
     FgAjusteCompet := Value;
+  end;
+end;
+
+procedure TNfeSefazTribNFe.SetgTribSN(const Value: TNfeSefazTribSN);
+begin
+  if Value <> FgTribSN then
+  begin
+    FgTribSN.Free;
+    FgTribSN := Value;
   end;
 end;
 
@@ -53298,6 +57015,7 @@ end;
 
 destructor TNfeSefazIBSCBSMonoTot.Destroy;
 begin
+  FgTribSN.Free;
   FgEstornoCred.Free;
   FgMono.Free;
   FgCBS.Free;
@@ -53341,6 +57059,15 @@ begin
   end;
 end;
 
+procedure TNfeSefazIBSCBSMonoTot.SetgTribSN(const Value: TNfeSefazGTribSN);
+begin
+  if Value <> FgTribSN then
+  begin
+    FgTribSN.Free;
+    FgTribSN := Value;
+  end;
+end;
+
 { TNfeSefazTotal }
 
 constructor TNfeSefazTotal.Create;
@@ -53357,6 +57084,12 @@ begin
   FISSQNtot.Free;
   FICMSTot.Free;
   inherited;
+end;
+
+procedure TNfeSefazTotal.SetvProdLiqTot(const Value: Double);
+begin
+  FvProdLiqTot := Value;
+  FvProdLiqTotHasValue := True;
 end;
 
 procedure TNfeSefazTotal.SetICMSTot(const Value: TNfeSefazICMSTot);
@@ -53765,6 +57498,23 @@ begin
   FvTrocoHasValue := True;
 end;
 
+{ TNfeSefazPgtoVinc }
+
+destructor TNfeSefazPgtoVinc.Destroy;
+begin
+  FgPgto.Free;
+  inherited;
+end;
+
+procedure TNfeSefazPgtoVinc.SetgPgto(const Value: TNfeSefazGPgtoList);
+begin
+  if Value <> FgPgto then
+  begin
+    FgPgto.Free;
+    FgPgto := Value;
+  end;
+end;
+
 { TNfeSefazInfAdicObsCont }
 
 procedure TNfeSefazInfAdicObsCont.SetxCampo(const Value: string);
@@ -54055,6 +57805,7 @@ begin
   Fcompra.Free;
   Fexporta.Free;
   FinfAdic.Free;
+  FgPgtoVinc.Free;
   FinfIntermed.Free;
   Fpag.Free;
   Fcobr.Free;
@@ -54191,6 +57942,15 @@ begin
   begin
     FinfIntermed.Free;
     FinfIntermed := Value;
+  end;
+end;
+
+procedure TNfeSefazInfNFe.SetgPgtoVinc(const Value: TNfeSefazPgtoVinc);
+begin
+  if Value <> FgPgtoVinc then
+  begin
+    FgPgtoVinc.Free;
+    FgPgtoVinc := Value;
   end;
 end;
 
@@ -54602,26 +58362,343 @@ begin
   Ftipo_eventoHasValue := True;
 end;
 
-{ TDfeEventoListagem }
+{ TNfeEventoItem }
 
-destructor TDfeEventoListagem.Destroy;
+procedure TNfeEventoItem.Setvalor_credito_ibs(const Value: Double);
 begin
-  Fdata.Free;
+  Fvalor_credito_ibs := Value;
+  Fvalor_credito_ibsHasValue := True;
+end;
+
+procedure TNfeEventoItem.Setvalor_credito_cbs(const Value: Double);
+begin
+  Fvalor_credito_cbs := Value;
+  Fvalor_credito_cbsHasValue := True;
+end;
+
+{ TNfeEventoItens }
+
+constructor TNfeEventoItens.Create;
+begin
+  inherited;
+  Fitens := TNfeEventoItemList.Create;
+end;
+
+destructor TNfeEventoItens.Destroy;
+begin
+  Fitens.Free;
   inherited;
 end;
 
-procedure TDfeEventoListagem.Set_count(const Value: Integer);
+procedure TNfeEventoItens.Setitens(const Value: TNfeEventoItemList);
 begin
-  F_count := Value;
-  F_countHasValue := True;
+  if Value <> Fitens then
+  begin
+    Fitens.Free;
+    Fitens := Value;
+  end;
 end;
 
-procedure TDfeEventoListagem.Setdata(const Value: TDfeEventoList);
+{ TNfeEventoInsucessoEntrega }
+
+procedure TNfeEventoInsucessoEntrega.Setnumero_tentativa(const Value: Integer);
 begin
-  if Value <> Fdata then
+  Fnumero_tentativa := Value;
+  Fnumero_tentativaHasValue := True;
+end;
+
+procedure TNfeEventoInsucessoEntrega.Setjustificativa(const Value: string);
+begin
+  Fjustificativa := Value;
+  FjustificativaHasValue := True;
+end;
+
+procedure TNfeEventoInsucessoEntrega.Setlatitude(const Value: Double);
+begin
+  Flatitude := Value;
+  FlatitudeHasValue := True;
+end;
+
+procedure TNfeEventoInsucessoEntrega.Setlongitude(const Value: Double);
+begin
+  Flongitude := Value;
+  FlongitudeHasValue := True;
+end;
+
+procedure TNfeEventoInsucessoEntrega.Setimagem(const Value: string);
+begin
+  Fimagem := Value;
+  FimagemHasValue := True;
+end;
+
+procedure TNfeEventoInsucessoEntrega.Sethash(const Value: string);
+begin
+  Fhash := Value;
+  FhashHasValue := True;
+end;
+
+procedure TNfeEventoInsucessoEntrega.Setdata_hash(const Value: TDateTime);
+begin
+  Fdata_hash := Value;
+  Fdata_hashHasValue := True;
+end;
+
+{ TNfeEventoProrrogacao }
+
+constructor TNfeEventoProrrogacao.Create;
+begin
+  inherited;
+  Fitens := TNfeEventoProrrogacaoItemList.Create;
+end;
+
+destructor TNfeEventoProrrogacao.Destroy;
+begin
+  Fitens.Free;
+  inherited;
+end;
+
+procedure TNfeEventoProrrogacao.Setitens(const Value: TNfeEventoProrrogacaoItemList);
+begin
+  if Value <> Fitens then
   begin
-    Fdata.Free;
-    Fdata := Value;
+    Fitens.Free;
+    Fitens := Value;
+  end;
+end;
+
+{ TNfeEventoComprovanteEntrega }
+
+procedure TNfeEventoComprovanteEntrega.Setlatitude(const Value: Double);
+begin
+  Flatitude := Value;
+  FlatitudeHasValue := True;
+end;
+
+procedure TNfeEventoComprovanteEntrega.Setlongitude(const Value: Double);
+begin
+  Flongitude := Value;
+  FlongitudeHasValue := True;
+end;
+
+procedure TNfeEventoComprovanteEntrega.Setimagem(const Value: string);
+begin
+  Fimagem := Value;
+  FimagemHasValue := True;
+end;
+
+procedure TNfeEventoComprovanteEntrega.Sethash(const Value: string);
+begin
+  Fhash := Value;
+  FhashHasValue := True;
+end;
+
+procedure TNfeEventoComprovanteEntrega.Setdata_hash(const Value: TDateTime);
+begin
+  Fdata_hash := Value;
+  Fdata_hashHasValue := True;
+end;
+
+{ TNfeEventoAtorInteressado }
+
+procedure TNfeEventoAtorInteressado.Setpermite_autorizar_terceiros(const Value: Boolean);
+begin
+  Fpermite_autorizar_terceiros := Value;
+  Fpermite_autorizar_terceirosHasValue := True;
+end;
+
+{ TNfeEventoConciliacaoPagamento }
+
+procedure TNfeEventoConciliacaoPagamento.Setindicador(const Value: Integer);
+begin
+  Findicador := Value;
+  FindicadorHasValue := True;
+end;
+
+procedure TNfeEventoConciliacaoPagamento.Setdescricao(const Value: string);
+begin
+  Fdescricao := Value;
+  FdescricaoHasValue := True;
+end;
+
+procedure TNfeEventoConciliacaoPagamento.Setcnpj_transacional(const Value: string);
+begin
+  Fcnpj_transacional := Value;
+  Fcnpj_transacionalHasValue := True;
+end;
+
+procedure TNfeEventoConciliacaoPagamento.Setuf_transacional(const Value: string);
+begin
+  Fuf_transacional := Value;
+  Fuf_transacionalHasValue := True;
+end;
+
+procedure TNfeEventoConciliacaoPagamento.Setcnpj_instituicao(const Value: string);
+begin
+  Fcnpj_instituicao := Value;
+  Fcnpj_instituicaoHasValue := True;
+end;
+
+procedure TNfeEventoConciliacaoPagamento.Setbandeira(const Value: string);
+begin
+  Fbandeira := Value;
+  FbandeiraHasValue := True;
+end;
+
+procedure TNfeEventoConciliacaoPagamento.Setautorizacao(const Value: string);
+begin
+  Fautorizacao := Value;
+  FautorizacaoHasValue := True;
+end;
+
+procedure TNfeEventoConciliacaoPagamento.Setcnpj_recebedor(const Value: string);
+begin
+  Fcnpj_recebedor := Value;
+  Fcnpj_recebedorHasValue := True;
+end;
+
+procedure TNfeEventoConciliacaoPagamento.Setuf_recebedor(const Value: string);
+begin
+  Fuf_recebedor := Value;
+  Fuf_recebedorHasValue := True;
+end;
+
+{ TNfeEventoConciliacao }
+
+constructor TNfeEventoConciliacao.Create;
+begin
+  inherited;
+  Fpagamentos := TNfeEventoConciliacaoPagamentoList.Create;
+end;
+
+destructor TNfeEventoConciliacao.Destroy;
+begin
+  Fpagamentos.Free;
+  inherited;
+end;
+
+procedure TNfeEventoConciliacao.Setpagamentos(const Value: TNfeEventoConciliacaoPagamentoList);
+begin
+  if Value <> Fpagamentos then
+  begin
+    Fpagamentos.Free;
+    Fpagamentos := Value;
+  end;
+end;
+
+{ TNfePedidoEvento }
+
+destructor TNfePedidoEvento.Destroy;
+begin
+  Fconciliacao_financeira.Free;
+  Fvinculacao_pagamento.Free;
+  Fator_interessado.Free;
+  Fcomprovante_entrega.Free;
+  Fprorrogacao_icms.Free;
+  Finsucesso_entrega.Free;
+  Fatualizacao_previsao_entrega.Free;
+  Ffornecimento_nao_realizado.Free;
+  Fperecimento_fornecedor.Free;
+  Fimportacao_zfm_nao_convertida.Free;
+  Fcancelamento_evento.Free;
+  inherited;
+end;
+
+procedure TNfePedidoEvento.Setcancelamento_evento(const Value: TNfeEventoCancelamento);
+begin
+  if Value <> Fcancelamento_evento then
+  begin
+    Fcancelamento_evento.Free;
+    Fcancelamento_evento := Value;
+  end;
+end;
+
+procedure TNfePedidoEvento.Setimportacao_zfm_nao_convertida(const Value: TNfeEventoItens);
+begin
+  if Value <> Fimportacao_zfm_nao_convertida then
+  begin
+    Fimportacao_zfm_nao_convertida.Free;
+    Fimportacao_zfm_nao_convertida := Value;
+  end;
+end;
+
+procedure TNfePedidoEvento.Setperecimento_fornecedor(const Value: TNfeEventoItens);
+begin
+  if Value <> Fperecimento_fornecedor then
+  begin
+    Fperecimento_fornecedor.Free;
+    Fperecimento_fornecedor := Value;
+  end;
+end;
+
+procedure TNfePedidoEvento.Setfornecimento_nao_realizado(const Value: TNfeEventoItens);
+begin
+  if Value <> Ffornecimento_nao_realizado then
+  begin
+    Ffornecimento_nao_realizado.Free;
+    Ffornecimento_nao_realizado := Value;
+  end;
+end;
+
+procedure TNfePedidoEvento.Setatualizacao_previsao_entrega(const Value: TNfeEventoPrevisaoEntrega);
+begin
+  if Value <> Fatualizacao_previsao_entrega then
+  begin
+    Fatualizacao_previsao_entrega.Free;
+    Fatualizacao_previsao_entrega := Value;
+  end;
+end;
+
+procedure TNfePedidoEvento.Setinsucesso_entrega(const Value: TNfeEventoInsucessoEntrega);
+begin
+  if Value <> Finsucesso_entrega then
+  begin
+    Finsucesso_entrega.Free;
+    Finsucesso_entrega := Value;
+  end;
+end;
+
+procedure TNfePedidoEvento.Setprorrogacao_icms(const Value: TNfeEventoProrrogacao);
+begin
+  if Value <> Fprorrogacao_icms then
+  begin
+    Fprorrogacao_icms.Free;
+    Fprorrogacao_icms := Value;
+  end;
+end;
+
+procedure TNfePedidoEvento.Setcomprovante_entrega(const Value: TNfeEventoComprovanteEntrega);
+begin
+  if Value <> Fcomprovante_entrega then
+  begin
+    Fcomprovante_entrega.Free;
+    Fcomprovante_entrega := Value;
+  end;
+end;
+
+procedure TNfePedidoEvento.Setator_interessado(const Value: TNfeEventoAtorInteressado);
+begin
+  if Value <> Fator_interessado then
+  begin
+    Fator_interessado.Free;
+    Fator_interessado := Value;
+  end;
+end;
+
+procedure TNfePedidoEvento.Setvinculacao_pagamento(const Value: TNfeEventoVinculacaoPagamento);
+begin
+  if Value <> Fvinculacao_pagamento then
+  begin
+    Fvinculacao_pagamento.Free;
+    Fvinculacao_pagamento := Value;
+  end;
+end;
+
+procedure TNfePedidoEvento.Setconciliacao_financeira(const Value: TNfeEventoConciliacao);
+begin
+  if Value <> Fconciliacao_financeira then
+  begin
+    Fconciliacao_financeira.Free;
+    Fconciliacao_financeira := Value;
   end;
 end;
 
